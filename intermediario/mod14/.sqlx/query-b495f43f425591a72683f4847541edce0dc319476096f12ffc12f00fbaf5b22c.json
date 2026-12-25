@@ -1,0 +1,29 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "UPDATE produtos\n           SET estoque = estoque - $1\n           WHERE sku = $2 AND estoque >= $1\n           RETURNING estoque",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "estoque",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "produtos",
+            "name": "estoque"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Text"
+      ]
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "b495f43f425591a72683f4847541edce0dc319476096f12ffc12f00fbaf5b22c"
+}

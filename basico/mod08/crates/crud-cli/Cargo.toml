@@ -1,0 +1,10 @@
+[package]
+name = "crud-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+default-run = "crud-cli"
+
+[dependencies]
+crud-core.workspace = true

@@ -1,0 +1,50 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT sku, nome, preco_centavos FROM produtos ORDER BY sku",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "sku",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "produtos",
+            "name": "sku"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "nome",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "produtos",
+            "name": "nome"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "preco_centavos",
+        "type_info": "Int8",
+        "origin": {
+          "Table": {
+            "table": "produtos",
+            "name": "preco_centavos"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": []
+    },
+    "nullable": [
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "5b11c0417f6bb69cce85862ec490e7db8dbaeff46d2e560a33d7d643b769759a"
+}

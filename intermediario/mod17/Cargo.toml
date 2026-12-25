@@ -1,0 +1,97 @@
+[package]
+name = "mod17-seguranca"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+rust-version = "1.100"
+
+[dependencies]
+anyhow = "1.0.105"
+argon2 = "0.6"
+axum = "0.8.9"
+http-body-util = "0.1"
+jsonwebtoken = { version = "12", features = ["rust_crypto"] }
+secrecy = "0.10"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9.1", default-features = false, features = [
+    "runtime-tokio",
+    "postgres",
+    "migrate",
+    "macros",
+    "chrono",
+    "json",
+] }
+tokio = { version = "1.54.1", features = ["full"] }
+tower = { version = "0.5", features = ["util"] }
+tower-http = { version = "0.7.1", features = [
+    "trace",
+    "request-id",
+    "cors",
+    "sensitive-headers",
+    "set-header",
+] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
+
+# Snippets didaticos preservados como no site; avisos de codigo nao usado
+# nao devem poluir a validacao do repositorio.
+[lints.rust]
+dead_code = "allow"
+unused_imports = "allow"
+unused_variables = "allow"
+unused_mut = "allow"
+unused_assignments = "allow"
+
+[[bin]]
+name = "aula-auth-extractor"
+path = "exemplos/auth-extractor.rs"
+
+[[bin]]
+name = "aula-auth-senha"
+path = "exemplos/auth-senha.rs"
+
+[[bin]]
+name = "aula-entrada-validada"
+path = "exemplos/entrada-validada.rs"
+
+[[bin]]
+name = "aula-logs-redacao"
+path = "exemplos/logs-redacao.rs"
+
+[[bin]]
+name = "aula-segredos-cors"
+path = "exemplos/segredos-cors.rs"
+
+[[bin]]
+name = "lab-passo-1-inicial"
+path = "lab/passo-1-fronteira.rs"
+
+[[bin]]
+name = "lab-passo-1-solucao"
+path = "lab/passo-1-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-inicial"
+path = "lab/passo-2-segredos-headers.rs"
+
+[[bin]]
+name = "lab-passo-2-solucao"
+path = "lab/passo-2-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-inicial"
+path = "lab/passo-3-auth.rs"
+
+[[bin]]
+name = "lab-passo-3-solucao"
+path = "lab/passo-3-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-inicial"
+path = "lab/passo-4-auditoria.rs"
+
+[[bin]]
+name = "lab-passo-4-solucao"
+path = "lab/passo-4-solucao.rs"

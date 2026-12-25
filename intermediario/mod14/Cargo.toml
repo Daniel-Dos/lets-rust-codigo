@@ -1,0 +1,76 @@
+[package]
+name = "lets-rust-mod14"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+sqlx = { version = "0.9.1", default-features = false, features = [
+    "runtime-tokio",
+    "postgres",
+    "migrate",
+    "macros",
+] }
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }
+
+[[bin]]
+name = "aula-postgres-pool"
+path = "aulas/postgres-pool.rs"
+
+[[bin]]
+name = "aula-pool-migrations"
+path = "aulas/pool-migrations.rs"
+
+[[bin]]
+name = "aula-queries-compile-time"
+path = "aulas/queries-compile-time.rs"
+
+[[bin]]
+name = "aula-filtro-dinamico"
+path = "aulas/filtro-dinamico.rs"
+
+[[bin]]
+name = "aula-transacao-estoque"
+path = "aulas/transacao-estoque.rs"
+
+[[bin]]
+name = "aula-isolamento-serializavel"
+path = "aulas/isolamento-serializavel.rs"
+
+[[bin]]
+name = "aula-upsert-erros"
+path = "aulas/upsert-erros.rs"
+
+[[bin]]
+name = "lab-passo-1-pool-migrations"
+path = "laboratorio/passo-1-pool-migrations.rs"
+
+[[bin]]
+name = "lab-passo-1-pool-migrations-solucao"
+path = "laboratorio/passo-1-pool-migrations-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-repositorio"
+path = "laboratorio/passo-2-repositorio.rs"
+
+[[bin]]
+name = "lab-passo-2-repositorio-solucao"
+path = "laboratorio/passo-2-repositorio-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-transacao"
+path = "laboratorio/passo-3-transacao.rs"
+
+[[bin]]
+name = "lab-passo-3-transacao-solucao"
+path = "laboratorio/passo-3-transacao-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-upsert-erros"
+path = "laboratorio/passo-4-upsert-erros.rs"
+
+[[bin]]
+name = "lab-passo-4-upsert-erros-solucao"
+path = "laboratorio/passo-4-upsert-erros-solucao.rs"

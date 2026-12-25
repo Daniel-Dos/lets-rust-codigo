@@ -1,0 +1,118 @@
+[package]
+name = "lets-rust-mod04"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[[bin]]
+name = "aula-clone-copy"
+path = "aulas/clone-copy.rs"
+
+[[bin]]
+name = "aula-drop-ordem"
+path = "aulas/drop-ordem.rs"
+
+[[bin]]
+name = "aula-lifetime-elision"
+path = "aulas/lifetime-elision.rs"
+
+[[bin]]
+name = "aula-lifetime-longest"
+path = "aulas/lifetime-longest.rs"
+
+[[bin]]
+name = "aula-lifetime-static"
+path = "aulas/lifetime-static.rs"
+
+[[bin]]
+name = "aula-lifetime-struct"
+path = "aulas/lifetime-struct.rs"
+
+[[bin]]
+name = "aula-memoria-valores"
+path = "aulas/memoria-valores.rs"
+
+[[bin]]
+name = "aula-move"
+path = "aulas/move.rs"
+
+[[bin]]
+name = "aula-nll"
+path = "aulas/nll.rs"
+
+[[bin]]
+name = "aula-primeira-palavra"
+path = "aulas/primeira-palavra.rs"
+
+[[bin]]
+name = "aula-reborrow"
+path = "aulas/reborrow.rs"
+
+[[bin]]
+name = "aula-referencias"
+path = "aulas/referencias.rs"
+
+[[bin]]
+name = "aula-slices-ranges"
+path = "aulas/slices-ranges.rs"
+
+[[bin]]
+name = "aula-slices-vetor"
+path = "aulas/slices-vetor.rs"
+
+[[bin]]
+name = "aula-string-capacidade"
+path = "aulas/string-capacidade.rs"
+
+[[bin]]
+name = "aula-temporarios-2024"
+path = "aulas/temporarios-2024.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-passo-1-emprestar-solucao"
+path = "laboratorio/passo-1-emprestar-solucao.rs"
+
+[[bin]]
+name = "lab-passo-1-emprestar"
+path = "laboratorio/passo-1-emprestar.rs"
+
+[[bin]]
+name = "lab-passo-2-mut-solucao"
+path = "laboratorio/passo-2-mut-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-mut"
+path = "laboratorio/passo-2-mut.rs"
+
+[[bin]]
+name = "lab-passo-3-str-solucao"
+path = "laboratorio/passo-3-str-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-str"
+path = "laboratorio/passo-3-str.rs"
+
+[[bin]]
+name = "lab-passo-4-slices-solucao"
+path = "laboratorio/passo-4-slices-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-slices"
+path = "laboratorio/passo-4-slices.rs"
+
+[[bin]]
+name = "lab-passo-5-lifetimes-solucao"
+path = "laboratorio/passo-5-lifetimes-solucao.rs"
+
+[[bin]]
+name = "lab-passo-5-lifetimes"
+path = "laboratorio/passo-5-lifetimes.rs"

@@ -1,0 +1,106 @@
+[package]
+name = "lets-rust-mod05"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[[bin]]
+name = "aula-associated-type"
+path = "aulas/associated-type.rs"
+
+[[bin]]
+name = "aula-bounds"
+path = "aulas/bounds.rs"
+
+[[bin]]
+name = "aula-dyn-associated"
+path = "aulas/dyn-associated.rs"
+
+[[bin]]
+name = "aula-dyn-box"
+path = "aulas/dyn-box.rs"
+
+[[bin]]
+name = "aula-dyn-param"
+path = "aulas/dyn-param.rs"
+
+[[bin]]
+name = "aula-from-into"
+path = "aulas/from-into.rs"
+
+[[bin]]
+name = "aula-generics-funcao"
+path = "aulas/generics-funcao.rs"
+
+[[bin]]
+name = "aula-generics-monomorphization"
+path = "aulas/generics-monomorphization.rs"
+
+[[bin]]
+name = "aula-generics-struct"
+path = "aulas/generics-struct.rs"
+
+[[bin]]
+name = "aula-impl-trait-retorno"
+path = "aulas/impl-trait-retorno.rs"
+
+[[bin]]
+name = "aula-traits-default"
+path = "aulas/traits-default.rs"
+
+[[bin]]
+name = "aula-traits-resumo"
+path = "aulas/traits-resumo.rs"
+
+[[bin]]
+name = "aula-traits-std"
+path = "aulas/traits-std.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-passo-1-traits-solucao"
+path = "laboratorio/passo-1-traits-solucao.rs"
+
+[[bin]]
+name = "lab-passo-1-traits"
+path = "laboratorio/passo-1-traits.rs"
+
+[[bin]]
+name = "lab-passo-2-generico-solucao"
+path = "laboratorio/passo-2-generico-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-generico"
+path = "laboratorio/passo-2-generico.rs"
+
+[[bin]]
+name = "lab-passo-3-default-solucao"
+path = "laboratorio/passo-3-default-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-default"
+path = "laboratorio/passo-3-default.rs"
+
+[[bin]]
+name = "lab-passo-4-dyn-solucao"
+path = "laboratorio/passo-4-dyn-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-dyn"
+path = "laboratorio/passo-4-dyn.rs"
+
+[[bin]]
+name = "lab-passo-5-generica-solucao"
+path = "laboratorio/passo-5-generica-solucao.rs"
+
+[[bin]]
+name = "lab-passo-5-generica"
+path = "laboratorio/passo-5-generica.rs"

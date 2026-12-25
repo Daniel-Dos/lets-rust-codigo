@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  espelhamento:
+    name: Espelhamento com o site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório de códigos
+        uses: actions/checkout@v4
+
+      - name: Checkout do repositório do site
+        uses: actions/checkout@v4
+        with:
+          repository: Daniel-Dos/rust
+          path: site
+          fetch-depth: 1
+
+      - name: Verificar espelhamento dos snippets
+        run: python3 scripts/espelhar.py --site-dir site --check
+
+  modulos:
+    name: ${{ matrix.modulo }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        modulo:
+          - basico/mod01
+          - basico/mod02
+          - basico/mod03
+          - basico/mod04
+          - basico/mod05
+          - basico/mod06
+          - basico/mod07
+          - basico/mod08
+          - basico/mod09
+          - basico/mod10
+          - intermediario/mod11
+          - intermediario/mod12
+          - intermediario/mod13
+          - intermediario/mod14
+          - intermediario/mod15
+          - intermediario/mod16
+          - intermediario/mod17
+          - intermediario/mod18
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Instalar Rust 1.100
+        uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.100"
+
+      - name: Compilar e testar o módulo
+        working-directory: ${{ matrix.modulo }}
+        run: |
+          cargo check --workspace --all-targets
+          cargo test --workspace
+
+      - name: Compilar benchmarks do módulo 18
+        if: matrix.modulo == 'intermediario/mod18'
+        working-directory: ${{ matrix.modulo }}
+        run: cargo bench --no-run --workspace

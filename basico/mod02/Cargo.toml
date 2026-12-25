@@ -1,0 +1,118 @@
+[package]
+name = "lets-rust-mod02"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[[bin]]
+name = "aula-controle-if"
+path = "aulas/controle-if.rs"
+
+[[bin]]
+name = "aula-controle-loops"
+path = "aulas/controle-loops.rs"
+
+[[bin]]
+name = "aula-controle-match"
+path = "aulas/controle-match.rs"
+
+[[bin]]
+name = "aula-enum-impl"
+path = "aulas/enum-impl.rs"
+
+[[bin]]
+name = "aula-enums-option"
+path = "aulas/enums-option.rs"
+
+[[bin]]
+name = "aula-hashmap-entry"
+path = "aulas/hashmap-entry.rs"
+
+[[bin]]
+name = "aula-hashmap"
+path = "aulas/hashmap.rs"
+
+[[bin]]
+name = "aula-option"
+path = "aulas/option.rs"
+
+[[bin]]
+name = "aula-structs-basico"
+path = "aulas/structs-basico.rs"
+
+[[bin]]
+name = "aula-structs-metodos"
+path = "aulas/structs-metodos.rs"
+
+[[bin]]
+name = "aula-structs-mut"
+path = "aulas/structs-mut.rs"
+
+[[bin]]
+name = "aula-vec-get"
+path = "aulas/vec-get.rs"
+
+[[bin]]
+name = "aula-vec-iteracao"
+path = "aulas/vec-iteracao.rs"
+
+[[bin]]
+name = "aula-vec"
+path = "aulas/vec.rs"
+
+[[bin]]
+name = "lab-crud-hashmap"
+path = "laboratorio/crud_hashmap.rs"
+
+[[bin]]
+name = "lab-crud-vec"
+path = "laboratorio/crud_vec.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-pratica-controle-fluxo-solucao"
+path = "laboratorio/pratica-controle-fluxo-solucao.rs"
+
+[[bin]]
+name = "lab-pratica-controle-fluxo"
+path = "laboratorio/pratica-controle-fluxo.rs"
+
+[[bin]]
+name = "lab-pratica-formas-solucao"
+path = "laboratorio/pratica-formas-solucao.rs"
+
+[[bin]]
+name = "lab-pratica-formas"
+path = "laboratorio/pratica-formas.rs"
+
+[[bin]]
+name = "lab-pratica-mapas-solucao"
+path = "laboratorio/pratica-mapas-solucao.rs"
+
+[[bin]]
+name = "lab-pratica-mapas"
+path = "laboratorio/pratica-mapas.rs"
+
+[[bin]]
+name = "lab-pratica-structs-solucao"
+path = "laboratorio/pratica-structs-solucao.rs"
+
+[[bin]]
+name = "lab-pratica-structs"
+path = "laboratorio/pratica-structs.rs"
+
+[[bin]]
+name = "lab-pratica-vetores-solucao"
+path = "laboratorio/pratica-vetores-solucao.rs"
+
+[[bin]]
+name = "lab-pratica-vetores"
+path = "laboratorio/pratica-vetores.rs"

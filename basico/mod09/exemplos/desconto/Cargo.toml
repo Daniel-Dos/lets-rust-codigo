@@ -1,0 +1,10 @@
+[package]
+name = "desconto"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints.rust]
+# `normalizar` é privada e usada apenas pelo módulo de testes do snippet.
+dead_code = "allow"

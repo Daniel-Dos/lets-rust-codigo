@@ -1,0 +1,64 @@
+[package]
+name = "mod18-aulas"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+dhat.workspace = true
+pprof.workspace = true
+rayon.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bin]]
+name = "aula-alocacoes-clones"
+path = "exemplos/alocacoes-clones.rs"
+
+[[bin]]
+name = "aula-alvo-profiling"
+path = "exemplos/alvo-profiling.rs"
+
+[[bin]]
+name = "aula-async-bloqueio"
+path = "exemplos/async-bloqueio.rs"
+
+[[bin]]
+name = "aula-black-box"
+path = "exemplos/black-box.rs"
+
+[[bin]]
+name = "aula-dhat-exemplo"
+path = "exemplos/dhat-exemplo.rs"
+
+[[bin]]
+name = "aula-perfil-release"
+path = "exemplos/perfil-release.rs"
+
+[[bin]]
+name = "aula-pprof-exemplo"
+path = "exemplos/pprof-exemplo.rs"
+
+[[bin]]
+name = "aula-rayon-async"
+path = "exemplos/rayon-async.rs"
+
+[[bin]]
+name = "aula-rayon-paralelo"
+path = "exemplos/rayon-paralelo.rs"
+
+[[bin]]
+name = "aula-runtime-metricas"
+path = "exemplos/runtime-metricas.rs"
+
+[[bench]]
+name = "bench_criterio"
+path = "benches/bench-criterio.rs"
+harness = false

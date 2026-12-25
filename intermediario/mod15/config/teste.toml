@@ -1,0 +1,4 @@
+ambiente = "teste"
+porta = 3100
+pool_max = 5
+database_url = "postgres://catalogo:catalogo@localhost:5432/catalogo_teste"

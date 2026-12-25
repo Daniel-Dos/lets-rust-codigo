@@ -1,0 +1,102 @@
+[package]
+name = "mod16-mensageria"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+rust-version = "1.100"
+
+[dependencies]
+anyhow = "1.0.105"
+aws-config = "1.15"
+aws-credential-types = "1"
+aws-sdk-sqs = "1.127"
+futures-lite = "2"
+lapin = "4.13"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9.1", default-features = false, features = [
+    "runtime-tokio",
+    "postgres",
+    "migrate",
+    "macros",
+    "chrono",
+    "json",
+] }
+tokio = { version = "1.54.1", features = ["full"] }
+tokio-util = "0.7"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
+
+# Snippets didaticos preservados como no site; avisos de codigo nao usado
+# nao devem poluir a validacao do repositorio.
+[lints.rust]
+dead_code = "allow"
+unused_imports = "allow"
+unused_variables = "allow"
+unused_mut = "allow"
+unused_assignments = "allow"
+
+[[bin]]
+name = "aula-consumidor-idempotente"
+path = "exemplos/consumidor-idempotente.rs"
+
+[[bin]]
+name = "aula-mensagem-contrato"
+path = "exemplos/mensagem-contrato.rs"
+
+[[bin]]
+name = "aula-rabbitmq-consumidor-dlq"
+path = "exemplos/rabbitmq-consumidor-dlq.rs"
+
+[[bin]]
+name = "aula-rabbitmq-produtor"
+path = "exemplos/rabbitmq-produtor.rs"
+
+[[bin]]
+name = "aula-sqs-consumidor"
+path = "exemplos/sqs-consumidor.rs"
+
+[[bin]]
+name = "aula-sqs-fifo"
+path = "exemplos/sqs-fifo.rs"
+
+[[bin]]
+name = "aula-sqs-fila-redrive"
+path = "exemplos/sqs-fila-redrive.rs"
+
+[[bin]]
+name = "aula-worker-shutdown"
+path = "exemplos/worker-shutdown.rs"
+
+[[bin]]
+name = "lab-passo-1-inicial"
+path = "lab/passo-1-publicar-consumir.rs"
+
+[[bin]]
+name = "lab-passo-1-solucao"
+path = "lab/passo-1-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-inicial"
+path = "lab/passo-2-ack-dlq.rs"
+
+[[bin]]
+name = "lab-passo-2-solucao"
+path = "lab/passo-2-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-inicial"
+path = "lab/passo-3-idempotencia.rs"
+
+[[bin]]
+name = "lab-passo-3-solucao"
+path = "lab/passo-3-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-inicial"
+path = "lab/passo-4-shutdown.rs"
+
+[[bin]]
+name = "lab-passo-4-solucao"
+path = "lab/passo-4-solucao.rs"

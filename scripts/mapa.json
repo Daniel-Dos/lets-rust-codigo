@@ -1,0 +1,1056 @@
+{
+  "site": "Daniel-Dos/rust",
+  "origem": "static/code",
+  "descricao": "Mapa de espelhamento dos snippets do site para os projetos Cargo deste repositório. Gerado a partir de static/code em Rust-curso-pt-br.",
+  "arquivos": {
+    "mod1/constantes.rs": [
+      "basico/mod01/aulas/constantes.rs"
+    ],
+    "mod1/hello-world.rs": [
+      "basico/mod01/aulas/hello-world.rs"
+    ],
+    "mod1/lab/desafio-solucao.rs": [
+      "basico/mod01/laboratorio/desafio-solucao.rs"
+    ],
+    "mod1/lab/desafio.rs": [
+      "basico/mod01/laboratorio/desafio.rs"
+    ],
+    "mod1/lab/hello-world.rs": [
+      "basico/mod01/laboratorio/hello-world.rs"
+    ],
+    "mod1/lab/shadowing-solucao.rs": [
+      "basico/mod01/laboratorio/shadowing-solucao.rs"
+    ],
+    "mod1/lab/shadowing.rs": [
+      "basico/mod01/laboratorio/shadowing.rs"
+    ],
+    "mod1/lab/tipos-solucao.rs": [
+      "basico/mod01/laboratorio/tipos-solucao.rs"
+    ],
+    "mod1/lab/tipos.rs": [
+      "basico/mod01/laboratorio/tipos.rs"
+    ],
+    "mod1/lab/tuplas-solucao.rs": [
+      "basico/mod01/laboratorio/tuplas-solucao.rs"
+    ],
+    "mod1/lab/tuplas.rs": [
+      "basico/mod01/laboratorio/tuplas.rs"
+    ],
+    "mod1/lab/variaveis-solucao.rs": [
+      "basico/mod01/laboratorio/variaveis-solucao.rs"
+    ],
+    "mod1/lab/variaveis.rs": [
+      "basico/mod01/laboratorio/variaveis.rs"
+    ],
+    "mod1/operadores.rs": [
+      "basico/mod01/aulas/operadores.rs"
+    ],
+    "mod1/sombreamento.rs": [
+      "basico/mod01/aulas/sombreamento.rs"
+    ],
+    "mod1/tipos-primitivos.rs": [
+      "basico/mod01/aulas/tipos-primitivos.rs"
+    ],
+    "mod1/tuplas-arrays.rs": [
+      "basico/mod01/aulas/tuplas-arrays.rs"
+    ],
+    "mod1/variaveis.rs": [
+      "basico/mod01/aulas/variaveis.rs"
+    ],
+    "mod10/axum-criar.rs": [
+      "basico/mod10/exemplos/src/bin/axum-criar.rs"
+    ],
+    "mod10/axum-crud.rs": [
+      "basico/mod10/exemplos/src/bin/axum-crud.rs"
+    ],
+    "mod10/axum-erros.rs": [
+      "basico/mod10/exemplos/src/bin/axum-erros.rs"
+    ],
+    "mod10/axum-estado.rs": [
+      "basico/mod10/exemplos/src/bin/axum-estado.rs"
+    ],
+    "mod10/axum-hello.rs": [
+      "basico/mod10/exemplos/src/bin/axum-hello.rs"
+    ],
+    "mod10/axum-middleware.rs": [
+      "basico/mod10/exemplos/src/bin/axum-middleware.rs"
+    ],
+    "mod10/lab/catalogo-api-db.rs": [
+      "basico/mod10/crates/catalogo-api/src/db.rs"
+    ],
+    "mod10/lab/catalogo-api-error.rs": [
+      "basico/mod10/crates/catalogo-api/src/error.rs"
+    ],
+    "mod10/lab/catalogo-api-main.rs": [
+      "basico/mod10/crates/catalogo-api/src/main.rs"
+    ],
+    "mod10/lab/catalogo-api-repo.rs": [
+      "basico/mod10/crates/catalogo-api/src/repo.rs"
+    ],
+    "mod10/lab/catalogo-api-routes.rs": [
+      "basico/mod10/crates/catalogo-api/src/routes.rs"
+    ],
+    "mod10/lab/catalogo-api-state.rs": [
+      "basico/mod10/crates/catalogo-api/src/state.rs"
+    ],
+    "mod10/lab/catalogo-api-telemetry.rs": [
+      "basico/mod10/crates/catalogo-api/src/telemetry.rs"
+    ],
+    "mod10/lab/catalogo-core-lib.rs": [
+      "basico/mod10/crates/catalogo-core/src/lib.rs"
+    ],
+    "mod10/lab/ci.yml": [
+      "basico/mod10/.github/workflows/ci.yml"
+    ],
+    "mod10/lab/compose.yaml": [
+      "basico/mod10/compose.yaml"
+    ],
+    "mod10/lab/dockerignore.txt": [
+      "basico/mod10/.dockerignore"
+    ],
+    "mod10/lab/migrations-0001.sql": [
+      "basico/mod10/crates/catalogo-api/migrations/0001_criar_itens.sql",
+      "basico/mod10/exemplos/migrations/0001_criar_itens.sql"
+    ],
+    "mod10/observabilidade.rs": [
+      "basico/mod10/exemplos/src/bin/observabilidade.rs"
+    ],
+    "mod10/serde-json.rs": [
+      "basico/mod10/exemplos/src/bin/serde-json.rs"
+    ],
+    "mod10/sqlx-pool.rs": [
+      "basico/mod10/exemplos/src/bin/sqlx-pool.rs"
+    ],
+    "mod10/sqlx-repo.rs": [
+      "basico/mod10/exemplos/src/bin/sqlx-repo.rs"
+    ],
+    "mod10/tokio-basico.rs": [
+      "basico/mod10/exemplos/src/bin/tokio-basico.rs"
+    ],
+    "mod10/tracing-basico.rs": [
+      "basico/mod10/exemplos/src/bin/tracing-basico.rs"
+    ],
+    "mod10/tracing-json.rs": [
+      "basico/mod10/exemplos/src/bin/tracing-json.rs"
+    ],
+    "mod11/atomics.rs": [
+      "intermediario/mod11/aulas/atomics.rs"
+    ],
+    "mod11/canais.rs": [
+      "intermediario/mod11/aulas/canais.rs"
+    ],
+    "mod11/erro-e0373.rs": [
+      "intermediario/mod11/nao-compila/erro-e0373.rs"
+    ],
+    "mod11/estado-compartilhado.rs": [
+      "intermediario/mod11/aulas/estado-compartilhado.rs"
+    ],
+    "mod11/importador-inicial.rs": [
+      "intermediario/mod11/laboratorio/importador-inicial.rs"
+    ],
+    "mod11/spawn-join-panic.rs": [
+      "intermediario/mod11/aulas/spawn-join-panic.rs"
+    ],
+    "mod11/spawn-join.rs": [
+      "intermediario/mod11/aulas/spawn-join.rs"
+    ],
+    "mod11/threads-scope.rs": [
+      "intermediario/mod11/aulas/threads-scope.rs"
+    ],
+    "mod12/canais-tokio.rs": [
+      "intermediario/mod12/aulas/canais-tokio.rs"
+    ],
+    "mod12/cancelamento.rs": [
+      "intermediario/mod12/aulas/cancelamento.rs"
+    ],
+    "mod12/lab/passo-1-fila-solucao.rs": [
+      "intermediario/mod12/laboratorio/passo-1-fila-solucao.rs"
+    ],
+    "mod12/lab/passo-1-fila.rs": [
+      "intermediario/mod12/laboratorio/passo-1-fila.rs"
+    ],
+    "mod12/lab/passo-2-workers-solucao.rs": [
+      "intermediario/mod12/laboratorio/passo-2-workers-solucao.rs"
+    ],
+    "mod12/lab/passo-2-workers.rs": [
+      "intermediario/mod12/laboratorio/passo-2-workers.rs"
+    ],
+    "mod12/lab/passo-3-timeout-retry-solucao.rs": [
+      "intermediario/mod12/laboratorio/passo-3-timeout-retry-solucao.rs"
+    ],
+    "mod12/lab/passo-3-timeout-retry.rs": [
+      "intermediario/mod12/laboratorio/passo-3-timeout-retry.rs"
+    ],
+    "mod12/lab/passo-4-semaphore-solucao.rs": [
+      "intermediario/mod12/laboratorio/passo-4-semaphore-solucao.rs"
+    ],
+    "mod12/lab/passo-4-semaphore.rs": [
+      "intermediario/mod12/laboratorio/passo-4-semaphore.rs"
+    ],
+    "mod12/lab/passo-5-shutdown-solucao.rs": [
+      "intermediario/mod12/laboratorio/passo-5-shutdown-solucao.rs"
+    ],
+    "mod12/lab/passo-5-shutdown.rs": [
+      "intermediario/mod12/laboratorio/passo-5-shutdown.rs"
+    ],
+    "mod12/local-futures.rs": [
+      "intermediario/mod12/aulas/local-futures.rs"
+    ],
+    "mod12/retry-backoff.rs": [
+      "intermediario/mod12/aulas/retry-backoff.rs"
+    ],
+    "mod12/runtime-manual.rs": [
+      "intermediario/mod12/aulas/runtime-manual.rs"
+    ],
+    "mod12/runtime-tasks.rs": [
+      "intermediario/mod12/aulas/runtime-tasks.rs"
+    ],
+    "mod13/exportacao.rs": [
+      "intermediario/mod13/aulas/exportacao.rs"
+    ],
+    "mod13/lab/passo-1-macro-solucao.rs": [
+      "intermediario/mod13/laboratorio/passo-1-macro-solucao.rs"
+    ],
+    "mod13/lab/passo-1-macro.rs": [
+      "intermediario/mod13/laboratorio/passo-1-macro.rs"
+    ],
+    "mod13/lab/passo-2-repeticao-solucao.rs": [
+      "intermediario/mod13/laboratorio/passo-2-repeticao-solucao.rs"
+    ],
+    "mod13/lab/passo-2-repeticao.rs": [
+      "intermediario/mod13/laboratorio/passo-2-repeticao.rs"
+    ],
+    "mod13/lab/passo-3-exportacao-solucao.rs": [
+      "intermediario/mod13/laboratorio/passo-3-exportacao-solucao.rs"
+    ],
+    "mod13/lab/passo-3-exportacao.rs": [
+      "intermediario/mod13/laboratorio/passo-3-exportacao.rs"
+    ],
+    "mod13/lab/passo-4-http-solucao.rs": [
+      "intermediario/mod13/laboratorio/passo-4-http-solucao.rs"
+    ],
+    "mod13/lab/passo-4-http.rs": [
+      "intermediario/mod13/laboratorio/passo-4-http.rs"
+    ],
+    "mod13/macro-basico.rs": [
+      "intermediario/mod13/aulas/macro-basico.rs"
+    ],
+    "mod13/proc-macro-codigo.rs": [
+      "intermediario/mod13/proc-macro/src/lib.rs"
+    ],
+    "mod13/proc-macro-uso.rs": [
+      "intermediario/mod13/aulas/proc-macro-uso.rs"
+    ],
+    "mod13/quando-nao-usar.rs": [
+      "intermediario/mod13/aulas/quando-nao-usar.rs"
+    ],
+    "mod13/repeticao-higiene.rs": [
+      "intermediario/mod13/aulas/repeticao-higiene.rs"
+    ],
+    "mod14/filtro-dinamico.rs": [
+      "intermediario/mod14/aulas/filtro-dinamico.rs"
+    ],
+    "mod14/isolamento-serializavel.rs": [
+      "intermediario/mod14/aulas/isolamento-serializavel.rs"
+    ],
+    "mod14/lab/passo-1-pool-migrations-solucao.rs": [
+      "intermediario/mod14/laboratorio/passo-1-pool-migrations-solucao.rs"
+    ],
+    "mod14/lab/passo-1-pool-migrations.rs": [
+      "intermediario/mod14/laboratorio/passo-1-pool-migrations.rs"
+    ],
+    "mod14/lab/passo-2-repositorio-solucao.rs": [
+      "intermediario/mod14/laboratorio/passo-2-repositorio-solucao.rs"
+    ],
+    "mod14/lab/passo-2-repositorio.rs": [
+      "intermediario/mod14/laboratorio/passo-2-repositorio.rs"
+    ],
+    "mod14/lab/passo-3-transacao-solucao.rs": [
+      "intermediario/mod14/laboratorio/passo-3-transacao-solucao.rs"
+    ],
+    "mod14/lab/passo-3-transacao.rs": [
+      "intermediario/mod14/laboratorio/passo-3-transacao.rs"
+    ],
+    "mod14/lab/passo-4-upsert-erros-solucao.rs": [
+      "intermediario/mod14/laboratorio/passo-4-upsert-erros-solucao.rs"
+    ],
+    "mod14/lab/passo-4-upsert-erros.rs": [
+      "intermediario/mod14/laboratorio/passo-4-upsert-erros.rs"
+    ],
+    "mod14/pool-migrations.rs": [
+      "intermediario/mod14/aulas/pool-migrations.rs"
+    ],
+    "mod14/postgres-pool.rs": [
+      "intermediario/mod14/aulas/postgres-pool.rs"
+    ],
+    "mod14/queries-compile-time.rs": [
+      "intermediario/mod14/aulas/queries-compile-time.rs"
+    ],
+    "mod14/transacao-estoque.rs": [
+      "intermediario/mod14/aulas/transacao-estoque.rs"
+    ],
+    "mod14/upsert-erros.rs": [
+      "intermediario/mod14/aulas/upsert-erros.rs"
+    ],
+    "mod15/api-error.rs": [
+      "intermediario/mod15/aulas/api-error.rs"
+    ],
+    "mod15/camadas-dominio.rs": [
+      "intermediario/mod15/aulas/camadas-dominio.rs"
+    ],
+    "mod15/config-tipada.rs": [
+      "intermediario/mod15/aulas/config-tipada.rs"
+    ],
+    "mod15/erros-camada.rs": [
+      "intermediario/mod15/aulas/erros-camada.rs"
+    ],
+    "mod15/injecao-manual.rs": [
+      "intermediario/mod15/aulas/injecao-manual.rs"
+    ],
+    "mod15/lab/passo-1-dominio-solucao.rs": [
+      "intermediario/mod15/laboratorio/passo-1-dominio-solucao.rs"
+    ],
+    "mod15/lab/passo-1-dominio.rs": [
+      "intermediario/mod15/laboratorio/passo-1-dominio.rs"
+    ],
+    "mod15/lab/passo-2-dto-serde-solucao.rs": [
+      "intermediario/mod15/laboratorio/passo-2-dto-serde-solucao.rs"
+    ],
+    "mod15/lab/passo-2-dto-serde.rs": [
+      "intermediario/mod15/laboratorio/passo-2-dto-serde.rs"
+    ],
+    "mod15/lab/passo-3-config-solucao.rs": [
+      "intermediario/mod15/laboratorio/passo-3-config-solucao.rs"
+    ],
+    "mod15/lab/passo-3-config.rs": [
+      "intermediario/mod15/laboratorio/passo-3-config.rs"
+    ],
+    "mod15/lab/passo-4-composicao-solucao.rs": [
+      "intermediario/mod15/laboratorio/passo-4-composicao-solucao.rs"
+    ],
+    "mod15/lab/passo-4-composicao.rs": [
+      "intermediario/mod15/laboratorio/passo-4-composicao.rs"
+    ],
+    "mod15/main-catalogo-api.rs": [
+      "intermediario/mod15/aulas/main-catalogo-api.rs"
+    ],
+    "mod15/serde-flatten.rs": [
+      "intermediario/mod15/aulas/serde-flatten.rs"
+    ],
+    "mod15/serde-formatos.rs": [
+      "intermediario/mod15/aulas/serde-formatos.rs"
+    ],
+    "mod15/serde-try-from.rs": [
+      "intermediario/mod15/aulas/serde-try-from.rs"
+    ],
+    "mod16/consumidor-idempotente.rs": [
+      "intermediario/mod16/exemplos/consumidor-idempotente.rs"
+    ],
+    "mod16/lab/passo-1-publicar-consumir.rs": [
+      "intermediario/mod16/lab/passo-1-publicar-consumir.rs"
+    ],
+    "mod16/lab/passo-1-solucao.rs": [
+      "intermediario/mod16/lab/passo-1-solucao.rs"
+    ],
+    "mod16/lab/passo-2-ack-dlq.rs": [
+      "intermediario/mod16/lab/passo-2-ack-dlq.rs"
+    ],
+    "mod16/lab/passo-2-solucao.rs": [
+      "intermediario/mod16/lab/passo-2-solucao.rs"
+    ],
+    "mod16/lab/passo-3-idempotencia.rs": [
+      "intermediario/mod16/lab/passo-3-idempotencia.rs"
+    ],
+    "mod16/lab/passo-3-solucao.rs": [
+      "intermediario/mod16/lab/passo-3-solucao.rs"
+    ],
+    "mod16/lab/passo-4-shutdown.rs": [
+      "intermediario/mod16/lab/passo-4-shutdown.rs"
+    ],
+    "mod16/lab/passo-4-solucao.rs": [
+      "intermediario/mod16/lab/passo-4-solucao.rs"
+    ],
+    "mod16/mensagem-contrato.rs": [
+      "intermediario/mod16/exemplos/mensagem-contrato.rs"
+    ],
+    "mod16/rabbitmq-consumidor-dlq.rs": [
+      "intermediario/mod16/exemplos/rabbitmq-consumidor-dlq.rs"
+    ],
+    "mod16/rabbitmq-produtor.rs": [
+      "intermediario/mod16/exemplos/rabbitmq-produtor.rs"
+    ],
+    "mod16/sqs-consumidor.rs": [
+      "intermediario/mod16/exemplos/sqs-consumidor.rs"
+    ],
+    "mod16/sqs-fifo.rs": [
+      "intermediario/mod16/exemplos/sqs-fifo.rs"
+    ],
+    "mod16/sqs-fila-redrive.rs": [
+      "intermediario/mod16/exemplos/sqs-fila-redrive.rs"
+    ],
+    "mod16/worker-shutdown.rs": [
+      "intermediario/mod16/exemplos/worker-shutdown.rs"
+    ],
+    "mod17/auth-extractor.rs": [
+      "intermediario/mod17/exemplos/auth-extractor.rs"
+    ],
+    "mod17/auth-senha.rs": [
+      "intermediario/mod17/exemplos/auth-senha.rs"
+    ],
+    "mod17/entrada-validada.rs": [
+      "intermediario/mod17/exemplos/entrada-validada.rs"
+    ],
+    "mod17/lab/passo-1-fronteira.rs": [
+      "intermediario/mod17/lab/passo-1-fronteira.rs"
+    ],
+    "mod17/lab/passo-1-solucao.rs": [
+      "intermediario/mod17/lab/passo-1-solucao.rs"
+    ],
+    "mod17/lab/passo-2-segredos-headers.rs": [
+      "intermediario/mod17/lab/passo-2-segredos-headers.rs"
+    ],
+    "mod17/lab/passo-2-solucao.rs": [
+      "intermediario/mod17/lab/passo-2-solucao.rs"
+    ],
+    "mod17/lab/passo-3-auth.rs": [
+      "intermediario/mod17/lab/passo-3-auth.rs"
+    ],
+    "mod17/lab/passo-3-solucao.rs": [
+      "intermediario/mod17/lab/passo-3-solucao.rs"
+    ],
+    "mod17/lab/passo-4-auditoria.rs": [
+      "intermediario/mod17/lab/passo-4-auditoria.rs"
+    ],
+    "mod17/lab/passo-4-solucao.rs": [
+      "intermediario/mod17/lab/passo-4-solucao.rs"
+    ],
+    "mod17/logs-redacao.rs": [
+      "intermediario/mod17/exemplos/logs-redacao.rs"
+    ],
+    "mod17/segredos-cors.rs": [
+      "intermediario/mod17/exemplos/segredos-cors.rs"
+    ],
+    "mod18/alocacoes-clones.rs": [
+      "intermediario/mod18/aulas/exemplos/alocacoes-clones.rs"
+    ],
+    "mod18/alvo-profiling.rs": [
+      "intermediario/mod18/aulas/exemplos/alvo-profiling.rs"
+    ],
+    "mod18/async-bloqueio.rs": [
+      "intermediario/mod18/aulas/exemplos/async-bloqueio.rs"
+    ],
+    "mod18/bench-criterio.rs": [
+      "intermediario/mod18/aulas/benches/bench-criterio.rs"
+    ],
+    "mod18/black-box.rs": [
+      "intermediario/mod18/aulas/exemplos/black-box.rs"
+    ],
+    "mod18/dhat-exemplo.rs": [
+      "intermediario/mod18/aulas/exemplos/dhat-exemplo.rs"
+    ],
+    "mod18/lab/bench-passo-1.rs": [
+      "intermediario/mod18/lab/benches/passo-1.rs"
+    ],
+    "mod18/lab/bench-passo-4.rs": [
+      "intermediario/mod18/lab/benches/passo-4.rs"
+    ],
+    "mod18/lab/passo-1-baseline.rs": [
+      "intermediario/mod18/lab/snippets/passo-1-baseline.rs"
+    ],
+    "mod18/lab/passo-1-solucao.rs": [
+      "intermediario/mod18/lab/src/bin/passo-1.rs"
+    ],
+    "mod18/lab/passo-2-diagnostico.rs": [
+      "intermediario/mod18/lab/snippets/passo-2-diagnostico.rs"
+    ],
+    "mod18/lab/passo-2-solucao.rs": [
+      "intermediario/mod18/lab/src/bin/passo-2.rs"
+    ],
+    "mod18/lab/passo-3-otimizacao.rs": [
+      "intermediario/mod18/lab/snippets/passo-3-otimizacao.rs"
+    ],
+    "mod18/lab/passo-3-solucao.rs": [
+      "intermediario/mod18/lab/src/bin/passo-3.rs"
+    ],
+    "mod18/lab/passo-4-release-validacao.rs": [
+      "intermediario/mod18/lab/snippets/passo-4-release-validacao.rs"
+    ],
+    "mod18/lab/passo-4-solucao.rs": [
+      "intermediario/mod18/lab/src/bin/passo-4.rs"
+    ],
+    "mod18/perfil-release.rs": [
+      "intermediario/mod18/aulas/exemplos/perfil-release.rs"
+    ],
+    "mod18/pprof-exemplo.rs": [
+      "intermediario/mod18/aulas/exemplos/pprof-exemplo.rs"
+    ],
+    "mod18/rayon-async.rs": [
+      "intermediario/mod18/aulas/exemplos/rayon-async.rs"
+    ],
+    "mod18/rayon-paralelo.rs": [
+      "intermediario/mod18/aulas/exemplos/rayon-paralelo.rs"
+    ],
+    "mod18/runtime-metricas.rs": [
+      "intermediario/mod18/aulas/exemplos/runtime-metricas.rs"
+    ],
+    "mod2/controle-if.rs": [
+      "basico/mod02/aulas/controle-if.rs"
+    ],
+    "mod2/controle-loops.rs": [
+      "basico/mod02/aulas/controle-loops.rs"
+    ],
+    "mod2/controle-match.rs": [
+      "basico/mod02/aulas/controle-match.rs"
+    ],
+    "mod2/enum-impl.rs": [
+      "basico/mod02/aulas/enum-impl.rs"
+    ],
+    "mod2/enums-option.rs": [
+      "basico/mod02/aulas/enums-option.rs"
+    ],
+    "mod2/hashmap-entry.rs": [
+      "basico/mod02/aulas/hashmap-entry.rs"
+    ],
+    "mod2/hashmap.rs": [
+      "basico/mod02/aulas/hashmap.rs"
+    ],
+    "mod2/lab/crud_hashmap.rs": [
+      "basico/mod02/laboratorio/crud_hashmap.rs"
+    ],
+    "mod2/lab/crud_vec.rs": [
+      "basico/mod02/laboratorio/crud_vec.rs"
+    ],
+    "mod2/lab/desafio-solucao.rs": [
+      "basico/mod02/laboratorio/desafio-solucao.rs"
+    ],
+    "mod2/lab/desafio.rs": [
+      "basico/mod02/laboratorio/desafio.rs"
+    ],
+    "mod2/lab/pratica-controle-fluxo-solucao.rs": [
+      "basico/mod02/laboratorio/pratica-controle-fluxo-solucao.rs"
+    ],
+    "mod2/lab/pratica-controle-fluxo.rs": [
+      "basico/mod02/laboratorio/pratica-controle-fluxo.rs"
+    ],
+    "mod2/lab/pratica-formas-solucao.rs": [
+      "basico/mod02/laboratorio/pratica-formas-solucao.rs"
+    ],
+    "mod2/lab/pratica-formas.rs": [
+      "basico/mod02/laboratorio/pratica-formas.rs"
+    ],
+    "mod2/lab/pratica-mapas-solucao.rs": [
+      "basico/mod02/laboratorio/pratica-mapas-solucao.rs"
+    ],
+    "mod2/lab/pratica-mapas.rs": [
+      "basico/mod02/laboratorio/pratica-mapas.rs"
+    ],
+    "mod2/lab/pratica-structs-solucao.rs": [
+      "basico/mod02/laboratorio/pratica-structs-solucao.rs"
+    ],
+    "mod2/lab/pratica-structs.rs": [
+      "basico/mod02/laboratorio/pratica-structs.rs"
+    ],
+    "mod2/lab/pratica-vetores-solucao.rs": [
+      "basico/mod02/laboratorio/pratica-vetores-solucao.rs"
+    ],
+    "mod2/lab/pratica-vetores.rs": [
+      "basico/mod02/laboratorio/pratica-vetores.rs"
+    ],
+    "mod2/option.rs": [
+      "basico/mod02/aulas/option.rs"
+    ],
+    "mod2/structs-basico.rs": [
+      "basico/mod02/aulas/structs-basico.rs"
+    ],
+    "mod2/structs-metodos.rs": [
+      "basico/mod02/aulas/structs-metodos.rs"
+    ],
+    "mod2/structs-mut.rs": [
+      "basico/mod02/aulas/structs-mut.rs"
+    ],
+    "mod2/vec-get.rs": [
+      "basico/mod02/aulas/vec-get.rs"
+    ],
+    "mod2/vec-iteracao.rs": [
+      "basico/mod02/aulas/vec-iteracao.rs"
+    ],
+    "mod2/vec.rs": [
+      "basico/mod02/aulas/vec.rs"
+    ],
+    "mod3/design-estados.rs": [
+      "basico/mod03/aulas/design-estados.rs"
+    ],
+    "mod3/design-newtype.rs": [
+      "basico/mod03/aulas/design-newtype.rs"
+    ],
+    "mod3/funcoes-expressao.rs": [
+      "basico/mod03/aulas/funcoes-expressao.rs"
+    ],
+    "mod3/funcoes-retorno.rs": [
+      "basico/mod03/aulas/funcoes-retorno.rs"
+    ],
+    "mod3/funcoes.rs": [
+      "basico/mod03/aulas/funcoes.rs"
+    ],
+    "mod3/if-let.rs": [
+      "basico/mod03/aulas/if-let.rs"
+    ],
+    "mod3/lab/desafio-solucao.rs": [
+      "basico/mod03/laboratorio/desafio-solucao.rs"
+    ],
+    "mod3/lab/desafio.rs": [
+      "basico/mod03/laboratorio/desafio.rs"
+    ],
+    "mod3/lab/passo-1-funcoes-solucao.rs": [
+      "basico/mod03/laboratorio/passo-1-funcoes-solucao.rs"
+    ],
+    "mod3/lab/passo-1-funcoes.rs": [
+      "basico/mod03/laboratorio/passo-1-funcoes.rs"
+    ],
+    "mod3/lab/passo-2-retorno-solucao.rs": [
+      "basico/mod03/laboratorio/passo-2-retorno-solucao.rs"
+    ],
+    "mod3/lab/passo-2-retorno.rs": [
+      "basico/mod03/laboratorio/passo-2-retorno.rs"
+    ],
+    "mod3/lab/passo-3-metodos-solucao.rs": [
+      "basico/mod03/laboratorio/passo-3-metodos-solucao.rs"
+    ],
+    "mod3/lab/passo-3-metodos.rs": [
+      "basico/mod03/laboratorio/passo-3-metodos.rs"
+    ],
+    "mod3/lab/passo-4-match-solucao.rs": [
+      "basico/mod03/laboratorio/passo-4-match-solucao.rs"
+    ],
+    "mod3/lab/passo-4-match.rs": [
+      "basico/mod03/laboratorio/passo-4-match.rs"
+    ],
+    "mod3/lab/passo-5-if-let-solucao.rs": [
+      "basico/mod03/laboratorio/passo-5-if-let-solucao.rs"
+    ],
+    "mod3/lab/passo-5-if-let.rs": [
+      "basico/mod03/laboratorio/passo-5-if-let.rs"
+    ],
+    "mod3/lab/passo-6-crud-refatorado-solucao.rs": [
+      "basico/mod03/laboratorio/passo-6-crud-refatorado-solucao.rs"
+    ],
+    "mod3/lab/passo-6-crud-refatorado.rs": [
+      "basico/mod03/laboratorio/passo-6-crud-refatorado.rs"
+    ],
+    "mod3/let-else.rs": [
+      "basico/mod03/aulas/let-else.rs"
+    ],
+    "mod3/metodos-associados.rs": [
+      "basico/mod03/aulas/metodos-associados.rs"
+    ],
+    "mod3/metodos-self.rs": [
+      "basico/mod03/aulas/metodos-self.rs"
+    ],
+    "mod3/metodos.rs": [
+      "basico/mod03/aulas/metodos.rs"
+    ],
+    "mod3/patterns-binding.rs": [
+      "basico/mod03/aulas/patterns-binding.rs"
+    ],
+    "mod3/patterns-estruturas.rs": [
+      "basico/mod03/aulas/patterns-estruturas.rs"
+    ],
+    "mod3/patterns-guards.rs": [
+      "basico/mod03/aulas/patterns-guards.rs"
+    ],
+    "mod3/while-let.rs": [
+      "basico/mod03/aulas/while-let.rs"
+    ],
+    "mod4/clone-copy.rs": [
+      "basico/mod04/aulas/clone-copy.rs"
+    ],
+    "mod4/drop-ordem.rs": [
+      "basico/mod04/aulas/drop-ordem.rs"
+    ],
+    "mod4/lab/desafio-solucao.rs": [
+      "basico/mod04/laboratorio/desafio-solucao.rs"
+    ],
+    "mod4/lab/desafio.rs": [
+      "basico/mod04/laboratorio/desafio.rs"
+    ],
+    "mod4/lab/passo-1-emprestar-solucao.rs": [
+      "basico/mod04/laboratorio/passo-1-emprestar-solucao.rs"
+    ],
+    "mod4/lab/passo-1-emprestar.rs": [
+      "basico/mod04/laboratorio/passo-1-emprestar.rs"
+    ],
+    "mod4/lab/passo-2-mut-solucao.rs": [
+      "basico/mod04/laboratorio/passo-2-mut-solucao.rs"
+    ],
+    "mod4/lab/passo-2-mut.rs": [
+      "basico/mod04/laboratorio/passo-2-mut.rs"
+    ],
+    "mod4/lab/passo-3-str-solucao.rs": [
+      "basico/mod04/laboratorio/passo-3-str-solucao.rs"
+    ],
+    "mod4/lab/passo-3-str.rs": [
+      "basico/mod04/laboratorio/passo-3-str.rs"
+    ],
+    "mod4/lab/passo-4-slices-solucao.rs": [
+      "basico/mod04/laboratorio/passo-4-slices-solucao.rs"
+    ],
+    "mod4/lab/passo-4-slices.rs": [
+      "basico/mod04/laboratorio/passo-4-slices.rs"
+    ],
+    "mod4/lab/passo-5-lifetimes-solucao.rs": [
+      "basico/mod04/laboratorio/passo-5-lifetimes-solucao.rs"
+    ],
+    "mod4/lab/passo-5-lifetimes.rs": [
+      "basico/mod04/laboratorio/passo-5-lifetimes.rs"
+    ],
+    "mod4/lifetime-elision.rs": [
+      "basico/mod04/aulas/lifetime-elision.rs"
+    ],
+    "mod4/lifetime-longest.rs": [
+      "basico/mod04/aulas/lifetime-longest.rs"
+    ],
+    "mod4/lifetime-static.rs": [
+      "basico/mod04/aulas/lifetime-static.rs"
+    ],
+    "mod4/lifetime-struct.rs": [
+      "basico/mod04/aulas/lifetime-struct.rs"
+    ],
+    "mod4/memoria-valores.rs": [
+      "basico/mod04/aulas/memoria-valores.rs"
+    ],
+    "mod4/move.rs": [
+      "basico/mod04/aulas/move.rs"
+    ],
+    "mod4/nll.rs": [
+      "basico/mod04/aulas/nll.rs"
+    ],
+    "mod4/primeira-palavra.rs": [
+      "basico/mod04/aulas/primeira-palavra.rs"
+    ],
+    "mod4/reborrow.rs": [
+      "basico/mod04/aulas/reborrow.rs"
+    ],
+    "mod4/referencias.rs": [
+      "basico/mod04/aulas/referencias.rs"
+    ],
+    "mod4/slices-ranges.rs": [
+      "basico/mod04/aulas/slices-ranges.rs"
+    ],
+    "mod4/slices-vetor.rs": [
+      "basico/mod04/aulas/slices-vetor.rs"
+    ],
+    "mod4/string-capacidade.rs": [
+      "basico/mod04/aulas/string-capacidade.rs"
+    ],
+    "mod4/temporarios-2024.rs": [
+      "basico/mod04/aulas/temporarios-2024.rs"
+    ],
+    "mod5/associated-type.rs": [
+      "basico/mod05/aulas/associated-type.rs"
+    ],
+    "mod5/bounds.rs": [
+      "basico/mod05/aulas/bounds.rs"
+    ],
+    "mod5/dyn-associated.rs": [
+      "basico/mod05/aulas/dyn-associated.rs"
+    ],
+    "mod5/dyn-box.rs": [
+      "basico/mod05/aulas/dyn-box.rs"
+    ],
+    "mod5/dyn-param.rs": [
+      "basico/mod05/aulas/dyn-param.rs"
+    ],
+    "mod5/from-into.rs": [
+      "basico/mod05/aulas/from-into.rs"
+    ],
+    "mod5/generics-funcao.rs": [
+      "basico/mod05/aulas/generics-funcao.rs"
+    ],
+    "mod5/generics-monomorphization.rs": [
+      "basico/mod05/aulas/generics-monomorphization.rs"
+    ],
+    "mod5/generics-struct.rs": [
+      "basico/mod05/aulas/generics-struct.rs"
+    ],
+    "mod5/impl-trait-retorno.rs": [
+      "basico/mod05/aulas/impl-trait-retorno.rs"
+    ],
+    "mod5/lab/desafio-solucao.rs": [
+      "basico/mod05/laboratorio/desafio-solucao.rs"
+    ],
+    "mod5/lab/desafio.rs": [
+      "basico/mod05/laboratorio/desafio.rs"
+    ],
+    "mod5/lab/passo-1-traits-solucao.rs": [
+      "basico/mod05/laboratorio/passo-1-traits-solucao.rs"
+    ],
+    "mod5/lab/passo-1-traits.rs": [
+      "basico/mod05/laboratorio/passo-1-traits.rs"
+    ],
+    "mod5/lab/passo-2-generico-solucao.rs": [
+      "basico/mod05/laboratorio/passo-2-generico-solucao.rs"
+    ],
+    "mod5/lab/passo-2-generico.rs": [
+      "basico/mod05/laboratorio/passo-2-generico.rs"
+    ],
+    "mod5/lab/passo-3-default-solucao.rs": [
+      "basico/mod05/laboratorio/passo-3-default-solucao.rs"
+    ],
+    "mod5/lab/passo-3-default.rs": [
+      "basico/mod05/laboratorio/passo-3-default.rs"
+    ],
+    "mod5/lab/passo-4-dyn-solucao.rs": [
+      "basico/mod05/laboratorio/passo-4-dyn-solucao.rs"
+    ],
+    "mod5/lab/passo-4-dyn.rs": [
+      "basico/mod05/laboratorio/passo-4-dyn.rs"
+    ],
+    "mod5/lab/passo-5-generica-solucao.rs": [
+      "basico/mod05/laboratorio/passo-5-generica-solucao.rs"
+    ],
+    "mod5/lab/passo-5-generica.rs": [
+      "basico/mod05/laboratorio/passo-5-generica.rs"
+    ],
+    "mod5/traits-default.rs": [
+      "basico/mod05/aulas/traits-default.rs"
+    ],
+    "mod5/traits-resumo.rs": [
+      "basico/mod05/aulas/traits-resumo.rs"
+    ],
+    "mod5/traits-std.rs": [
+      "basico/mod05/aulas/traits-std.rs"
+    ],
+    "mod6/anyhow-exemplo.rs": [
+      "basico/mod06/aulas/anyhow-exemplo.rs"
+    ],
+    "mod6/erro-api.rs": [
+      "basico/mod06/aulas/erro-api.rs"
+    ],
+    "mod6/erro-customizado.rs": [
+      "basico/mod06/aulas/erro-customizado.rs"
+    ],
+    "mod6/erro-source.rs": [
+      "basico/mod06/aulas/erro-source.rs"
+    ],
+    "mod6/lab/desafio-solucao.rs": [
+      "basico/mod06/laboratorio/desafio-solucao.rs"
+    ],
+    "mod6/lab/desafio.rs": [
+      "basico/mod06/laboratorio/desafio.rs"
+    ],
+    "mod6/lab/passo-1-question-mark-solucao.rs": [
+      "basico/mod06/laboratorio/passo-1-question-mark-solucao.rs"
+    ],
+    "mod6/lab/passo-1-question-mark.rs": [
+      "basico/mod06/laboratorio/passo-1-question-mark.rs"
+    ],
+    "mod6/lab/passo-2-erro-customizado-solucao.rs": [
+      "basico/mod06/laboratorio/passo-2-erro-customizado-solucao.rs"
+    ],
+    "mod6/lab/passo-2-erro-customizado.rs": [
+      "basico/mod06/laboratorio/passo-2-erro-customizado.rs"
+    ],
+    "mod6/lab/passo-3-thiserror-solucao.rs": [
+      "basico/mod06/laboratorio/passo-3-thiserror-solucao.rs"
+    ],
+    "mod6/lab/passo-3-thiserror.rs": [
+      "basico/mod06/laboratorio/passo-3-thiserror.rs"
+    ],
+    "mod6/lab/passo-4-anyhow-solucao.rs": [
+      "basico/mod06/laboratorio/passo-4-anyhow-solucao.rs"
+    ],
+    "mod6/lab/passo-4-anyhow.rs": [
+      "basico/mod06/laboratorio/passo-4-anyhow.rs"
+    ],
+    "mod6/lab/passo-5-tracing-solucao.rs": [
+      "basico/mod06/laboratorio/passo-5-tracing-solucao.rs"
+    ],
+    "mod6/lab/passo-5-tracing.rs": [
+      "basico/mod06/laboratorio/passo-5-tracing.rs"
+    ],
+    "mod6/option-vs-result.rs": [
+      "basico/mod06/aulas/option-vs-result.rs"
+    ],
+    "mod6/question-mark.rs": [
+      "basico/mod06/aulas/question-mark.rs"
+    ],
+    "mod6/question-option.rs": [
+      "basico/mod06/aulas/question-option.rs"
+    ],
+    "mod6/result-basico.rs": [
+      "basico/mod06/aulas/result-basico.rs"
+    ],
+    "mod6/thiserror-exemplo.rs": [
+      "basico/mod06/aulas/thiserror-exemplo.rs"
+    ],
+    "mod6/tracing-exemplo.rs": [
+      "basico/mod06/aulas/tracing-exemplo.rs"
+    ],
+    "mod7/btreemap.rs": [
+      "basico/mod07/aulas/btreemap.rs"
+    ],
+    "mod7/btreeset.rs": [
+      "basico/mod07/aulas/btreeset.rs"
+    ],
+    "mod7/closures-colecoes.rs": [
+      "basico/mod07/aulas/closures-colecoes.rs"
+    ],
+    "mod7/closures-move.rs": [
+      "basico/mod07/aulas/closures-move.rs"
+    ],
+    "mod7/closures.rs": [
+      "basico/mod07/aulas/closures.rs"
+    ],
+    "mod7/collect.rs": [
+      "basico/mod07/aulas/collect.rs"
+    ],
+    "mod7/fold-partition.rs": [
+      "basico/mod07/aulas/fold-partition.rs"
+    ],
+    "mod7/hashset.rs": [
+      "basico/mod07/aulas/hashset.rs"
+    ],
+    "mod7/impl-iterator-retorno.rs": [
+      "basico/mod07/aulas/impl-iterator-retorno.rs"
+    ],
+    "mod7/iterator-adapters.rs": [
+      "basico/mod07/aulas/iterator-adapters.rs"
+    ],
+    "mod7/iterator-basico.rs": [
+      "basico/mod07/aulas/iterator-basico.rs"
+    ],
+    "mod7/iterator-custom.rs": [
+      "basico/mod07/aulas/iterator-custom.rs"
+    ],
+    "mod7/lab/desafio-solucao.rs": [
+      "basico/mod07/laboratorio/desafio-solucao.rs"
+    ],
+    "mod7/lab/desafio.rs": [
+      "basico/mod07/laboratorio/desafio.rs"
+    ],
+    "mod7/lab/passo-1-colecoes-solucao.rs": [
+      "basico/mod07/laboratorio/passo-1-colecoes-solucao.rs"
+    ],
+    "mod7/lab/passo-1-colecoes.rs": [
+      "basico/mod07/laboratorio/passo-1-colecoes.rs"
+    ],
+    "mod7/lab/passo-2-closures-solucao.rs": [
+      "basico/mod07/laboratorio/passo-2-closures-solucao.rs"
+    ],
+    "mod7/lab/passo-2-closures.rs": [
+      "basico/mod07/laboratorio/passo-2-closures.rs"
+    ],
+    "mod7/lab/passo-3-iteradores-solucao.rs": [
+      "basico/mod07/laboratorio/passo-3-iteradores-solucao.rs"
+    ],
+    "mod7/lab/passo-3-iteradores.rs": [
+      "basico/mod07/laboratorio/passo-3-iteradores.rs"
+    ],
+    "mod7/lab/passo-4-collect-solucao.rs": [
+      "basico/mod07/laboratorio/passo-4-collect-solucao.rs"
+    ],
+    "mod7/lab/passo-4-collect.rs": [
+      "basico/mod07/laboratorio/passo-4-collect.rs"
+    ],
+    "mod7/lab/passo-5-fold-solucao.rs": [
+      "basico/mod07/laboratorio/passo-5-fold-solucao.rs"
+    ],
+    "mod7/lab/passo-5-fold.rs": [
+      "basico/mod07/laboratorio/passo-5-fold.rs"
+    ],
+    "mod7/vec-capacidade.rs": [
+      "basico/mod07/aulas/vec-capacidade.rs"
+    ],
+    "mod7/vec-slices.rs": [
+      "basico/mod07/aulas/vec-slices.rs"
+    ],
+    "mod8/bin-export-exemplo.rs": [
+      "basico/mod08/exemplos/crud/src/bin/export.rs"
+    ],
+    "mod8/features.rs": [
+      "basico/mod08/exemplos/crud/src/bin/features.rs"
+    ],
+    "mod8/lab/crud-cli-main.rs": [
+      "basico/mod08/crates/crud-cli/src/main.rs"
+    ],
+    "mod8/lab/crud-core-dominio.rs": [
+      "basico/mod08/crates/crud-core/src/dominio.rs"
+    ],
+    "mod8/lab/crud-core-repositorio.rs": [
+      "basico/mod08/crates/crud-core/src/repositorio.rs"
+    ],
+    "mod8/lab/crud-store.rs": [
+      "basico/mod08/crates/crud-core/src/store.rs"
+    ],
+    "mod8/lab/semente.rs": [
+      "basico/mod08/crates/crud-cli/src/bin/semente.rs"
+    ],
+    "mod8/lib-exemplo.rs": [
+      "basico/mod08/exemplos/crud/src/lib.rs"
+    ],
+    "mod8/main-exemplo.rs": [
+      "basico/mod08/exemplos/crud/src/main.rs"
+    ],
+    "mod8/modulos.rs": [
+      "basico/mod08/exemplos/crud/src/bin/modulos.rs"
+    ],
+    "mod8/use-reexport.rs": [
+      "basico/mod08/exemplos/crud/src/bin/use-reexport.rs"
+    ],
+    "mod9/asserts.rs": [
+      "basico/mod09/exemplos/demos/src/bin/asserts.rs"
+    ],
+    "mod9/clippy.rs": [
+      "basico/mod09/exemplos/demos/src/bin/clippy.rs"
+    ],
+    "mod9/doc-tests.rs": [
+      "basico/mod09/exemplos/calculadora/src/lib.rs"
+    ],
+    "mod9/fixtures-demo.rs": [
+      "basico/mod09/exemplos/demos/src/bin/fixtures-demo.rs"
+    ],
+    "mod9/fixtures-tabela.rs": [
+      "basico/mod09/crates/crud-core/tests/fixtures_tabela.rs"
+    ],
+    "mod9/lab/doc-test-lib.rs": [
+      "basico/mod09/crates/crud-core/src/lib.rs"
+    ],
+    "mod9/lab/dominio-testes.rs": [
+      "basico/mod09/crates/crud-core/src/dominio.rs"
+    ],
+    "mod9/lab/integracao-testes.rs": [
+      "basico/mod09/crates/crud-core/tests/repositorio.rs"
+    ],
+    "mod9/lab/repositorio-testes.rs": [
+      "basico/mod09/crates/crud-core/src/repositorio.rs"
+    ],
+    "mod9/testes-integracao.rs": [
+      "basico/mod09/crates/crud-core/tests/integracao.rs"
+    ],
+    "mod9/testes-unitarios.rs": [
+      "basico/mod09/exemplos/desconto/src/lib.rs"
+    ]
+  },
+  "adaptados": {
+    "mod10/lab/Dockerfile": {
+      "destino": "basico/mod10/crates/catalogo-api/Dockerfile",
+      "motivo": "Acrescenta o membro exemplos (Cargo.toml e placeholder) à camada de cache do workspace."
+    },
+    "mod10/lab/workspace-Cargo.toml": {
+      "destino": "basico/mod10/Cargo.toml",
+      "motivo": "Acrescenta o membro exemplos e a dependência serde_json usada pelos exemplos de aula."
+    },
+    "mod8/lab/crud-core-lib.rs": {
+      "destino": "basico/mod08/crates/crud-core/src/lib.rs",
+      "motivo": "Acrescenta o trecho do passo 4 do laboratório: #[cfg(feature = \"store\")] pub mod store;."
+    },
+    "mod9/lab/common-mod.rs": {
+      "destino": "basico/mod09/crates/crud-core/tests/common/mod.rs",
+      "motivo": "Reúne os helpers de tests/common/mod.rs dos snippets de aula e de laboratório em um único módulo compartilhado."
+    },
+    "mod9/tests-common-mod.rs": {
+      "destino": "basico/mod09/crates/crud-core/tests/common/mod.rs",
+      "motivo": "Reúne os helpers de tests/common/mod.rs dos snippets de aula e de laboratório em um único módulo compartilhado."
+    }
+  }
+}

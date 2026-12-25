@@ -1,0 +1,3 @@
+ambiente = "desenvolvimento"
+porta = 3000
+database_url = "postgres://catalogo:catalogo@localhost:5432/catalogo"

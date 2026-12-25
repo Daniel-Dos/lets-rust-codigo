@@ -1,0 +1,118 @@
+[package]
+name = "lets-rust-mod03"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[[bin]]
+name = "aula-design-estados"
+path = "aulas/design-estados.rs"
+
+[[bin]]
+name = "aula-design-newtype"
+path = "aulas/design-newtype.rs"
+
+[[bin]]
+name = "aula-funcoes-expressao"
+path = "aulas/funcoes-expressao.rs"
+
+[[bin]]
+name = "aula-funcoes-retorno"
+path = "aulas/funcoes-retorno.rs"
+
+[[bin]]
+name = "aula-funcoes"
+path = "aulas/funcoes.rs"
+
+[[bin]]
+name = "aula-if-let"
+path = "aulas/if-let.rs"
+
+[[bin]]
+name = "aula-let-else"
+path = "aulas/let-else.rs"
+
+[[bin]]
+name = "aula-metodos-associados"
+path = "aulas/metodos-associados.rs"
+
+[[bin]]
+name = "aula-metodos-self"
+path = "aulas/metodos-self.rs"
+
+[[bin]]
+name = "aula-metodos"
+path = "aulas/metodos.rs"
+
+[[bin]]
+name = "aula-patterns-binding"
+path = "aulas/patterns-binding.rs"
+
+[[bin]]
+name = "aula-patterns-estruturas"
+path = "aulas/patterns-estruturas.rs"
+
+[[bin]]
+name = "aula-patterns-guards"
+path = "aulas/patterns-guards.rs"
+
+[[bin]]
+name = "aula-while-let"
+path = "aulas/while-let.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-passo-1-funcoes-solucao"
+path = "laboratorio/passo-1-funcoes-solucao.rs"
+
+[[bin]]
+name = "lab-passo-1-funcoes"
+path = "laboratorio/passo-1-funcoes.rs"
+
+[[bin]]
+name = "lab-passo-2-retorno-solucao"
+path = "laboratorio/passo-2-retorno-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-retorno"
+path = "laboratorio/passo-2-retorno.rs"
+
+[[bin]]
+name = "lab-passo-3-metodos-solucao"
+path = "laboratorio/passo-3-metodos-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-metodos"
+path = "laboratorio/passo-3-metodos.rs"
+
+[[bin]]
+name = "lab-passo-4-match-solucao"
+path = "laboratorio/passo-4-match-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-match"
+path = "laboratorio/passo-4-match.rs"
+
+[[bin]]
+name = "lab-passo-5-if-let-solucao"
+path = "laboratorio/passo-5-if-let-solucao.rs"
+
+[[bin]]
+name = "lab-passo-5-if-let"
+path = "laboratorio/passo-5-if-let.rs"
+
+[[bin]]
+name = "lab-passo-6-crud-refatorado-solucao"
+path = "laboratorio/passo-6-crud-refatorado-solucao.rs"
+
+[[bin]]
+name = "lab-passo-6-crud-refatorado"
+path = "laboratorio/passo-6-crud-refatorado.rs"

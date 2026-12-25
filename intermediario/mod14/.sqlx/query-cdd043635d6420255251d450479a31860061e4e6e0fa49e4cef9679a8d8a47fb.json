@@ -1,0 +1,16 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO produtos (sku, nome, preco_centavos)\n           VALUES ($1, $2, $3)\n           ON CONFLICT (sku) DO UPDATE\n           SET nome = EXCLUDED.nome, preco_centavos = EXCLUDED.preco_centavos",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Text",
+        "Text",
+        "Int8"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "cdd043635d6420255251d450479a31860061e4e6e0fa49e4cef9679a8d8a47fb"
+}

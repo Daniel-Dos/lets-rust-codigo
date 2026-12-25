@@ -1,0 +1,58 @@
+[package]
+name = "mod8-lab"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rayon.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bin]]
+name = "passo-1"
+path = "src/bin/passo-1.rs"
+
+[[bin]]
+name = "passo-2"
+path = "src/bin/passo-2.rs"
+
+[[bin]]
+name = "passo-3"
+path = "src/bin/passo-3.rs"
+
+[[bin]]
+name = "passo-4"
+path = "src/bin/passo-4.rs"
+
+[[bin]]
+name = "passo-1-inicial"
+path = "snippets/passo-1-baseline.rs"
+
+[[bin]]
+name = "passo-2-inicial"
+path = "snippets/passo-2-diagnostico.rs"
+
+[[bin]]
+name = "passo-3-inicial"
+path = "snippets/passo-3-otimizacao.rs"
+
+[[bin]]
+name = "passo-4-inicial"
+path = "snippets/passo-4-release-validacao.rs"
+
+[[bench]]
+name = "passo-1"
+path = "benches/passo-1.rs"
+harness = false
+
+[[bench]]
+name = "passo-4"
+path = "benches/passo-4.rs"
+harness = false

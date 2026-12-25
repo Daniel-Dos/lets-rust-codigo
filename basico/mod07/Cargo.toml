@@ -1,0 +1,110 @@
+[package]
+name = "lets-rust-mod07"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[[bin]]
+name = "aula-btreemap"
+path = "aulas/btreemap.rs"
+
+[[bin]]
+name = "aula-btreeset"
+path = "aulas/btreeset.rs"
+
+[[bin]]
+name = "aula-closures-colecoes"
+path = "aulas/closures-colecoes.rs"
+
+[[bin]]
+name = "aula-closures-move"
+path = "aulas/closures-move.rs"
+
+[[bin]]
+name = "aula-closures"
+path = "aulas/closures.rs"
+
+[[bin]]
+name = "aula-collect"
+path = "aulas/collect.rs"
+
+[[bin]]
+name = "aula-fold-partition"
+path = "aulas/fold-partition.rs"
+
+[[bin]]
+name = "aula-hashset"
+path = "aulas/hashset.rs"
+
+[[bin]]
+name = "aula-impl-iterator-retorno"
+path = "aulas/impl-iterator-retorno.rs"
+
+[[bin]]
+name = "aula-iterator-adapters"
+path = "aulas/iterator-adapters.rs"
+
+[[bin]]
+name = "aula-iterator-basico"
+path = "aulas/iterator-basico.rs"
+
+[[bin]]
+name = "aula-iterator-custom"
+path = "aulas/iterator-custom.rs"
+
+[[bin]]
+name = "aula-vec-capacidade"
+path = "aulas/vec-capacidade.rs"
+
+[[bin]]
+name = "aula-vec-slices"
+path = "aulas/vec-slices.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-passo-1-colecoes-solucao"
+path = "laboratorio/passo-1-colecoes-solucao.rs"
+
+[[bin]]
+name = "lab-passo-1-colecoes"
+path = "laboratorio/passo-1-colecoes.rs"
+
+[[bin]]
+name = "lab-passo-2-closures-solucao"
+path = "laboratorio/passo-2-closures-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-closures"
+path = "laboratorio/passo-2-closures.rs"
+
+[[bin]]
+name = "lab-passo-3-iteradores-solucao"
+path = "laboratorio/passo-3-iteradores-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-iteradores"
+path = "laboratorio/passo-3-iteradores.rs"
+
+[[bin]]
+name = "lab-passo-4-collect-solucao"
+path = "laboratorio/passo-4-collect-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-collect"
+path = "laboratorio/passo-4-collect.rs"
+
+[[bin]]
+name = "lab-passo-5-fold-solucao"
+path = "laboratorio/passo-5-fold-solucao.rs"
+
+[[bin]]
+name = "lab-passo-5-fold"
+path = "laboratorio/passo-5-fold.rs"

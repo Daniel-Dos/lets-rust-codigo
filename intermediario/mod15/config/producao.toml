@@ -1,0 +1,4 @@
+ambiente = "producao"
+porta = 8080
+pool_max = 20
+pool_timeout_ms = 5000

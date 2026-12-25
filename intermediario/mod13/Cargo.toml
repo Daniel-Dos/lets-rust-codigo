@@ -1,0 +1,67 @@
+[workspace]
+members = ["proc-macro"]
+resolver = "3"
+
+[package]
+name = "intermediario-mod13"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+autobins = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[bin]]
+name = "aula-macro-basico"
+path = "aulas/macro-basico.rs"
+
+[[bin]]
+name = "aula-repeticao-higiene"
+path = "aulas/repeticao-higiene.rs"
+
+[[bin]]
+name = "aula-exportacao"
+path = "aulas/exportacao.rs"
+
+[[bin]]
+name = "aula-proc-macro-uso"
+path = "aulas/proc-macro-uso.rs"
+
+[[bin]]
+name = "aula-quando-nao-usar"
+path = "aulas/quando-nao-usar.rs"
+
+[[bin]]
+name = "lab-passo-1-macro"
+path = "laboratorio/passo-1-macro.rs"
+
+[[bin]]
+name = "lab-passo-1-macro-solucao"
+path = "laboratorio/passo-1-macro-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-repeticao"
+path = "laboratorio/passo-2-repeticao.rs"
+
+[[bin]]
+name = "lab-passo-2-repeticao-solucao"
+path = "laboratorio/passo-2-repeticao-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-exportacao"
+path = "laboratorio/passo-3-exportacao.rs"
+
+[[bin]]
+name = "lab-passo-3-exportacao-solucao"
+path = "laboratorio/passo-3-exportacao-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-http"
+path = "laboratorio/passo-4-http.rs"
+
+[[bin]]
+name = "lab-passo-4-http-solucao"
+path = "laboratorio/passo-4-http-solucao.rs"

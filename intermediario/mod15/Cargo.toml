@@ -1,0 +1,101 @@
+[workspace]
+members = ["catalogo-api"]
+resolver = "3"
+
+[package]
+name = "lets-rust-mod15"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+axum = "0.8.9"
+catalogo-api = { path = "catalogo-api" }
+config = { version = "0.15.27", default-features = false, features = ["toml"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9.1", default-features = false, features = [
+    "runtime-tokio",
+    "postgres",
+    "migrate",
+    "macros",
+] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = [
+    "macros",
+    "rt-multi-thread",
+    "net",
+    "signal",
+] }
+toml = "1"
+tracing = "0.1.44"
+
+[[bin]]
+name = "aula-camadas-dominio"
+path = "aulas/camadas-dominio.rs"
+
+[[bin]]
+name = "aula-injecao-manual"
+path = "aulas/injecao-manual.rs"
+
+[[bin]]
+name = "aula-main-catalogo-api"
+path = "aulas/main-catalogo-api.rs"
+
+[[bin]]
+name = "aula-serde-flatten"
+path = "aulas/serde-flatten.rs"
+
+[[bin]]
+name = "aula-serde-try-from"
+path = "aulas/serde-try-from.rs"
+
+[[bin]]
+name = "aula-serde-formatos"
+path = "aulas/serde-formatos.rs"
+
+[[bin]]
+name = "aula-config-tipada"
+path = "aulas/config-tipada.rs"
+
+[[bin]]
+name = "aula-erros-camada"
+path = "aulas/erros-camada.rs"
+
+[[bin]]
+name = "aula-api-error"
+path = "aulas/api-error.rs"
+
+[[bin]]
+name = "lab-passo-1-dominio"
+path = "laboratorio/passo-1-dominio.rs"
+
+[[bin]]
+name = "lab-passo-1-dominio-solucao"
+path = "laboratorio/passo-1-dominio-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-dto-serde"
+path = "laboratorio/passo-2-dto-serde.rs"
+
+[[bin]]
+name = "lab-passo-2-dto-serde-solucao"
+path = "laboratorio/passo-2-dto-serde-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-config"
+path = "laboratorio/passo-3-config.rs"
+
+[[bin]]
+name = "lab-passo-3-config-solucao"
+path = "laboratorio/passo-3-config-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-composicao"
+path = "laboratorio/passo-4-composicao.rs"
+
+[[bin]]
+name = "lab-passo-4-composicao-solucao"
+path = "laboratorio/passo-4-composicao-solucao.rs"

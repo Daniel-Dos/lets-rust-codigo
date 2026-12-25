@@ -1,0 +1,100 @@
+[package]
+name = "lets-rust-mod06"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[dependencies]
+anyhow = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[[bin]]
+name = "aula-anyhow-exemplo"
+path = "aulas/anyhow-exemplo.rs"
+
+[[bin]]
+name = "aula-erro-api"
+path = "aulas/erro-api.rs"
+
+[[bin]]
+name = "aula-erro-customizado"
+path = "aulas/erro-customizado.rs"
+
+[[bin]]
+name = "aula-erro-source"
+path = "aulas/erro-source.rs"
+
+[[bin]]
+name = "aula-option-vs-result"
+path = "aulas/option-vs-result.rs"
+
+[[bin]]
+name = "aula-question-mark"
+path = "aulas/question-mark.rs"
+
+[[bin]]
+name = "aula-question-option"
+path = "aulas/question-option.rs"
+
+[[bin]]
+name = "aula-result-basico"
+path = "aulas/result-basico.rs"
+
+[[bin]]
+name = "aula-thiserror-exemplo"
+path = "aulas/thiserror-exemplo.rs"
+
+[[bin]]
+name = "aula-tracing-exemplo"
+path = "aulas/tracing-exemplo.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-passo-1-question-mark-solucao"
+path = "laboratorio/passo-1-question-mark-solucao.rs"
+
+[[bin]]
+name = "lab-passo-1-question-mark"
+path = "laboratorio/passo-1-question-mark.rs"
+
+[[bin]]
+name = "lab-passo-2-erro-customizado-solucao"
+path = "laboratorio/passo-2-erro-customizado-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-erro-customizado"
+path = "laboratorio/passo-2-erro-customizado.rs"
+
+[[bin]]
+name = "lab-passo-3-thiserror-solucao"
+path = "laboratorio/passo-3-thiserror-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-thiserror"
+path = "laboratorio/passo-3-thiserror.rs"
+
+[[bin]]
+name = "lab-passo-4-anyhow-solucao"
+path = "laboratorio/passo-4-anyhow-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-anyhow"
+path = "laboratorio/passo-4-anyhow.rs"
+
+[[bin]]
+name = "lab-passo-5-tracing-solucao"
+path = "laboratorio/passo-5-tracing-solucao.rs"
+
+[[bin]]
+name = "lab-passo-5-tracing"
+path = "laboratorio/passo-5-tracing.rs"

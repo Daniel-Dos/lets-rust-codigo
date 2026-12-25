@@ -1,0 +1,11 @@
+[package]
+name = "crud-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lints.rust]
+# `tests/common/mod.rs` é compilado em cada teste de integração, e cada
+# arquivo usa apenas um dos helpers.
+dead_code = "allow"

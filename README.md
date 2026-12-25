@@ -1,0 +1,143 @@
+# Let's Rust — códigos das aulas
+
+Projetos Cargo com os exemplos e laboratórios do curso **Let's Rust**, trilhas
+básica e intermediária. Cada módulo é um projeto independente (pacote ou
+workspace) com o próprio `Cargo.toml`, `Cargo.lock` e `README.md`, espelhando os
+snippets de `static/code/` do repositório do curso.
+
+- **Site do curso:** <https://daniel-dos.github.io/rust/>
+- **Repositório do site:** <https://github.com/Daniel-Dos/rust>
+- **Projeto final das trilhas:** <https://github.com/Daniel-Dos/desafio-final-rust>
+
+## Módulos
+
+### Trilha básica (`basico/`)
+
+| Módulo | Tema | Projeto | Código |
+| --- | --- | --- | --- |
+| 01 | Introdução e fundamentos da linguagem Rust | [`basico/mod01`](basico/mod01/) | [`mod1`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod1) |
+| 02 | Controle de fluxo, coleções e modelagem de dados | [`basico/mod02`](basico/mod02/) | [`mod2`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod2) |
+| 03 | Funções, métodos e pattern matching | [`basico/mod03`](basico/mod03/) | [`mod3`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod3) |
+| 04 | Ownership, borrowing e lifetimes | [`basico/mod04`](basico/mod04/) | [`mod4`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod4) |
+| 05 | Traits e generics | [`basico/mod05`](basico/mod05/) | [`mod5`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod5) |
+| 06 | Tratamento de erros | [`basico/mod06`](basico/mod06/) | [`mod6`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod6) |
+| 07 | Coleções e iteradores | [`basico/mod07`](basico/mod07/) | [`mod7`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod7) |
+| 08 | Módulos, crates e Cargo | [`basico/mod08`](basico/mod08/) | [`mod8`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod8) |
+| 09 | Testes e qualidade de código | [`basico/mod09`](basico/mod09/) | [`mod9`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod9) |
+| 10 | Web, async e deploy | [`basico/mod10`](basico/mod10/) | [`mod10`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod10) |
+
+### Trilha intermediária (`intermediario/`)
+
+| Módulo do curso | Módulo no repo | Tema | Projeto | Código |
+| --- | --- | --- | --- | --- |
+| 01 | `mod11` | Threads, escopo, canais, estado compartilhado e atomics | [`intermediario/mod11`](intermediario/mod11/) | [`mod11`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod11) |
+| 02 | `mod12` | Async e Tokio avançados | [`intermediario/mod12`](intermediario/mod12/) | [`mod12`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod12) |
+| 03 | `mod13` | Macros (`macro_rules!` e proc macros) | [`intermediario/mod13`](intermediario/mod13/) | [`mod13`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod13) |
+| 04 | `mod14` | Postgres e `sqlx` | [`intermediario/mod14`](intermediario/mod14/) | [`mod14`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod14) |
+| 05 | `mod15` | Arquitetura em camadas e `serde` | [`intermediario/mod15`](intermediario/mod15/) | [`mod15`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod15) |
+| 06 | `mod16` | Mensageria (RabbitMQ, SQS e idempotência) | [`intermediario/mod16`](intermediario/mod16/) | [`mod16`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod16) |
+| 07 | `mod17` | Segurança | [`intermediario/mod17`](intermediario/mod17/) | [`mod17`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod17) |
+| 08 | `mod18` | Performance e profiling | [`intermediario/mod18`](intermediario/mod18/) | [`mod18`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod18) |
+
+A numeração global (`mod11` a `mod18`) acompanha as pastas de `static/code/` do
+site. As soluções dos projetos finais ficam apenas no
+[`desafio-final-rust`](https://github.com/Daniel-Dos/desafio-final-rust); este
+repositório traz exemplos das aulas e laboratórios opcionais.
+
+## Requisitos
+
+- **Rust 1.100** com `rustfmt` e `clippy` — fixado em
+  [`rust-toolchain.toml`](rust-toolchain.toml); o `rustup` baixa a versão ao
+  entrar em qualquer módulo.
+- **Python 3** apenas para o script de espelhamento.
+- Serviços externos (**Postgres**, **RabbitMQ**, **Floci/SQS** ou **Docker**)
+  são opcionais: nenhum módulo precisa deles para compilar ou rodar `cargo test`.
+  Eles só são necessários para executar os exemplos que conectam de fato a um
+  serviço, e cada README de módulo indica endereço, variável e schema.
+
+## Como usar
+
+Cada módulo é independente; entre no diretório dele antes de rodar qualquer
+comando.
+
+```bash
+cd basico/mod01
+
+# valida todos os alvos (bins, libs, benches, testes) e roda os testes
+cargo check --workspace --all-targets
+cargo test --workspace
+
+# executa um binário (os nomes dos alvos estão no README e no Cargo.toml)
+cargo run --bin aula-hello-world
+```
+
+Para validar os 18 módulos de uma vez:
+
+```bash
+./scripts/validar.sh
+```
+
+Os nomes dos binários seguem `aula-<arquivo>` (exemplos de aula) e
+`lab-<passo>` (laboratório; `lab-passo-N-inicial` e `lab-passo-N-solucao` quando
+o exercício tem gabarito). O `README.md` de cada módulo traz a tabela
+arquivo → binário → comando.
+
+Os snippets são cópias fiéis dos arquivos do site, inclusive da formatação
+didática. Por isso o repositório **não** roda `rustfmt` nem `clippy` como
+critério; o que vale é compilar sem erros e testes passando. Alguns `Cargo.toml`
+desligam lints de código não usado ou imports não usados para manter os
+exemplos idênticos ao site.
+
+## Exceções e pontos de atenção
+
+- `intermediario/mod11/nao-compila/erro-e0373.rs`: snippet que **não compila de
+  propósito** (erro E0373, borrow sem `move`). Fica fora do build; o comando para
+  reproduzir o erro está no README do módulo.
+- `basico/mod08` e `intermediario/mod15`: os snippets de exemplo formam
+  workspaces com crates de apoio (`crud-core`/`crud-cli` e `catalogo-api`) para
+  que os exemplos da aula compilem como projetos reais.
+- `intermediario/mod14`: usa cache `.sqlx` offline; `cargo check`/`cargo test`
+  não precisam de Postgres. Para rodar os exemplos, suba um Postgres e aplique
+  as migrations em `migrations/`.
+- `intermediario/mod16`: aulas e lab usam RabbitMQ, Floci/SQS e Postgres; os
+  stubs iniciais do lab compilam e imprimem o passo pendente.
+- `intermediario/mod17`: as soluções usam Postgres para executar; compilam sem
+  ele.
+- `intermediario/mod18`: benchmarks com `criterion` e o exemplo de `pprof`
+  precisam de perfis de compilação (`cargo bench` em `aulas/` e `lab/`; veja o
+  README do módulo). A validação padrão usa `cargo check --workspace --all-targets`
+  e `cargo test --workspace`; `cargo bench --no-run` compila os benchmarks no
+  perfil de bench.
+- `basico/mod10`: o laboratório inclui `compose.yaml`, `Dockerfile` e CI do
+  projeto `catalogo`; o build Docker não é executado na validação.
+
+## Espelhamento
+
+A fonte de verdade dos snippets é `static/code/` do repositório do site. O
+script [`scripts/espelhar.py`](scripts/espelhar.py) usa
+[`scripts/mapa.json`](scripts/mapa.json) para copiar cada arquivo do site para o
+destino dentro dos projetos Cargo:
+
+```bash
+# verifica se todos os snippets do site estão mapeados e idênticos aos do repo
+python3 scripts/espelhar.py --site-dir ../Rust-curso-pt-br --check
+
+# recopia os arquivos fiéis (rode após atualizar snippets no site)
+python3 scripts/espelhar.py --site-dir ../Rust-curso-pt-br
+```
+
+O mapa separa:
+
+- **`arquivos`**: cópias fiéis, conferidas byte a byte;
+- **`adaptados`**: arquivos derivados de um snippet com ajuste mínimo de
+  scaffold (ex.: `Cargo.toml` de workspace com um membro extra, `Dockerfile`,
+  `lib.rs` com `mod store` e `tests/common/mod.rs` unificado). O script confere
+  que o destino existe e o motivo do ajuste fica registrado no próprio mapa.
+
+A CI em [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda a checagem
+do espelhamento contra o site e valida cada módulo (`cargo check --workspace
+--all-targets` e `cargo test --workspace`) em uma matriz de 18 jobs.
+
+## Licença
+
+[MIT](LICENSE).

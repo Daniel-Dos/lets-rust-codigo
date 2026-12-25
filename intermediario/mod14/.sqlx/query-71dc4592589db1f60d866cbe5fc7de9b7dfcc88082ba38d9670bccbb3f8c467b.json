@@ -1,0 +1,28 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT estoque FROM produtos WHERE sku = $1 FOR UPDATE",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "estoque",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "produtos",
+            "name": "estoque"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Text"
+      ]
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "71dc4592589db1f60d866cbe5fc7de9b7dfcc88082ba38d9670bccbb3f8c467b"
+}

@@ -1,0 +1,80 @@
+[package]
+name = "intermediario-mod12"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+autobins = false
+
+[lints.rust]
+# Os passos iniciais do laboratório são incompletos de propósito e algumas
+# soluções mantêm campos do enunciado sem ler todos; os snippets são cópia
+# fiel do site, então o aviso de dead_code fica desligado neste módulo.
+dead_code = "allow"
+
+[dependencies]
+tokio = { version = "1.54.1", features = ["macros", "rt", "rt-multi-thread", "time", "sync"] }
+
+[[bin]]
+name = "aula-runtime-tasks"
+path = "aulas/runtime-tasks.rs"
+
+[[bin]]
+name = "aula-cancelamento"
+path = "aulas/cancelamento.rs"
+
+[[bin]]
+name = "aula-retry-backoff"
+path = "aulas/retry-backoff.rs"
+
+[[bin]]
+name = "aula-canais-tokio"
+path = "aulas/canais-tokio.rs"
+
+[[bin]]
+name = "aula-local-futures"
+path = "aulas/local-futures.rs"
+
+[[bin]]
+name = "aula-runtime-manual"
+path = "aulas/runtime-manual.rs"
+
+[[bin]]
+name = "lab-passo-1-fila"
+path = "laboratorio/passo-1-fila.rs"
+
+[[bin]]
+name = "lab-passo-1-fila-solucao"
+path = "laboratorio/passo-1-fila-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-workers"
+path = "laboratorio/passo-2-workers.rs"
+
+[[bin]]
+name = "lab-passo-2-workers-solucao"
+path = "laboratorio/passo-2-workers-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-timeout-retry"
+path = "laboratorio/passo-3-timeout-retry.rs"
+
+[[bin]]
+name = "lab-passo-3-timeout-retry-solucao"
+path = "laboratorio/passo-3-timeout-retry-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-semaphore"
+path = "laboratorio/passo-4-semaphore.rs"
+
+[[bin]]
+name = "lab-passo-4-semaphore-solucao"
+path = "laboratorio/passo-4-semaphore-solucao.rs"
+
+[[bin]]
+name = "lab-passo-5-shutdown"
+path = "laboratorio/passo-5-shutdown.rs"
+
+[[bin]]
+name = "lab-passo-5-shutdown-solucao"
+path = "laboratorio/passo-5-shutdown-solucao.rs"

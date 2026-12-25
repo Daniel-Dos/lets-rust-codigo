@@ -1,0 +1,10 @@
+target/
+**/target/
+Cargo.lock.bak
+.env
+*.db
+*.db-shm
+*.db-wal
+data/
+dhat-heap.json
+flamegraph.svg

@@ -1,0 +1,78 @@
+[package]
+name = "lets-rust-mod01"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+[[bin]]
+name = "aula-constantes"
+path = "aulas/constantes.rs"
+
+[[bin]]
+name = "aula-hello-world"
+path = "aulas/hello-world.rs"
+
+[[bin]]
+name = "aula-operadores"
+path = "aulas/operadores.rs"
+
+[[bin]]
+name = "aula-sombreamento"
+path = "aulas/sombreamento.rs"
+
+[[bin]]
+name = "aula-tipos-primitivos"
+path = "aulas/tipos-primitivos.rs"
+
+[[bin]]
+name = "aula-tuplas-arrays"
+path = "aulas/tuplas-arrays.rs"
+
+[[bin]]
+name = "aula-variaveis"
+path = "aulas/variaveis.rs"
+
+[[bin]]
+name = "lab-desafio-solucao"
+path = "laboratorio/desafio-solucao.rs"
+
+[[bin]]
+name = "lab-desafio"
+path = "laboratorio/desafio.rs"
+
+[[bin]]
+name = "lab-hello-world"
+path = "laboratorio/hello-world.rs"
+
+[[bin]]
+name = "lab-shadowing-solucao"
+path = "laboratorio/shadowing-solucao.rs"
+
+[[bin]]
+name = "lab-shadowing"
+path = "laboratorio/shadowing.rs"
+
+[[bin]]
+name = "lab-tipos-solucao"
+path = "laboratorio/tipos-solucao.rs"
+
+[[bin]]
+name = "lab-tipos"
+path = "laboratorio/tipos.rs"
+
+[[bin]]
+name = "lab-tuplas-solucao"
+path = "laboratorio/tuplas-solucao.rs"
+
+[[bin]]
+name = "lab-tuplas"
+path = "laboratorio/tuplas.rs"
+
+[[bin]]
+name = "lab-variaveis-solucao"
+path = "laboratorio/variaveis-solucao.rs"
+
+[[bin]]
+name = "lab-variaveis"
+path = "laboratorio/variaveis.rs"
