@@ -111,7 +111,7 @@ bytes=ping
 | Snippet original | Arquivo no repositório |
 | --- | --- |
 | `lab/passo-1-executor-inicial.rs` | `lab/snapshots/passo-1-executor-inicial.rs` |
-| `lab/passo-1-executor-solucao.rs` | intermediário didático (não é o `executor.rs` final) |
+| `lab/passo-1-executor-solucao.rs` | `lab/intermediarios/passo-1-executor-solucao.rs` |
 | `lab/passo-2-clock-inicial.rs` | `lab/snapshots/passo-2-clock-inicial.rs` |
 | `lab/passo-2-clock-solucao.rs` | `armazem/crates/armazem-runtime/src/clock.rs` |
 | `lab/passo-2-reactor-inicial.rs` | `lab/snapshots/passo-2-reactor-inicial.rs` |
@@ -123,7 +123,7 @@ bytes=ping
 | `lab/passo-3-net-inicial.rs` | `lab/snapshots/passo-3-net-inicial.rs` |
 | `lab/passo-3-net-solucao.rs` | `armazem/crates/armazem-runtime/src/net.rs` |
 | `lab/passo-3-server-inicial.rs` | `lab/snapshots/passo-3-server-inicial.rs` |
-| `lab/passo-3-server-solucao.rs` | intermediário de uma conexão (passo 3) |
+| `lab/passo-3-server-solucao.rs` | `lab/intermediarios/passo-3-server-solucao.rs` |
 | `lab/passo-3-main-solucao.rs` | `armazem/crates/armazem-server/src/main.rs` |
 | `lab/passo-4-sinal-inicial.rs` | `lab/snapshots/passo-4-sinal-inicial.rs` |
 | `lab/passo-4-sinal-solucao.rs` | `armazem/crates/armazem-runtime/src/sinal.rs` |

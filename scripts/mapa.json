@@ -616,6 +616,162 @@
     "mod2/vec.rs": [
       "basico/mod02/aulas/vec.rs"
     ],
+    "mod20/ator-importacao.rs": [
+      "avancado/mod20/aulas/exemplos/ator-importacao.rs"
+    ],
+    "mod20/cas-contador.rs": [
+      "avancado/mod20/aulas/exemplos/cas-contador.rs"
+    ],
+    "mod20/estresse.rs": [
+      "avancado/mod20/aulas/exemplos/estresse.rs"
+    ],
+    "mod20/fila-crossbeam.rs": [
+      "avancado/mod20/aulas/exemplos/fila-crossbeam.rs"
+    ],
+    "mod20/fila-limitada.rs": [
+      "avancado/mod20/aulas/exemplos/fila-limitada.rs"
+    ],
+    "mod20/lab/passo-1-core-inicial.rs": [
+      "avancado/mod20/lab/snapshots/passo-1-core-inicial.rs"
+    ],
+    "mod20/lab/passo-1-core-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod20/lab/passo-2-store-inicial.rs": [
+      "avancado/mod20/lab/snapshots/passo-2-store-inicial.rs"
+    ],
+    "mod20/lab/passo-2-store-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod20/lab/passo-3-importador-inicial.rs": [
+      "avancado/mod20/lab/snapshots/passo-3-importador-inicial.rs"
+    ],
+    "mod20/lab/passo-3-importador-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod20/lab/passo-4-concorrencia-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod20/lab/passo-4-config-inicial.rs": [
+      "avancado/mod20/lab/snapshots/passo-4-config-inicial.rs"
+    ],
+    "mod20/lab/passo-4-config-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod20/lab/passo-4-loom-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod20/lab/passo-4-main-inicial.rs": [
+      "avancado/mod20/lab/snapshots/passo-4-main-inicial.rs"
+    ],
+    "mod20/lab/passo-4-main-solucao.rs": [
+      "avancado/mod20/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod20/loom-modelo.rs": [
+      "avancado/mod20/aulas/tests/loom_modelo.rs"
+    ],
+    "mod20/ordering-release-acquire.rs": [
+      "avancado/mod20/aulas/exemplos/ordering-release-acquire.rs"
+    ],
+    "mod20/sharding.rs": [
+      "avancado/mod20/aulas/exemplos/sharding.rs"
+    ],
+    "mod20/spinlock.rs": [
+      "avancado/mod20/aulas/exemplos/spinlock.rs"
+    ],
+    "mod20/supervisor.rs": [
+      "avancado/mod20/aulas/exemplos/supervisor.rs"
+    ],
+    "mod20/tagged-aba.rs": [
+      "avancado/mod20/aulas/exemplos/tagged-aba.rs"
+    ],
+    "mod21/cancel-safety.rs": [
+      "avancado/mod21/aulas/exemplos/cancel-safety.rs"
+    ],
+    "mod21/cancelamento-drop.rs": [
+      "avancado/mod21/aulas/exemplos/cancelamento-drop.rs"
+    ],
+    "mod21/combinador-seguro.rs": [
+      "avancado/mod21/aulas/exemplos/combinador-seguro.rs"
+    ],
+    "mod21/executor-minimo.rs": [
+      "avancado/mod21/aulas/exemplos/executor-minimo.rs"
+    ],
+    "mod21/future-manual.rs": [
+      "avancado/mod21/aulas/exemplos/future-manual.rs"
+    ],
+    "mod21/lab/passo-1-executor-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-1-executor-inicial.rs"
+    ],
+    "mod21/lab/passo-1-executor-solucao.rs": [
+      "avancado/mod21/lab/intermediarios/passo-1-executor-solucao.rs"
+    ],
+    "mod21/lab/passo-2-clock-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-2-clock-inicial.rs"
+    ],
+    "mod21/lab/passo-2-clock-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod21/lab/passo-2-executor-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod21/lab/passo-2-executor-testes-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod21/lab/passo-2-lib-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod21/lab/passo-2-reactor-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-2-reactor-inicial.rs"
+    ],
+    "mod21/lab/passo-2-reactor-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod21/lab/passo-2-tempo-testes-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod21/lab/passo-3-main-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod21/lab/passo-3-net-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-3-net-inicial.rs"
+    ],
+    "mod21/lab/passo-3-net-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod21/lab/passo-3-server-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-3-server-inicial.rs"
+    ],
+    "mod21/lab/passo-3-server-solucao.rs": [
+      "avancado/mod21/lab/intermediarios/passo-3-server-solucao.rs"
+    ],
+    "mod21/lab/passo-4-server-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-4-server-inicial.rs"
+    ],
+    "mod21/lab/passo-4-server-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod21/lab/passo-4-servidor-testes-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod21/lab/passo-4-sinal-inicial.rs": [
+      "avancado/mod21/lab/snapshots/passo-4-sinal-inicial.rs"
+    ],
+    "mod21/lab/passo-4-sinal-solucao.rs": [
+      "avancado/mod21/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod21/pin-unpin.rs": [
+      "avancado/mod21/aulas/exemplos/pin-unpin.rs"
+    ],
+    "mod21/reactor-mio.rs": [
+      "avancado/mod21/aulas/exemplos/reactor-mio.rs"
+    ],
+    "mod21/teste-deterministico.rs": [
+      "avancado/mod21/aulas/tests/teste_deterministico.rs"
+    ],
+    "mod21/timer-minimo.rs": [
+      "avancado/mod21/aulas/exemplos/timer-minimo.rs"
+    ],
     "mod3/design-estados.rs": [
       "basico/mod03/aulas/design-estados.rs"
     ],
