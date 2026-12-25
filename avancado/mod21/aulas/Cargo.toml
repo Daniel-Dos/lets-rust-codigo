@@ -1,0 +1,45 @@
+[package]
+name = "mod21-aulas"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+mio = { version = "1.2", features = ["net", "os-poll"] }
+
+[[bin]]
+name = "aula-future-manual"
+path = "exemplos/future-manual.rs"
+
+[[bin]]
+name = "aula-executor-minimo"
+path = "exemplos/executor-minimo.rs"
+
+[[bin]]
+name = "aula-pin-unpin"
+path = "exemplos/pin-unpin.rs"
+
+[[bin]]
+name = "aula-combinador-seguro"
+path = "exemplos/combinador-seguro.rs"
+
+[[bin]]
+name = "aula-cancelamento-drop"
+path = "exemplos/cancelamento-drop.rs"
+
+[[bin]]
+name = "aula-cancel-safety"
+path = "exemplos/cancel-safety.rs"
+
+[[bin]]
+name = "aula-timer-minimo"
+path = "exemplos/timer-minimo.rs"
+
+[[bin]]
+name = "aula-reactor-mio"
+path = "exemplos/reactor-mio.rs"

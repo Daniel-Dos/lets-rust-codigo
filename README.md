@@ -44,6 +44,8 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | Módulo do curso | Módulo no repo | Tema | Projeto | Código |
 | --- | --- | --- | --- | --- |
 | 01 | `mod19` | Arquitetura de sistemas e APIs em Rust | [`avancado/mod19`](avancado/mod19/) | [`mod19`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod19) |
+| 02 | `mod20` | Concorrência avançada — memória, lock-free e atores | [`avancado/mod20`](avancado/mod20/) | [`mod20`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod20) |
+| 03 | `mod21` | Internals de async — Future, Pin, runtime e reactor | [`avancado/mod21`](avancado/mod21/) | [`mod21`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod21) |
 
 A numeração global (`mod11` a `mod18` e depois `mod19` em diante) acompanha as
 pastas de `static/code/` do site. As soluções dos projetos finais ficam apenas
@@ -137,6 +139,11 @@ exemplos idênticos ao site.
   `lab/snapshots/` e não fazem parte do build. As soluções dos quatro passos
   são os próprios fontes do workspace `armazem/crates/` (mais os exemplos de
   aula em `aulas/exemplos/`).
+- `avancado/mod20`: acrescenta `armazem-import` e `loom` como dependência de
+  teste; `aulas` usa `crossbeam-queue` e `loom`.
+- `avancado/mod21`: acrescenta `armazem-runtime` (com `mio`) e
+  `armazem-server`; Tokio não é dependência do workspace, apenas comparação na
+  Aula 5.
 
 ## Como a trilha intermediária se conecta ao Módulo 10
 
