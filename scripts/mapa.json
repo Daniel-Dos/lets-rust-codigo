@@ -493,6 +493,45 @@
     "mod18/runtime-metricas.rs": [
       "intermediario/mod18/aulas/exemplos/runtime-metricas.rs"
     ],
+    "mod19/api-publica.rs": [
+      "avancado/mod19/aulas/exemplos/api-publica.rs"
+    ],
+    "mod19/ator-comando.rs": [
+      "avancado/mod19/aulas/exemplos/ator-comando.rs"
+    ],
+    "mod19/config-operacao.rs": [
+      "avancado/mod19/aulas/exemplos/config-operacao.rs"
+    ],
+    "mod19/fronteira-crates.rs": [
+      "avancado/mod19/aulas/exemplos/fronteira-crates.rs"
+    ],
+    "mod19/lab/passo-1-core-inicial.rs": [
+      "avancado/mod19/lab/snapshots/passo-1-core-inicial.rs"
+    ],
+    "mod19/lab/passo-1-core-solucao.rs": [
+      "avancado/mod19/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod19/lab/passo-2-store-inicial.rs": [
+      "avancado/mod19/lab/snapshots/passo-2-store-inicial.rs"
+    ],
+    "mod19/lab/passo-2-store-solucao.rs": [
+      "avancado/mod19/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod19/lab/passo-3-config-inicial.rs": [
+      "avancado/mod19/lab/snapshots/passo-3-config-inicial.rs"
+    ],
+    "mod19/lab/passo-3-config-solucao.rs": [
+      "avancado/mod19/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod19/lab/passo-4-main-inicial.rs": [
+      "avancado/mod19/lab/snapshots/passo-4-main-inicial.rs"
+    ],
+    "mod19/lab/passo-4-main-solucao.rs": [
+      "avancado/mod19/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod19/ownership-handle.rs": [
+      "avancado/mod19/aulas/exemplos/ownership-handle.rs"
+    ],
     "mod2/controle-if.rs": [
       "basico/mod02/aulas/controle-if.rs"
     ],

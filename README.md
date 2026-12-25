@@ -1,9 +1,9 @@
 # Let's Rust — códigos das aulas
 
 Projetos Cargo com os exemplos e laboratórios do curso **Let's Rust**, trilhas
-básica e intermediária. Cada módulo é um projeto independente (pacote ou
-workspace) com o próprio `Cargo.toml`, `Cargo.lock` e `README.md`, espelhando os
-snippets de `static/code/` do repositório do curso.
+básica, intermediária e avançada (em publicação). Cada módulo é um projeto
+independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
+`README.md`, espelhando os snippets de `static/code/` do repositório do curso.
 
 - **Site do curso:** <https://daniel-dos.github.io/rust/>
 - **Repositório do site:** <https://github.com/Daniel-Dos/rust>
@@ -39,10 +39,32 @@ snippets de `static/code/` do repositório do curso.
 | 07 | `mod17` | Segurança | [`intermediario/mod17`](intermediario/mod17/) | [`mod17`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod17) |
 | 08 | `mod18` | Performance e profiling | [`intermediario/mod18`](intermediario/mod18/) | [`mod18`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod18) |
 
-A numeração global (`mod11` a `mod18`) acompanha as pastas de `static/code/` do
-site. As soluções dos projetos finais ficam apenas no
-[`desafio-final-rust`](https://github.com/Daniel-Dos/desafio-final-rust); este
-repositório traz exemplos das aulas e laboratórios opcionais.
+### Trilha avançada (`avancado/`, em publicação)
+
+| Módulo do curso | Módulo no repo | Tema | Projeto | Código |
+| --- | --- | --- | --- | --- |
+| 01 | `mod19` | Arquitetura de sistemas e APIs em Rust | [`avancado/mod19`](avancado/mod19/) | [`mod19`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod19) |
+
+A numeração global (`mod11` a `mod18` e depois `mod19` em diante) acompanha as
+pastas de `static/code/` do site. As soluções dos projetos finais ficam apenas
+no [`desafio-final-rust`](https://github.com/Daniel-Dos/desafio-final-rust);
+este repositório traz exemplos das aulas e laboratórios opcionais.
+
+#### Trilha avançada: `armazem`
+
+O projeto condutor da trilha avançada é o `armazem`, um serviço de
+chave-valor com motor de armazenamento próprio, construído em estágios. O
+`avancado/mod19` é um workspace com:
+
+- `aulas/`: exemplos das cinco aulas (`mod19-aulas`);
+- `armazem/crates/`: o estado final do laboratório — `armazem-core`
+  (domínio, erros e porta), `armazem-store` (adapter em memória) e
+  `armazem-cli` (configuração, composition root e comandos);
+- `lab/snapshots/`: cópias dos arquivos iniciais com `TODO` de cada etapa.
+
+Cada módulo seguinte da trilha avançada evolui esse mesmo workspace, e o
+`desafio-final-rust` recebe a implementação integrada quando a trilha for
+concluída.
 
 ## Requisitos
 
@@ -71,7 +93,7 @@ cargo test --workspace
 cargo run --bin aula-hello-world
 ```
 
-Para validar os 18 módulos de uma vez:
+Para validar os 19 módulos publicados de uma vez:
 
 ```bash
 ./scripts/validar.sh
@@ -110,6 +132,11 @@ exemplos idênticos ao site.
   perfil de bench.
 - `basico/mod10`: o laboratório inclui `compose.yaml`, `Dockerfile` e CI do
   projeto `catalogo`; o build Docker não é executado na validação.
+- `avancado/mod19`: o workspace `avancado/mod19` reúne `aulas`, `armazem-core`,
+  `armazem-store` e `armazem-cli`; os arquivos iniciais com `TODO` ficam em
+  `lab/snapshots/` e não fazem parte do build. As soluções dos quatro passos
+  são os próprios fontes do workspace `armazem/crates/` (mais os exemplos de
+  aula em `aulas/exemplos/`).
 
 ## Como a trilha intermediária se conecta ao Módulo 10
 
@@ -159,7 +186,7 @@ O mapa separa:
 
 A CI em [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda a checagem
 do espelhamento contra o site e valida cada módulo (`cargo check --workspace
---all-targets` e `cargo test --workspace`) em uma matriz de 18 jobs.
+--all-targets` e `cargo test --workspace`) em uma matriz de 19 jobs.
 
 ## Licença
 

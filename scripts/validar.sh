@@ -9,6 +9,7 @@ modulos=(
   basico/mod06 basico/mod07 basico/mod08 basico/mod09 basico/mod10
   intermediario/mod11 intermediario/mod12 intermediario/mod13 intermediario/mod14
   intermediario/mod15 intermediario/mod16 intermediario/mod17 intermediario/mod18
+  avancado/mod19
 )
 
 for modulo in "${modulos[@]}"; do

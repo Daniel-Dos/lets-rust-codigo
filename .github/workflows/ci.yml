@@ -55,6 +55,7 @@ jobs:
           - intermediario/mod16
           - intermediario/mod17
           - intermediario/mod18
+          - avancado/mod19
     steps:
       - name: Checkout
         uses: actions/checkout@v4

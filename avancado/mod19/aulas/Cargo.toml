@@ -1,0 +1,30 @@
+[package]
+name = "mod19-aulas"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "aula-fronteira-crates"
+path = "exemplos/fronteira-crates.rs"
+
+[[bin]]
+name = "aula-api-publica"
+path = "exemplos/api-publica.rs"
+
+[[bin]]
+name = "aula-ownership-handle"
+path = "exemplos/ownership-handle.rs"
+
+[[bin]]
+name = "aula-ator-comando"
+path = "exemplos/ator-comando.rs"
+
+[[bin]]
+name = "aula-config-operacao"
+path = "exemplos/config-operacao.rs"
