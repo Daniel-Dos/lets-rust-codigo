@@ -111,6 +111,29 @@ exemplos idênticos ao site.
 - `basico/mod10`: o laboratório inclui `compose.yaml`, `Dockerfile` e CI do
   projeto `catalogo`; o build Docker não é executado na validação.
 
+## Como a trilha intermediária se conecta ao Módulo 10
+
+No site, o projeto condutor da trilha intermediária é o `catalogo-api` que o
+aluno constrói no Módulo 10 do básico. Cada laboratório intermediário tem uma
+seção **Aplicando no `catalogo-api`** indicando o que muda no próprio projeto
+do aluno a cada módulo (Postgres, camadas, mensageria, segurança e
+performance).
+
+Aqui no `lets-rust-codigo` a organização é outra: cada diretório
+`intermediario/modNN` reúne os snippets daquele módulo como projeto Cargo
+independente, espelhando `static/code/`. Nenhum módulo intermediário depende do
+workspace `basico/mod10` por path, e o crate `catalogo-api` de apoio em
+`intermediario/mod15` é uma versão mínima só para o exemplo do composition root
+compilar. O `mod17` demonstra Argon2id e JWT em exemplos isolados e num
+laboratório com schema próprio, e não altera o `catalogo-api` do Módulo 10.
+
+A implementação integrada de referência da trilha intermediária, com Postgres,
+JWT/Argon2id, RabbitMQ/SQS, observabilidade e profiling, está em
+[`desafio-final-rust/intermediario`](https://github.com/Daniel-Dos/desafio-final-rust/tree/main/intermediario)
+(domínio `biblioteca`). Para acompanhar a continuidade do `catalogo-api`, use o
+seu workspace do Módulo 10 como base e siga as seções do site em cada módulo da
+trilha intermediária.
+
 ## Espelhamento
 
 A fonte de verdade dos snippets é `static/code/` do repositório do site. O

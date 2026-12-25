@@ -77,3 +77,14 @@ Notas:
 - `cargo check` e `cargo test` não abrem conexão com o banco. Se editar as
   queries nas macros ou as migrations, regenere o cache com
   `DATABASE_URL=... cargo sqlx prepare` e versione `.sqlx/` junto.
+
+## Relação com o Módulo 10 do básico
+
+Este módulo reúne exemplos isolados e o laboratório opcional; ele não depende do
+workspace `basico/mod10` nem altera o `catalogo-api` que você construiu lá. A
+evolução contínua do `catalogo-api` descrita no site é feita no seu próprio
+projeto, seguindo a seção **Aplicando no `catalogo-api`** do respectivo
+laboratório. A implementação integrada de referência da trilha intermediária,
+com Postgres, JWT/Argon2id, mensageria e profiling, fica em
+[`desafio-final-rust/intermediario`](https://github.com/Daniel-Dos/desafio-final-rust/tree/main/intermediario)
+(domínio `biblioteca`), não neste diretório.

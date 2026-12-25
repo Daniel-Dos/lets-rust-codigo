@@ -75,3 +75,16 @@ testes.
 - O crate `catalogo-api` usa queries em runtime (`sqlx::query`, `query_as`),
   sem macros verificadas em compilação; por isso não precisa de `.sqlx/` nem
   de banco no build.
+
+## Relação com o Módulo 10 do básico
+
+Este módulo reúne exemplos isolados e o laboratório opcional; ele não depende do
+workspace `basico/mod10` nem altera o `catalogo-api` que você construiu lá. O
+crate de apoio `catalogo-api/` dentro deste diretório é uma versão mínima criada
+apenas para o exemplo do composition root compilar, não é o workspace do Módulo
+10. A evolução contínua do `catalogo-api` descrita no site é feita no seu próprio
+projeto, seguindo a seção **Aplicando no `catalogo-api`** do respectivo
+laboratório. A implementação integrada de referência da trilha intermediária,
+com Postgres, JWT/Argon2id, mensageria e profiling, fica em
+[`desafio-final-rust/intermediario`](https://github.com/Daniel-Dos/desafio-final-rust/tree/main/intermediario)
+(domínio `biblioteca`), não neste diretório.
