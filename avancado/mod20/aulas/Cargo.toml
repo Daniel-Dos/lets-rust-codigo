@@ -1,0 +1,56 @@
+[package]
+name = "mod20-aulas"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+crossbeam-queue = "0.3.14"
+
+[dev-dependencies]
+loom = "0.7.3"
+
+[[bin]]
+name = "aula-ordering-release-acquire"
+path = "exemplos/ordering-release-acquire.rs"
+
+[[bin]]
+name = "aula-cas-contador"
+path = "exemplos/cas-contador.rs"
+
+[[bin]]
+name = "aula-tagged-aba"
+path = "exemplos/tagged-aba.rs"
+
+[[bin]]
+name = "aula-spinlock"
+path = "exemplos/spinlock.rs"
+
+[[bin]]
+name = "aula-fila-limitada"
+path = "exemplos/fila-limitada.rs"
+
+[[bin]]
+name = "aula-fila-crossbeam"
+path = "exemplos/fila-crossbeam.rs"
+
+[[bin]]
+name = "aula-sharding"
+path = "exemplos/sharding.rs"
+
+[[bin]]
+name = "aula-supervisor"
+path = "exemplos/supervisor.rs"
+
+[[bin]]
+name = "aula-estresse"
+path = "exemplos/estresse.rs"
+
+[[bin]]
+name = "aula-ator-importacao"
+path = "exemplos/ator-importacao.rs"
