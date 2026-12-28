@@ -26,8 +26,10 @@ O diretório é um workspace Cargo com dois grupos de pacotes:
 
 Os snippets de `aulas/exemplos/` foram copiados de
 `Rust-curso-pt-br/static/code/mod21/`; `teste-deterministico.rs` fica em
-`aulas/tests/teste_deterministico.rs`. O laboratório usa `std` + `mio`; Tokio
-fica fora das dependências, apenas como comparação na Aula 5.
+`aulas/tests/teste_deterministico.rs` e `tokio-testes.rs` em
+`aulas/tests/tokio_testes.rs`; `tokio-runtime.rs` fica em
+`aulas/exemplos/tokio-runtime.rs`. O laboratório usa `std` + `mio`; Tokio entra
+só no crate `aulas` para os exemplos comparativos da Aula 5.
 
 ## Aulas (`aulas/`)
 
@@ -42,6 +44,8 @@ fica fora das dependências, apenas como comparação na Aula 5.
 | `timer-minimo.rs` | `aulas/exemplos/timer-minimo.rs` | `aula-timer-minimo` |
 | `reactor-mio.rs` | `aulas/exemplos/reactor-mio.rs` | `aula-reactor-mio` |
 | `teste-deterministico.rs` | `aulas/tests/teste_deterministico.rs` | teste `teste_deterministico` |
+| `tokio-runtime.rs` | `aulas/exemplos/tokio-runtime.rs` | `aula-tokio-runtime` (Tokio) |
+| `tokio-testes.rs` | `aulas/tests/tokio_testes.rs` | teste `tokio_testes` (Tokio) |
 
 Exemplos de execução:
 
@@ -54,7 +58,9 @@ cargo run -q -p mod21-aulas --bin aula-cancelamento-drop
 cargo run -q -p mod21-aulas --bin aula-cancel-safety
 cargo run -q -p mod21-aulas --bin aula-timer-minimo
 cargo run -q -p mod21-aulas --bin aula-reactor-mio
+cargo run -q -p mod21-aulas --bin aula-tokio-runtime
 cargo test -p mod21-aulas --test teste_deterministico
+cargo test -p mod21-aulas --test tokio_testes
 ```
 
 Saídas de referência:
@@ -186,7 +192,7 @@ Resumo da suíte:
   de integração TCP em `tests/servidor.rs`;
 - `armazem-core` (6), `armazem-store` (8 + 2 de concorrência + 1 de `loom`),
   `armazem-import` (4) e `armazem-cli` (9) continuam passando como no Módulo 02;
-- `mod21-aulas`: 1 teste em `tests/teste_deterministico.rs`.
+- `mod21-aulas`: 1 teste em `tests/teste_deterministico.rs` e 2 testes com Tokio em `tests/tokio_testes.rs`.
 
 ## Relação com o Módulo 02
 

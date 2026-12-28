@@ -1,4 +1,6 @@
-# Let's Rust — códigos das aulas
+# Let's Rust: códigos das aulas
+
+[![CI](https://github.com/Daniel-Dos/lets-rust-codigo/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel-Dos/lets-rust-codigo/actions/workflows/ci.yml)
 
 Projetos Cargo com os exemplos e laboratórios do curso **Let's Rust**, trilhas
 básica, intermediária e avançada (em publicação). Cada módulo é um projeto
@@ -44,8 +46,8 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | Módulo do curso | Módulo no repo | Tema | Projeto | Código |
 | --- | --- | --- | --- | --- |
 | 01 | `mod19` | Arquitetura de sistemas e APIs em Rust | [`avancado/mod19`](avancado/mod19/) | [`mod19`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod19) |
-| 02 | `mod20` | Concorrência avançada — memória, lock-free e atores | [`avancado/mod20`](avancado/mod20/) | [`mod20`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod20) |
-| 03 | `mod21` | Internals de async — Future, Pin, runtime e reactor | [`avancado/mod21`](avancado/mod21/) | [`mod21`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod21) |
+| 02 | `mod20` | Concorrência avançada (memória, lock-free e atores) | [`avancado/mod20`](avancado/mod20/) | [`mod20`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod20) |
+| 03 | `mod21` | Internals de async (Future, Pin, runtime e reactor) | [`avancado/mod21`](avancado/mod21/) | [`mod21`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod21) |
 
 A numeração global (`mod11` a `mod18` e depois `mod19` em diante) acompanha as
 pastas de `static/code/` do site. As soluções dos projetos finais ficam apenas
@@ -59,7 +61,7 @@ chave-valor com motor de armazenamento próprio, construído em estágios. O
 `avancado/mod19` é um workspace com:
 
 - `aulas/`: exemplos das cinco aulas (`mod19-aulas`);
-- `armazem/crates/`: o estado final do laboratório — `armazem-core`
+- `armazem/crates/`: o estado final do laboratório: `armazem-core`
   (domínio, erros e porta), `armazem-store` (adapter em memória) e
   `armazem-cli` (configuração, composition root e comandos);
 - `lab/snapshots/`: cópias dos arquivos iniciais com `TODO` de cada etapa.
@@ -70,7 +72,7 @@ concluída.
 
 ## Requisitos
 
-- **Rust 1.100** com `rustfmt` e `clippy` — fixado em
+- **Rust 1.100** com `rustfmt` e `clippy`, fixado em
   [`rust-toolchain.toml`](rust-toolchain.toml); o `rustup` baixa a versão ao
   entrar em qualquer módulo.
 - **Python 3** apenas para o script de espelhamento.
@@ -95,7 +97,7 @@ cargo test --workspace
 cargo run --bin aula-hello-world
 ```
 
-Para validar os 19 módulos publicados de uma vez:
+Para validar os 21 módulos publicados de uma vez:
 
 ```bash
 ./scripts/validar.sh
@@ -142,8 +144,9 @@ exemplos idênticos ao site.
 - `avancado/mod20`: acrescenta `armazem-import` e `loom` como dependência de
   teste; `aulas` usa `crossbeam-queue` e `loom`.
 - `avancado/mod21`: acrescenta `armazem-runtime` (com `mio`) e
-  `armazem-server`; Tokio não é dependência do workspace, apenas comparação na
-  Aula 5.
+  `armazem-server`; o Tokio entra só no crate `aulas`, como comparação na
+  Aula 5 (`aula-tokio-runtime` e o teste `tokio_testes`), sem alterar o runtime
+  do `armazem`.
 
 ## Como a trilha intermediária se conecta ao Módulo 10
 

@@ -772,6 +772,12 @@
     "mod21/timer-minimo.rs": [
       "avancado/mod21/aulas/exemplos/timer-minimo.rs"
     ],
+    "mod21/tokio-runtime.rs": [
+      "avancado/mod21/aulas/exemplos/tokio-runtime.rs"
+    ],
+    "mod21/tokio-testes.rs": [
+      "avancado/mod21/aulas/tests/tokio_testes.rs"
+    ],
     "mod3/design-estados.rs": [
       "basico/mod03/aulas/design-estados.rs"
     ],

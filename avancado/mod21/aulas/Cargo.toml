@@ -11,6 +11,10 @@ workspace = true
 
 [dependencies]
 mio = { version = "1.2", features = ["net", "os-poll"] }
+tokio = { version = "1", features = ["rt", "time", "net", "io-util"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt", "time", "test-util"] }
 
 [[bin]]
 name = "aula-future-manual"
@@ -43,3 +47,7 @@ path = "exemplos/timer-minimo.rs"
 [[bin]]
 name = "aula-reactor-mio"
 path = "exemplos/reactor-mio.rs"
+
+[[bin]]
+name = "aula-tokio-runtime"
+path = "exemplos/tokio-runtime.rs"
