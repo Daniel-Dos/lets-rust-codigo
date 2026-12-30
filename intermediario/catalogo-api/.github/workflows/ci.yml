@@ -1,0 +1,229 @@
+name: CI catalogo-api
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-catalogo-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  RUST_BACKTRACE: 1
+
+jobs:
+  qualidade:
+    name: fmt, clippy e testes sem serviços
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar Rust 1.100
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: "1.100"
+          components: rustfmt, clippy
+
+      - name: Cache do Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: catalogo-qualidade
+
+      - name: Formatação
+        run: cargo fmt --all -- --check
+
+      - name: Clippy
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Testes sem serviços
+        run: cargo test --workspace
+
+  release:
+    name: build de release e benchmarks
+    needs: qualidade
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar Rust 1.100
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: "1.100"
+
+      - name: Cache do Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: catalogo-release
+
+      - name: Build de release
+        run: cargo build --release --workspace
+
+      - name: Compilar benchmarks
+        run: cargo bench --no-run --workspace
+
+  dependencias:
+    name: política de dependências
+    needs: qualidade
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar Rust 1.100
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: "1.100"
+
+      - name: Cache do Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: catalogo-deny
+
+      - name: Instalar cargo-deny
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-deny
+
+      - name: Verificar advisories, licenças, bans e fontes
+        run: cargo deny check
+
+  integracao:
+    name: integração com Postgres, RabbitMQ e Redis
+    needs: qualidade
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: catalogo
+          POSTGRES_PASSWORD: catalogo
+          POSTGRES_DB: catalogo
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U catalogo -d catalogo"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+      rabbitmq:
+        image: rabbitmq:4-management-alpine
+        env:
+          RABBITMQ_DEFAULT_USER: guest
+          RABBITMQ_DEFAULT_PASS: guest
+        ports:
+          - 5672:5672
+        options: >-
+          --health-cmd "rabbitmq-diagnostics -q ping"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+      redis:
+        image: redis:8-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://catalogo:catalogo@localhost:5432/catalogo
+      TEST_RABBITMQ_URL: amqp://guest:guest@localhost:5672/%2f
+      TEST_REDIS_URL: redis://localhost:6379/
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar Rust 1.100
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: "1.100"
+
+      - name: Cache do Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: catalogo-integracao
+
+      - name: Testes de integração
+        run: cargo test -p catalogo-api --test integracao --test cache
+
+  cobertura:
+    name: cobertura com cargo-llvm-cov
+    needs: qualidade
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: catalogo
+          POSTGRES_PASSWORD: catalogo
+          POSTGRES_DB: catalogo
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U catalogo -d catalogo"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+      rabbitmq:
+        image: rabbitmq:4-management-alpine
+        env:
+          RABBITMQ_DEFAULT_USER: guest
+          RABBITMQ_DEFAULT_PASS: guest
+        ports:
+          - 5672:5672
+        options: >-
+          --health-cmd "rabbitmq-diagnostics -q ping"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+      redis:
+        image: redis:8-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://catalogo:catalogo@localhost:5432/catalogo
+      TEST_RABBITMQ_URL: amqp://guest:guest@localhost:5672/%2f
+      TEST_REDIS_URL: redis://localhost:6379/
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar Rust 1.100 com llvm-tools
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: "1.100"
+          components: llvm-tools-preview
+
+      - name: Cache do Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: catalogo-cobertura
+
+      - name: Instalar cargo-llvm-cov
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-llvm-cov
+
+      - name: Cobertura com testes de integração
+        run: cargo llvm-cov --workspace --all-targets --lcov --output-path lcov.info
+
+      - name: Publicar relatório de cobertura
+        uses: actions/upload-artifact@v4
+        with:
+          name: cobertura-lcov
+          path: lcov.info
+          if-no-files-found: error

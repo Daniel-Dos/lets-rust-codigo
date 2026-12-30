@@ -53,9 +53,29 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 
 A numeração global acompanha as pastas de `static/code/` do site: a trilha
 intermediária usa `mod11` a `mod18`, o Módulo 09 usa `mod29` e o Módulo 10 usa
-`mod30` (o `mod19` em diante pertence à trilha avançada). As soluções dos projetos finais ficam apenas
-no [`desafio-final-rust`](https://github.com/Daniel-Dos/desafio-final-rust);
-este repositório traz exemplos das aulas e laboratórios opcionais.
+`mod30` (o `mod19` em diante pertence à trilha avançada). As soluções dos
+projetos finais ficam apenas no
+[`desafio-final-rust`](https://github.com/Daniel-Dos/desafio-final-rust);
+este repositório traz exemplos das aulas, laboratórios opcionais e o fio
+condutor acumulativo da trilha intermediária em
+[`intermediario/catalogo-api`](intermediario/catalogo-api/).
+
+#### Trilha intermediária: `catalogo-api`
+
+O workspace [`intermediario/catalogo-api`](intermediario/catalogo-api/) é o
+estado final acumulado do `catalogo-api` do Módulo 10 do básico depois dos
+módulos intermediários: domínio `catalogo` com `catalogo-core` e
+`catalogo-api`, Postgres com migrations, camadas, configuração tipada, outbox e
+inbox com RabbitMQ, autenticação JWT com Argon2id, perfil de release com LTO e
+benchmark `criterion`, cache Redis opcional com circuit breaker e fallback,
+testes de propriedade, tempo pausado e integração sob variáveis de ambiente.
+
+Ele não é um espelho de snippets e não tem marcos em commits ou tags: o
+histórico por módulo está em
+[`docs/evolucao.md`](intermediario/catalogo-api/docs/evolucao.md). Os snippets
+isolados de cada módulo continuam em `intermediario/mod11` a `mod18`, `mod29` e
+`mod30`. A solução completa do projeto final, com o domínio `biblioteca` e mais
+recursos, fica em `desafio-final-rust/intermediario`.
 
 #### Trilha avançada: `armazem`
 
@@ -100,7 +120,7 @@ cargo test --workspace
 cargo run --bin aula-hello-world
 ```
 
-Para validar os 23 módulos publicados de uma vez:
+Para validar os 23 módulos publicados e o workspace `catalogo-api` de uma vez:
 
 ```bash
 ./scripts/validar.sh
@@ -149,6 +169,13 @@ exemplos idênticos ao site.
   perfil de bench.
 - `basico/mod10`: o laboratório inclui `compose.yaml`, `Dockerfile` e CI do
   projeto `catalogo`; o build Docker não é executado na validação.
+- `intermediario/catalogo-api`: workspace acumulativo com `Cargo.toml`,
+  `compose.yaml`, `Dockerfile` e CI próprios; não é espelho de snippets e não
+  depende de `basico/mod10` por path. A validação padrão roda `cargo check
+  --workspace --all-targets` e `cargo test --workspace` sem serviços; os testes
+  de integração com Postgres, RabbitMQ e Redis são pulados sem as variáveis
+  `TEST_*`. O build Docker e o workflow de release não fazem parte da solução
+  enxuta.
 - `avancado/mod19`: o workspace `avancado/mod19` reúne `aulas`, `armazem-core`,
   `armazem-store` e `armazem-cli`; os arquivos iniciais com `TODO` ficam em
   `lab/snapshots/` e não fazem parte do build. As soluções dos quatro passos
@@ -169,22 +196,28 @@ seção **Aplicando no `catalogo-api`** indicando o que muda no próprio projeto
 do aluno a cada módulo (Postgres, camadas, mensageria, segurança, performance,
 cache com Redis/resiliência, testes avançados e entrega contínua).
 
-Aqui no `lets-rust-codigo` a organização é outra: cada diretório
-`intermediario/modNN` reúne os snippets daquele módulo como projeto Cargo
-independente, espelhando `static/code/`. Nenhum módulo intermediário depende do
-workspace `basico/mod10` por path, e o crate `catalogo-api` de apoio em
-`intermediario/mod15` é uma versão mínima só para o exemplo do composition root
-compilar. O `mod17` demonstra Argon2id e JWT em exemplos isolados e num
-laboratório com schema próprio, e não altera o `catalogo-api` do Módulo 10.
+Aqui no `lets-rust-codigo` a trilha aparece em dois formatos complementares:
 
-A implementação integrada de referência da trilha intermediária, com Postgres,
-JWT/Argon2id, RabbitMQ, cache Redis opcional com circuit breaker e fallback,
-observabilidade, profiling, testes de propriedade e tempo pausado, CI com
-cobertura e workflow de release/GHCR com rollback, está em
-[`desafio-final-rust/intermediario`](https://github.com/Daniel-Dos/desafio-final-rust/tree/main/intermediario)
-(domínio `biblioteca`, dez módulos). Para acompanhar a continuidade do
-`catalogo-api`, use o seu workspace do Módulo 10 como base e siga as seções do
-site em cada módulo da trilha intermediária.
+- **`intermediario/catalogo-api`:** fio condutor estrutural e acumulativo, no
+  domínio `catalogo`. Mostra o estado final enxuto depois dos dez módulos, sem
+  marcos em commits ou tags, e documenta cada mudança em
+  [`docs/evolucao.md`](intermediario/catalogo-api/docs/evolucao.md).
+- **`intermediario/modNN`:** snippets isolados por módulo, espelhando
+  `static/code/`. Nenhum módulo intermediário depende do workspace
+  `basico/mod10` por path, e o crate `catalogo-api` de apoio em
+  `intermediario/mod15` é uma versão mínima só para o exemplo do composition
+  root compilar. O `mod17` demonstra Argon2id e JWT em exemplos isolados e num
+  laboratório com schema próprio, e não altera o `catalogo-api` do Módulo 10.
+
+A implementação integrada de referência do projeto final, mais completa e com o
+domínio `biblioteca`, está em
+[`desafio-final-rust/intermediario`](https://github.com/Daniel-Dos/desafio-final-rust/tree/main/intermediario):
+Postgres, JWT/Argon2id, RabbitMQ, cache Redis opcional com circuit breaker e
+fallback, observabilidade, profiling, testes de propriedade e tempo pausado, CI
+com cobertura e workflow de release/GHCR com rollback. Para acompanhar a
+continuidade do `catalogo-api`, use o workspace acumulado ou o seu projeto do
+Módulo 10 como base e siga as seções do site em cada módulo da trilha
+intermediária.
 
 ## Espelhamento
 
@@ -211,7 +244,8 @@ O mapa separa:
 
 A CI em [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda a checagem
 do espelhamento contra o site e valida cada módulo (`cargo check --workspace
---all-targets` e `cargo test --workspace`) em uma matriz com os 23 módulos publicados.
+--all-targets` e `cargo test --workspace`) em uma matriz com os 23 módulos
+publicados e o workspace `catalogo-api`.
 
 ## Licença
 

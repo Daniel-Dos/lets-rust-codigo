@@ -1,0 +1,44 @@
+[package]
+name = "catalogo-api"
+description = "API HTTP do catálogo, fio condutor acumulativo da trilha intermediária"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+argon2.workspace = true
+axum.workspace = true
+catalogo-core.workspace = true
+chrono.workspace = true
+dotenvy.workspace = true
+futures-lite.workspace = true
+jsonwebtoken.workspace = true
+lapin.workspace = true
+metrics.workspace = true
+metrics-exporter-prometheus.workspace = true
+redis.workspace = true
+secrecy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+tower.workspace = true
+
+[[bench]]
+name = "catalogo"
+harness = false
+
+[lints]
+workspace = true

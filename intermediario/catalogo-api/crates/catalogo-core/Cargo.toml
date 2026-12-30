@@ -1,0 +1,18 @@
+[package]
+name = "catalogo-core"
+description = "Domínio puro do catálogo usado como fio condutor da trilha intermediária"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true
