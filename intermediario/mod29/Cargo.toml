@@ -1,0 +1,86 @@
+[package]
+name = "mod29-cache-redis"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+rust-version = "1.100"
+
+[features]
+redis-integration = []
+
+[dependencies]
+redis = { version = "1.8", features = ["tokio-comp", "connection-manager"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1.54.1", features = ["full"] }
+
+# Snippets didaticos preservados como no site; avisos de codigo nao usado
+# nao devem poluir a validacao do repositorio.
+[lints.rust]
+dead_code = "allow"
+unused_imports = "allow"
+unused_variables = "allow"
+unused_mut = "allow"
+unused_assignments = "allow"
+
+[[bin]]
+name = "aula-cache-aside"
+path = "exemplos/cache-aside.rs"
+
+[[bin]]
+name = "aula-cache-distribuido"
+path = "exemplos/cache-distribuido.rs"
+
+[[bin]]
+name = "aula-cache-metricas"
+path = "exemplos/cache-metricas.rs"
+
+[[bin]]
+name = "aula-circuit-breaker"
+path = "exemplos/circuit-breaker.rs"
+
+[[bin]]
+name = "aula-redis-comandos"
+path = "exemplos/redis-comandos.rs"
+
+[[bin]]
+name = "aula-redis-pipeline-lua"
+path = "exemplos/redis-pipeline-lua.rs"
+
+[[test]]
+name = "redis-teste"
+path = "testes/redis-teste.rs"
+required-features = ["redis-integration"]
+
+[[bin]]
+name = "lab-passo-1-inicial"
+path = "lab/passo-1-cache-memoria.rs"
+
+[[bin]]
+name = "lab-passo-1-solucao"
+path = "lab/passo-1-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-inicial"
+path = "lab/passo-2-redis-cache.rs"
+
+[[bin]]
+name = "lab-passo-2-solucao"
+path = "lab/passo-2-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-inicial"
+path = "lab/passo-3-resiliencia.rs"
+
+[[bin]]
+name = "lab-passo-3-solucao"
+path = "lab/passo-3-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-inicial"
+path = "lab/passo-4-observabilidade.rs"
+
+[[bin]]
+name = "lab-passo-4-solucao"
+path = "lab/passo-4-solucao.rs"

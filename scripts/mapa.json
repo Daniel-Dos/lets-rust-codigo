@@ -1230,6 +1230,51 @@
     ],
     "mod9/testes-unitarios.rs": [
       "basico/mod09/exemplos/desconto/src/lib.rs"
+    ],
+    "mod29/cache-aside.rs": [
+      "intermediario/mod29/exemplos/cache-aside.rs"
+    ],
+    "mod29/cache-distribuido.rs": [
+      "intermediario/mod29/exemplos/cache-distribuido.rs"
+    ],
+    "mod29/cache-metricas.rs": [
+      "intermediario/mod29/exemplos/cache-metricas.rs"
+    ],
+    "mod29/circuit-breaker.rs": [
+      "intermediario/mod29/exemplos/circuit-breaker.rs"
+    ],
+    "mod29/redis-comandos.rs": [
+      "intermediario/mod29/exemplos/redis-comandos.rs"
+    ],
+    "mod29/redis-pipeline-lua.rs": [
+      "intermediario/mod29/exemplos/redis-pipeline-lua.rs"
+    ],
+    "mod29/redis-teste.rs": [
+      "intermediario/mod29/testes/redis-teste.rs"
+    ],
+    "mod29/lab/passo-1-cache-memoria.rs": [
+      "intermediario/mod29/lab/passo-1-cache-memoria.rs"
+    ],
+    "mod29/lab/passo-1-solucao.rs": [
+      "intermediario/mod29/lab/passo-1-solucao.rs"
+    ],
+    "mod29/lab/passo-2-redis-cache.rs": [
+      "intermediario/mod29/lab/passo-2-redis-cache.rs"
+    ],
+    "mod29/lab/passo-2-solucao.rs": [
+      "intermediario/mod29/lab/passo-2-solucao.rs"
+    ],
+    "mod29/lab/passo-3-resiliencia.rs": [
+      "intermediario/mod29/lab/passo-3-resiliencia.rs"
+    ],
+    "mod29/lab/passo-3-solucao.rs": [
+      "intermediario/mod29/lab/passo-3-solucao.rs"
+    ],
+    "mod29/lab/passo-4-observabilidade.rs": [
+      "intermediario/mod29/lab/passo-4-observabilidade.rs"
+    ],
+    "mod29/lab/passo-4-solucao.rs": [
+      "intermediario/mod29/lab/passo-4-solucao.rs"
     ]
   },
   "adaptados": {

@@ -58,6 +58,7 @@ jobs:
           - intermediario/mod16
           - intermediario/mod17
           - intermediario/mod18
+          - intermediario/mod29
           - avancado/mod19
           - avancado/mod20
           - avancado/mod21
