@@ -166,8 +166,8 @@ exemplos idênticos ao site.
 No site, o projeto condutor da trilha intermediária é o `catalogo-api` que o
 aluno constrói no Módulo 10 do básico. Cada laboratório intermediário tem uma
 seção **Aplicando no `catalogo-api`** indicando o que muda no próprio projeto
-do aluno a cada módulo (Postgres, camadas, mensageria, segurança e
-performance).
+do aluno a cada módulo (Postgres, camadas, mensageria, segurança, performance,
+cache com Redis/resiliência, testes avançados e entrega contínua).
 
 Aqui no `lets-rust-codigo` a organização é outra: cada diretório
 `intermediario/modNN` reúne os snippets daquele módulo como projeto Cargo
@@ -178,11 +178,13 @@ compilar. O `mod17` demonstra Argon2id e JWT em exemplos isolados e num
 laboratório com schema próprio, e não altera o `catalogo-api` do Módulo 10.
 
 A implementação integrada de referência da trilha intermediária, com Postgres,
-JWT/Argon2id, RabbitMQ/SQS, observabilidade e profiling, está em
+JWT/Argon2id, RabbitMQ, cache Redis opcional com circuit breaker e fallback,
+observabilidade, profiling, testes de propriedade e tempo pausado, CI com
+cobertura e workflow de release/GHCR com rollback, está em
 [`desafio-final-rust/intermediario`](https://github.com/Daniel-Dos/desafio-final-rust/tree/main/intermediario)
-(domínio `biblioteca`). Para acompanhar a continuidade do `catalogo-api`, use o
-seu workspace do Módulo 10 como base e siga as seções do site em cada módulo da
-trilha intermediária.
+(domínio `biblioteca`, dez módulos). Para acompanhar a continuidade do
+`catalogo-api`, use o seu workspace do Módulo 10 como base e siga as seções do
+site em cada módulo da trilha intermediária.
 
 ## Espelhamento
 
