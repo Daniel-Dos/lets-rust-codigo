@@ -1,0 +1,82 @@
+[package]
+name = "mod30-testes-entrega"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+rust-version = "1.100"
+
+[features]
+integration = ["dep:sqlx", "dep:redis"]
+
+[dependencies]
+proptest = "1"
+redis = { version = "1.8", features = ["tokio-comp", "connection-manager"], optional = true }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "postgres"], optional = true }
+tokio = { version = "1.54.1", features = ["full", "test-util"] }
+
+# Snippets didaticos preservados como no site; avisos de codigo nao usado
+# nao devem poluir a validacao do repositorio.
+[lints.rust]
+dead_code = "allow"
+unused_imports = "allow"
+unused_variables = "allow"
+unused_mut = "allow"
+unused_assignments = "allow"
+
+[[bin]]
+name = "aula-smoke-test"
+path = "exemplos/smoke-test.rs"
+
+[[test]]
+name = "estrategia-testes"
+path = "testes/estrategia-testes.rs"
+
+[[test]]
+name = "property-based"
+path = "testes/property-based.rs"
+
+[[test]]
+name = "tempo-pausado"
+path = "testes/tempo-pausado.rs"
+
+[[test]]
+name = "integracao-infra"
+path = "testes/integracao-infra.rs"
+required-features = ["integration"]
+
+[[bin]]
+name = "lab-passo-1-inicial"
+path = "lab/passo-1-testes.rs"
+
+[[bin]]
+name = "lab-passo-1-solucao"
+path = "lab/passo-1-solucao.rs"
+
+[[bin]]
+name = "lab-passo-2-inicial"
+path = "lab/passo-2-propriedades.rs"
+
+[[bin]]
+name = "lab-passo-2-solucao"
+path = "lab/passo-2-solucao.rs"
+
+[[bin]]
+name = "lab-passo-3-inicial"
+path = "lab/passo-3-tempo-pausado.rs"
+
+[[bin]]
+name = "lab-passo-3-solucao"
+path = "lab/passo-3-solucao.rs"
+
+[[bin]]
+name = "lab-passo-4-inicial"
+path = "lab/passo-4-integracao.rs"
+required-features = ["integration"]
+
+[[bin]]
+name = "lab-passo-4-solucao"
+path = "lab/passo-4-solucao.rs"
+required-features = ["integration"]

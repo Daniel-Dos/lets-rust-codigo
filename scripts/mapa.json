@@ -778,6 +778,51 @@
     "mod21/tokio-testes.rs": [
       "avancado/mod21/aulas/tests/tokio_testes.rs"
     ],
+    "mod29/cache-aside.rs": [
+      "intermediario/mod29/exemplos/cache-aside.rs"
+    ],
+    "mod29/cache-distribuido.rs": [
+      "intermediario/mod29/exemplos/cache-distribuido.rs"
+    ],
+    "mod29/cache-metricas.rs": [
+      "intermediario/mod29/exemplos/cache-metricas.rs"
+    ],
+    "mod29/circuit-breaker.rs": [
+      "intermediario/mod29/exemplos/circuit-breaker.rs"
+    ],
+    "mod29/lab/passo-1-cache-memoria.rs": [
+      "intermediario/mod29/lab/passo-1-cache-memoria.rs"
+    ],
+    "mod29/lab/passo-1-solucao.rs": [
+      "intermediario/mod29/lab/passo-1-solucao.rs"
+    ],
+    "mod29/lab/passo-2-redis-cache.rs": [
+      "intermediario/mod29/lab/passo-2-redis-cache.rs"
+    ],
+    "mod29/lab/passo-2-solucao.rs": [
+      "intermediario/mod29/lab/passo-2-solucao.rs"
+    ],
+    "mod29/lab/passo-3-resiliencia.rs": [
+      "intermediario/mod29/lab/passo-3-resiliencia.rs"
+    ],
+    "mod29/lab/passo-3-solucao.rs": [
+      "intermediario/mod29/lab/passo-3-solucao.rs"
+    ],
+    "mod29/lab/passo-4-observabilidade.rs": [
+      "intermediario/mod29/lab/passo-4-observabilidade.rs"
+    ],
+    "mod29/lab/passo-4-solucao.rs": [
+      "intermediario/mod29/lab/passo-4-solucao.rs"
+    ],
+    "mod29/redis-comandos.rs": [
+      "intermediario/mod29/exemplos/redis-comandos.rs"
+    ],
+    "mod29/redis-pipeline-lua.rs": [
+      "intermediario/mod29/exemplos/redis-pipeline-lua.rs"
+    ],
+    "mod29/redis-teste.rs": [
+      "intermediario/mod29/testes/redis-teste.rs"
+    ],
     "mod3/design-estados.rs": [
       "basico/mod03/aulas/design-estados.rs"
     ],
@@ -861,6 +906,45 @@
     ],
     "mod3/while-let.rs": [
       "basico/mod03/aulas/while-let.rs"
+    ],
+    "mod30/estrategia-testes.rs": [
+      "intermediario/mod30/testes/estrategia-testes.rs"
+    ],
+    "mod30/integracao-infra.rs": [
+      "intermediario/mod30/testes/integracao-infra.rs"
+    ],
+    "mod30/lab/passo-1-solucao.rs": [
+      "intermediario/mod30/lab/passo-1-solucao.rs"
+    ],
+    "mod30/lab/passo-1-testes.rs": [
+      "intermediario/mod30/lab/passo-1-testes.rs"
+    ],
+    "mod30/lab/passo-2-propriedades.rs": [
+      "intermediario/mod30/lab/passo-2-propriedades.rs"
+    ],
+    "mod30/lab/passo-2-solucao.rs": [
+      "intermediario/mod30/lab/passo-2-solucao.rs"
+    ],
+    "mod30/lab/passo-3-solucao.rs": [
+      "intermediario/mod30/lab/passo-3-solucao.rs"
+    ],
+    "mod30/lab/passo-3-tempo-pausado.rs": [
+      "intermediario/mod30/lab/passo-3-tempo-pausado.rs"
+    ],
+    "mod30/lab/passo-4-integracao.rs": [
+      "intermediario/mod30/lab/passo-4-integracao.rs"
+    ],
+    "mod30/lab/passo-4-solucao.rs": [
+      "intermediario/mod30/lab/passo-4-solucao.rs"
+    ],
+    "mod30/property-based.rs": [
+      "intermediario/mod30/testes/property-based.rs"
+    ],
+    "mod30/smoke-test.rs": [
+      "intermediario/mod30/exemplos/smoke-test.rs"
+    ],
+    "mod30/tempo-pausado.rs": [
+      "intermediario/mod30/testes/tempo-pausado.rs"
     ],
     "mod4/clone-copy.rs": [
       "basico/mod04/aulas/clone-copy.rs"
@@ -1230,51 +1314,6 @@
     ],
     "mod9/testes-unitarios.rs": [
       "basico/mod09/exemplos/desconto/src/lib.rs"
-    ],
-    "mod29/cache-aside.rs": [
-      "intermediario/mod29/exemplos/cache-aside.rs"
-    ],
-    "mod29/cache-distribuido.rs": [
-      "intermediario/mod29/exemplos/cache-distribuido.rs"
-    ],
-    "mod29/cache-metricas.rs": [
-      "intermediario/mod29/exemplos/cache-metricas.rs"
-    ],
-    "mod29/circuit-breaker.rs": [
-      "intermediario/mod29/exemplos/circuit-breaker.rs"
-    ],
-    "mod29/redis-comandos.rs": [
-      "intermediario/mod29/exemplos/redis-comandos.rs"
-    ],
-    "mod29/redis-pipeline-lua.rs": [
-      "intermediario/mod29/exemplos/redis-pipeline-lua.rs"
-    ],
-    "mod29/redis-teste.rs": [
-      "intermediario/mod29/testes/redis-teste.rs"
-    ],
-    "mod29/lab/passo-1-cache-memoria.rs": [
-      "intermediario/mod29/lab/passo-1-cache-memoria.rs"
-    ],
-    "mod29/lab/passo-1-solucao.rs": [
-      "intermediario/mod29/lab/passo-1-solucao.rs"
-    ],
-    "mod29/lab/passo-2-redis-cache.rs": [
-      "intermediario/mod29/lab/passo-2-redis-cache.rs"
-    ],
-    "mod29/lab/passo-2-solucao.rs": [
-      "intermediario/mod29/lab/passo-2-solucao.rs"
-    ],
-    "mod29/lab/passo-3-resiliencia.rs": [
-      "intermediario/mod29/lab/passo-3-resiliencia.rs"
-    ],
-    "mod29/lab/passo-3-solucao.rs": [
-      "intermediario/mod29/lab/passo-3-solucao.rs"
-    ],
-    "mod29/lab/passo-4-observabilidade.rs": [
-      "intermediario/mod29/lab/passo-4-observabilidade.rs"
-    ],
-    "mod29/lab/passo-4-solucao.rs": [
-      "intermediario/mod29/lab/passo-4-solucao.rs"
     ]
   },
   "adaptados": {

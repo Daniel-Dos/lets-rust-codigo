@@ -41,6 +41,7 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | 07 | `mod17` | Segurança | [`intermediario/mod17`](intermediario/mod17/) | [`mod17`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod17) |
 | 08 | `mod18` | Performance e profiling | [`intermediario/mod18`](intermediario/mod18/) | [`mod18`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod18) |
 | 09 | `mod29` | Cache, Redis e resiliência | [`intermediario/mod29`](intermediario/mod29/) | [`mod29`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod29) |
+| 10 | `mod30` | Testes avançados e entrega contínua | [`intermediario/mod30`](intermediario/mod30/) | [`mod30`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod30) |
 
 ### Trilha avançada (`avancado/`, em publicação)
 
@@ -51,8 +52,8 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | 03 | `mod21` | Internals de async (Future, Pin, runtime e reactor) | [`avancado/mod21`](avancado/mod21/) | [`mod21`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod21) |
 
 A numeração global acompanha as pastas de `static/code/` do site: a trilha
-intermediária usa `mod11` a `mod18` e o novo Módulo 09 usa `mod29` (o `mod19`
-em diante pertence à trilha avançada). As soluções dos projetos finais ficam apenas
+intermediária usa `mod11` a `mod18`, o Módulo 09 usa `mod29` e o Módulo 10 usa
+`mod30` (o `mod19` em diante pertence à trilha avançada). As soluções dos projetos finais ficam apenas
 no [`desafio-final-rust`](https://github.com/Daniel-Dos/desafio-final-rust);
 este repositório traz exemplos das aulas e laboratórios opcionais.
 
@@ -99,7 +100,7 @@ cargo test --workspace
 cargo run --bin aula-hello-world
 ```
 
-Para validar os 22 módulos publicados de uma vez:
+Para validar os 23 módulos publicados de uma vez:
 
 ```bash
 ./scripts/validar.sh
@@ -135,6 +136,12 @@ exemplos idênticos ao site.
   `REDIS_URL` (padrão `redis://127.0.0.1:6379/`). O teste de integração
   `testes/redis-teste.rs` fica atrás da feature `redis-integration` e só roda
   com `--features redis-integration --test redis-teste`.
+- `intermediario/mod30`: o teste `integracao-infra` e os passos 4 do laboratório
+  usam Postgres em `DATABASE_URL` e Redis em `REDIS_URL` (padrões
+  `postgres://catalogo:catalogo@127.0.0.1:5432/catalogo` e
+  `redis://127.0.0.1:6379/`). Ficam atrás da feature `integration` e só rodam
+  com `--features integration`. `aula-smoke-test` faz uma requisição HTTP simples
+  para o endereço informado como argumento.
 - `intermediario/mod18`: benchmarks com `criterion` e o exemplo de `pprof`
   precisam de perfis de compilação (`cargo bench` em `aulas/` e `lab/`; veja o
   README do módulo). A validação padrão usa `cargo check --workspace --all-targets`
@@ -202,7 +209,7 @@ O mapa separa:
 
 A CI em [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda a checagem
 do espelhamento contra o site e valida cada módulo (`cargo check --workspace
---all-targets` e `cargo test --workspace`) em uma matriz com os 22 módulos publicados.
+--all-targets` e `cargo test --workspace`) em uma matriz com os 23 módulos publicados.
 
 ## Licença
 
