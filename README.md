@@ -51,6 +51,7 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | 02 | `mod20` | Concorrência avançada (memória, lock-free e atores) | [`avancado/mod20`](avancado/mod20/) | [`mod20`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod20) |
 | 03 | `mod21` | Internals de async (Future, Pin, runtime e reactor) | [`avancado/mod21`](avancado/mod21/) | [`mod21`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod21) |
 | 04 | `mod22` | Redes e protocolos binários (framing, codec, handshake e half-close) | [`avancado/mod22`](avancado/mod22/) | [`mod22`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod22) |
+| 05 | `mod23` | Persistência de baixo nível (WAL, snapshot, recuperação e LSM) | [`avancado/mod23`](avancado/mod23/) | [`mod23`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod23) |
 
 A numeração global acompanha as pastas de `static/code/` do site: a trilha
 intermediária usa `mod11` a `mod18`, o Módulo 09 usa `mod29` e o Módulo 10 usa
