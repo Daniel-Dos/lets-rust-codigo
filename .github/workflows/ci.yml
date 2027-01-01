@@ -64,6 +64,10 @@ jobs:
           - avancado/mod19
           - avancado/mod20
           - avancado/mod21
+          - avancado/mod22
+          - avancado/mod23
+          - avancado/mod24
+          - avancado/mod25
     steps:
       - name: Checkout
         uses: actions/checkout@v4

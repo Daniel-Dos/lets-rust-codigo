@@ -1,4 +1,4 @@
-# Módulo 21: Internals de async — Future, Pin, runtime e reactor
+# Módulo 21: Internals de async (Future, Pin, runtime e reactor)
 
 Códigos espelhados do site do curso: [Módulo 03 da trilha avançada](https://daniel-dos.github.io/rust/rust-advanced/rust-module-3/).
 

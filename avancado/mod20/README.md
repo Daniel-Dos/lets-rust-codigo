@@ -1,4 +1,4 @@
-# Módulo 20: Concorrência avançada — memória, lock-free e atores
+# Módulo 20: Concorrência avançada (memória, lock-free e atores)
 
 Códigos espelhados do site do curso: [Módulo 02 da trilha avançada](https://daniel-dos.github.io/rust/rust-advanced/rust-module-2/).
 

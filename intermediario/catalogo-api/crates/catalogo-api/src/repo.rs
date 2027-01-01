@@ -1,4 +1,4 @@
-//! Acesso ao banco — este é o único módulo com SQL.
+//! Acesso ao banco: este é o único módulo com SQL.
 //!
 //! O repositório encapsula o `PgPool` e devolve erros estáveis ([`ErroRepositorio`])
 //! para a camada HTTP traduzir em Problem Details.

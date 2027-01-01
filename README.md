@@ -52,6 +52,11 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | 03 | `mod21` | Internals de async (Future, Pin, runtime e reactor) | [`avancado/mod21`](avancado/mod21/) | [`mod21`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod21) |
 | 04 | `mod22` | Redes e protocolos binários (framing, codec, handshake e half-close) | [`avancado/mod22`](avancado/mod22/) | [`mod22`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod22) |
 | 05 | `mod23` | Persistência de baixo nível (WAL, snapshot, recuperação e LSM) | [`avancado/mod23`](avancado/mod23/) | [`mod23`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod23) |
+| 06 | `mod24` | `unsafe`, memória e FFI (layout, wrappers seguros, C e `mmap`) | [`avancado/mod24`](avancado/mod24/) | [`mod24`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod24) |
+| 07 | `mod25` | Performance de baixo nível e data-oriented design | [`avancado/mod25`](avancado/mod25/) | [`mod25`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod25) |
+| 08 | `mod26` | Sistemas distribuídos I (falhas, tempo e consistência) | [`avancado/mod26`](avancado/mod26/) | [`mod26`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod26) |
+| 09 | `mod27` | Sistemas distribuídos II (replicação, consenso e rebalanceamento) | [`avancado/mod27`](avancado/mod27/) | [`mod27`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod27) |
+| 10 | `mod28` | Observabilidade, operação e caos | [`avancado/mod28`](avancado/mod28/) | [`mod28`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod28) |
 
 A numeração global acompanha as pastas de `static/code/` do site: a trilha
 intermediária usa `mod11` a `mod18`, o Módulo 09 usa `mod29` e o Módulo 10 usa
@@ -91,9 +96,12 @@ chave-valor com motor de armazenamento próprio, construído em estágios. O
   `armazem-cli` (configuração, composition root e comandos);
 - `lab/snapshots/`: cópias dos arquivos iniciais com `TODO` de cada etapa.
 
-Cada módulo seguinte da trilha avançada evolui esse mesmo workspace, e o
-`desafio-final-rust` recebe a implementação integrada quando a trilha for
-concluída.
+Cada módulo seguinte da trilha avançada evolui esse mesmo workspace. No
+Módulo 09 o `armazem` ganha o cluster real em TCP e a camada
+`armazem-service`; no Módulo 10 ganha `armazem-obs`, o protocolo
+administrativo v2, o perfil rápido do WAL e o caos no serviço real. O
+workspace do Módulo 10 termina integrado, e o `desafio-final-rust` mantém a
+solução de referência documentada como entregável de portfólio.
 
 ## Requisitos
 
@@ -122,7 +130,7 @@ cargo test --workspace
 cargo run --bin aula-hello-world
 ```
 
-Para validar os 23 módulos publicados e o workspace `catalogo-api` de uma vez:
+Para validar todos os módulos publicados e o workspace `catalogo-api` de uma vez:
 
 ```bash
 ./scripts/validar.sh

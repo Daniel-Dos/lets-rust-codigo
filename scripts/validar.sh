@@ -11,6 +11,7 @@ modulos=(
   intermediario/mod15 intermediario/mod16 intermediario/mod17 intermediario/mod18 intermediario/mod29
   intermediario/mod30 intermediario/catalogo-api
   avancado/mod19 avancado/mod20 avancado/mod21 avancado/mod22 avancado/mod23
+  avancado/mod24 avancado/mod25 avancado/mod26 avancado/mod27 avancado/mod28
 )
 
 for modulo in "${modulos[@]}"; do

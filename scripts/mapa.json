@@ -793,14 +793,26 @@
     "mod22/handshake.rs": [
       "avancado/mod22/aulas/exemplos/handshake.rs"
     ],
+    "mod22/lab/passo-1-protocolo-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-1-protocolo-inicial.rs"
+    ],
     "mod22/lab/passo-1-protocolo-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-1-protocolo-solucao.rs"
+    ],
+    "mod22/lab/passo-2-handshake-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-2-handshake-inicial.rs"
     ],
     "mod22/lab/passo-2-handshake-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-2-handshake-solucao.rs"
     ],
+    "mod22/lab/passo-3-servidor-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-3-servidor-inicial.rs"
+    ],
     "mod22/lab/passo-3-servidor-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-3-servidor-solucao.rs"
+    ],
+    "mod22/lab/passo-4-robustez-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-4-robustez-inicial.rs"
     ],
     "mod22/lab/passo-4-robustez-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-4-robustez-solucao.rs"
@@ -928,20 +940,1541 @@
     "mod22/projeto/aulas/src/lib.rs": [
       "avancado/mod22/aulas/src/lib.rs"
     ],
+    "mod22/projeto/lab/intermediarios/passo-1-protocolo-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-1-protocolo-inicial.rs"
+    ],
     "mod22/projeto/lab/intermediarios/passo-1-protocolo-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-1-protocolo-solucao.rs"
+    ],
+    "mod22/projeto/lab/intermediarios/passo-2-handshake-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-2-handshake-inicial.rs"
     ],
     "mod22/projeto/lab/intermediarios/passo-2-handshake-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-2-handshake-solucao.rs"
     ],
+    "mod22/projeto/lab/intermediarios/passo-3-servidor-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-3-servidor-inicial.rs"
+    ],
     "mod22/projeto/lab/intermediarios/passo-3-servidor-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-3-servidor-solucao.rs"
+    ],
+    "mod22/projeto/lab/intermediarios/passo-4-robustez-inicial.rs": [
+      "avancado/mod22/lab/intermediarios/passo-4-robustez-inicial.rs"
     ],
     "mod22/projeto/lab/intermediarios/passo-4-robustez-solucao.rs": [
       "avancado/mod22/lab/intermediarios/passo-4-robustez-solucao.rs"
     ],
     "mod22/teste-fluxo.rs": [
       "avancado/mod22/aulas/exemplos/teste-fluxo.rs"
+    ],
+    "mod23/crash_testes.rs": [
+      "avancado/mod23/aulas/exemplos/crash_testes.rs"
+    ],
+    "mod23/durabilidade.rs": [
+      "avancado/mod23/aulas/exemplos/durabilidade.rs"
+    ],
+    "mod23/lab/passo-1-wal-formato-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-1-wal-formato-inicial.rs"
+    ],
+    "mod23/lab/passo-1-wal-formato-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-1-wal-formato-solucao.rs"
+    ],
+    "mod23/lab/passo-2-store-persistente-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-2-store-persistente-inicial.rs"
+    ],
+    "mod23/lab/passo-2-store-persistente-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-2-store-persistente-solucao.rs"
+    ],
+    "mod23/lab/passo-3-snapshot-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-3-snapshot-inicial.rs"
+    ],
+    "mod23/lab/passo-3-snapshot-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-3-snapshot-solucao.rs"
+    ],
+    "mod23/lab/passo-4-crash-corrupcao-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-4-crash-corrupcao-inicial.rs"
+    ],
+    "mod23/lab/passo-4-crash-corrupcao-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-4-crash-corrupcao-solucao.rs"
+    ],
+    "mod23/lsm.rs": [
+      "avancado/mod23/aulas/exemplos/lsm.rs"
+    ],
+    "mod23/projeto/Cargo.lock": [
+      "avancado/mod23/Cargo.lock"
+    ],
+    "mod23/projeto/Cargo.toml": [
+      "avancado/mod23/Cargo.toml"
+    ],
+    "mod23/projeto/README.md": [
+      "avancado/mod23/README.md"
+    ],
+    "mod23/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod23/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod23/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod23/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod23/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-persist/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-persist/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-persist/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-persist/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod23/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod23/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
+      "avancado/mod23/armazem/crates/armazem-server/tests/persistencia.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod23/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod23/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod23/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod23/projeto/armazem/crates/armazem-wal/Cargo.toml": [
+      "avancado/mod23/armazem/crates/armazem-wal/Cargo.toml"
+    ],
+    "mod23/projeto/armazem/crates/armazem-wal/src/lib.rs": [
+      "avancado/mod23/armazem/crates/armazem-wal/src/lib.rs"
+    ],
+    "mod23/projeto/aulas/Cargo.toml": [
+      "avancado/mod23/aulas/Cargo.toml"
+    ],
+    "mod23/projeto/aulas/exemplos/crash_testes.rs": [
+      "avancado/mod23/aulas/exemplos/crash_testes.rs"
+    ],
+    "mod23/projeto/aulas/exemplos/durabilidade.rs": [
+      "avancado/mod23/aulas/exemplos/durabilidade.rs"
+    ],
+    "mod23/projeto/aulas/exemplos/lsm.rs": [
+      "avancado/mod23/aulas/exemplos/lsm.rs"
+    ],
+    "mod23/projeto/aulas/exemplos/recuperacao.rs": [
+      "avancado/mod23/aulas/exemplos/recuperacao.rs"
+    ],
+    "mod23/projeto/aulas/exemplos/wal_formato.rs": [
+      "avancado/mod23/aulas/exemplos/wal_formato.rs"
+    ],
+    "mod23/projeto/aulas/src/lib.rs": [
+      "avancado/mod23/aulas/src/lib.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-1-wal-formato-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-1-wal-formato-inicial.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-1-wal-formato-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-1-wal-formato-solucao.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-2-store-persistente-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-2-store-persistente-inicial.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-2-store-persistente-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-2-store-persistente-solucao.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-3-snapshot-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-3-snapshot-inicial.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-3-snapshot-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-3-snapshot-solucao.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-4-crash-corrupcao-inicial.rs": [
+      "avancado/mod23/lab/intermediarios/passo-4-crash-corrupcao-inicial.rs"
+    ],
+    "mod23/projeto/lab/intermediarios/passo-4-crash-corrupcao-solucao.rs": [
+      "avancado/mod23/lab/intermediarios/passo-4-crash-corrupcao-solucao.rs"
+    ],
+    "mod23/recuperacao.rs": [
+      "avancado/mod23/aulas/exemplos/recuperacao.rs"
+    ],
+    "mod23/wal_formato.rs": [
+      "avancado/mod23/aulas/exemplos/wal_formato.rs"
+    ],
+    "mod24/ffi_c.rs": [
+      "avancado/mod24/aulas/exemplos/ffi_c.rs"
+    ],
+    "mod24/ffi_minimo.rs": [
+      "avancado/mod24/aulas/exemplos/ffi_minimo.rs"
+    ],
+    "mod24/lab/nativo.c": [
+      "avancado/mod24/lab/intermediarios/nativo.c"
+    ],
+    "mod24/lab/passo-1-ffi-c-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-1-ffi-c-inicial.rs"
+    ],
+    "mod24/lab/passo-1-ffi-c-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-1-ffi-c-solucao.rs"
+    ],
+    "mod24/lab/passo-2-mmap-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-2-mmap-inicial.rs"
+    ],
+    "mod24/lab/passo-2-mmap-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-2-mmap-solucao.rs"
+    ],
+    "mod24/lab/passo-3-integracao-snapshot-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-3-integracao-snapshot-inicial.rs"
+    ],
+    "mod24/lab/passo-3-integracao-snapshot-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-3-integracao-snapshot-solucao.rs"
+    ],
+    "mod24/lab/passo-4-auditoria-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-4-auditoria-inicial.rs"
+    ],
+    "mod24/lab/passo-4-auditoria-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-4-auditoria-solucao.rs"
+    ],
+    "mod24/layout_maybeuninit.rs": [
+      "avancado/mod24/aulas/exemplos/layout_maybeuninit.rs"
+    ],
+    "mod24/mmap_seguro.rs": [
+      "avancado/mod24/aulas/exemplos/mmap_seguro.rs"
+    ],
+    "mod24/projeto/Cargo.lock": [
+      "avancado/mod24/Cargo.lock"
+    ],
+    "mod24/projeto/Cargo.toml": [
+      "avancado/mod24/Cargo.toml"
+    ],
+    "mod24/projeto/README.md": [
+      "avancado/mod24/README.md"
+    ],
+    "mod24/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod24/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod24/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod24/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod24/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-ffi/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-ffi/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-ffi/build.rs": [
+      "avancado/mod24/armazem/crates/armazem-ffi/build.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-ffi/native/armazem_nativo.c": [
+      "avancado/mod24/armazem/crates/armazem-ffi/native/armazem_nativo.c"
+    ],
+    "mod24/projeto/armazem/crates/armazem-ffi/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-ffi/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-mmap/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-mmap/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-mmap/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-mmap/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-mmap/tests/robustez.rs": [
+      "avancado/mod24/armazem/crates/armazem-mmap/tests/robustez.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-persist/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-persist/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-persist/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-persist/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-persist/tests/mmap_ffi.rs": [
+      "avancado/mod24/armazem/crates/armazem-persist/tests/mmap_ffi.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod24/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod24/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
+      "avancado/mod24/armazem/crates/armazem-server/tests/persistencia.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod24/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod24/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod24/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod24/projeto/armazem/crates/armazem-wal/Cargo.toml": [
+      "avancado/mod24/armazem/crates/armazem-wal/Cargo.toml"
+    ],
+    "mod24/projeto/armazem/crates/armazem-wal/src/lib.rs": [
+      "avancado/mod24/armazem/crates/armazem-wal/src/lib.rs"
+    ],
+    "mod24/projeto/aulas/Cargo.toml": [
+      "avancado/mod24/aulas/Cargo.toml"
+    ],
+    "mod24/projeto/aulas/exemplos/ffi_c.rs": [
+      "avancado/mod24/aulas/exemplos/ffi_c.rs"
+    ],
+    "mod24/projeto/aulas/exemplos/ffi_minimo.rs": [
+      "avancado/mod24/aulas/exemplos/ffi_minimo.rs"
+    ],
+    "mod24/projeto/aulas/exemplos/layout_maybeuninit.rs": [
+      "avancado/mod24/aulas/exemplos/layout_maybeuninit.rs"
+    ],
+    "mod24/projeto/aulas/exemplos/mmap_seguro.rs": [
+      "avancado/mod24/aulas/exemplos/mmap_seguro.rs"
+    ],
+    "mod24/projeto/aulas/exemplos/unsafe_contratos.rs": [
+      "avancado/mod24/aulas/exemplos/unsafe_contratos.rs"
+    ],
+    "mod24/projeto/aulas/exemplos/wrapper_seguro.rs": [
+      "avancado/mod24/aulas/exemplos/wrapper_seguro.rs"
+    ],
+    "mod24/projeto/aulas/src/lib.rs": [
+      "avancado/mod24/aulas/src/lib.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/nativo.c": [
+      "avancado/mod24/lab/intermediarios/nativo.c"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-1-ffi-c-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-1-ffi-c-inicial.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-1-ffi-c-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-1-ffi-c-solucao.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-2-mmap-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-2-mmap-inicial.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-2-mmap-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-2-mmap-solucao.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-3-integracao-snapshot-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-3-integracao-snapshot-inicial.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-3-integracao-snapshot-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-3-integracao-snapshot-solucao.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-4-auditoria-inicial.rs": [
+      "avancado/mod24/lab/intermediarios/passo-4-auditoria-inicial.rs"
+    ],
+    "mod24/projeto/lab/intermediarios/passo-4-auditoria-solucao.rs": [
+      "avancado/mod24/lab/intermediarios/passo-4-auditoria-solucao.rs"
+    ],
+    "mod24/unsafe_contratos.rs": [
+      "avancado/mod24/aulas/exemplos/unsafe_contratos.rs"
+    ],
+    "mod24/wrapper_seguro.rs": [
+      "avancado/mod24/aulas/exemplos/wrapper_seguro.rs"
+    ],
+    "mod25/alocacao_hot_path.rs": [
+      "avancado/mod25/aulas/exemplos/alocacao_hot_path.rs"
+    ],
+    "mod25/bench_metodologia.rs": [
+      "avancado/mod25/aulas/exemplos/bench_metodologia.rs"
+    ],
+    "mod25/cache_layout.rs": [
+      "avancado/mod25/aulas/exemplos/cache_layout.rs"
+    ],
+    "mod25/lab/passo-1-baseline-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-1-baseline-inicial.rs"
+    ],
+    "mod25/lab/passo-1-baseline-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-1-baseline-solucao.rs"
+    ],
+    "mod25/lab/passo-2-parsing-zero-copy-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-2-parsing-zero-copy-inicial.rs"
+    ],
+    "mod25/lab/passo-2-parsing-zero-copy-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-2-parsing-zero-copy-solucao.rs"
+    ],
+    "mod25/lab/passo-3-indice-soa-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-3-indice-soa-inicial.rs"
+    ],
+    "mod25/lab/passo-3-indice-soa-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-3-indice-soa-solucao.rs"
+    ],
+    "mod25/lab/passo-4-checksum-simd-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-4-checksum-simd-inicial.rs"
+    ],
+    "mod25/lab/passo-4-checksum-simd-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-4-checksum-simd-solucao.rs"
+    ],
+    "mod25/parsing_zero_copy.rs": [
+      "avancado/mod25/aulas/exemplos/parsing_zero_copy.rs"
+    ],
+    "mod25/projeto/Cargo.lock": [
+      "avancado/mod25/Cargo.lock"
+    ],
+    "mod25/projeto/Cargo.toml": [
+      "avancado/mod25/Cargo.toml"
+    ],
+    "mod25/projeto/README.md": [
+      "avancado/mod25/README.md"
+    ],
+    "mod25/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod25/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod25/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod25/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod25/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-fast/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-fast/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-fast/src/bin/armazem-bench.rs": [
+      "avancado/mod25/armazem/crates/armazem-fast/src/bin/armazem-bench.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-fast/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-fast/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-ffi/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-ffi/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-ffi/build.rs": [
+      "avancado/mod25/armazem/crates/armazem-ffi/build.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-ffi/native/armazem_nativo.c": [
+      "avancado/mod25/armazem/crates/armazem-ffi/native/armazem_nativo.c"
+    ],
+    "mod25/projeto/armazem/crates/armazem-ffi/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-ffi/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-mmap/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-mmap/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-mmap/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-mmap/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-mmap/tests/robustez.rs": [
+      "avancado/mod25/armazem/crates/armazem-mmap/tests/robustez.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-persist/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-persist/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-persist/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-persist/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-persist/tests/mmap_ffi.rs": [
+      "avancado/mod25/armazem/crates/armazem-persist/tests/mmap_ffi.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod25/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod25/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
+      "avancado/mod25/armazem/crates/armazem-server/tests/persistencia.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod25/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod25/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod25/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod25/projeto/armazem/crates/armazem-wal/Cargo.toml": [
+      "avancado/mod25/armazem/crates/armazem-wal/Cargo.toml"
+    ],
+    "mod25/projeto/armazem/crates/armazem-wal/src/lib.rs": [
+      "avancado/mod25/armazem/crates/armazem-wal/src/lib.rs"
+    ],
+    "mod25/projeto/aulas/Cargo.toml": [
+      "avancado/mod25/aulas/Cargo.toml"
+    ],
+    "mod25/projeto/aulas/exemplos/alocacao_hot_path.rs": [
+      "avancado/mod25/aulas/exemplos/alocacao_hot_path.rs"
+    ],
+    "mod25/projeto/aulas/exemplos/bench_metodologia.rs": [
+      "avancado/mod25/aulas/exemplos/bench_metodologia.rs"
+    ],
+    "mod25/projeto/aulas/exemplos/cache_layout.rs": [
+      "avancado/mod25/aulas/exemplos/cache_layout.rs"
+    ],
+    "mod25/projeto/aulas/exemplos/parsing_zero_copy.rs": [
+      "avancado/mod25/aulas/exemplos/parsing_zero_copy.rs"
+    ],
+    "mod25/projeto/aulas/exemplos/simd_crc.rs": [
+      "avancado/mod25/aulas/exemplos/simd_crc.rs"
+    ],
+    "mod25/projeto/aulas/src/lib.rs": [
+      "avancado/mod25/aulas/src/lib.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-1-baseline-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-1-baseline-inicial.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-1-baseline-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-1-baseline-solucao.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-2-parsing-zero-copy-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-2-parsing-zero-copy-inicial.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-2-parsing-zero-copy-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-2-parsing-zero-copy-solucao.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-3-indice-soa-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-3-indice-soa-inicial.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-3-indice-soa-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-3-indice-soa-solucao.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-4-checksum-simd-inicial.rs": [
+      "avancado/mod25/lab/intermediarios/passo-4-checksum-simd-inicial.rs"
+    ],
+    "mod25/projeto/lab/intermediarios/passo-4-checksum-simd-solucao.rs": [
+      "avancado/mod25/lab/intermediarios/passo-4-checksum-simd-solucao.rs"
+    ],
+    "mod25/simd_crc.rs": [
+      "avancado/mod25/aulas/exemplos/simd_crc.rs"
+    ],
+    "mod26/consistencia.rs": [
+      "avancado/mod26/aulas/exemplos/consistencia.rs"
+    ],
+    "mod26/falhas_retry.rs": [
+      "avancado/mod26/aulas/exemplos/falhas_retry.rs"
+    ],
+    "mod26/injecao_falhas.rs": [
+      "avancado/mod26/aulas/exemplos/injecao_falhas.rs"
+    ],
+    "mod26/lab/passo-1-transporte-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-1-transporte-inicial.rs"
+    ],
+    "mod26/lab/passo-1-transporte-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-1-transporte-solucao.rs"
+    ],
+    "mod26/lab/passo-2-quorum-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-2-quorum-inicial.rs"
+    ],
+    "mod26/lab/passo-2-quorum-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-2-quorum-solucao.rs"
+    ],
+    "mod26/lab/passo-3-leases-fencing-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-3-leases-fencing-inicial.rs"
+    ],
+    "mod26/lab/passo-3-leases-fencing-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-3-leases-fencing-solucao.rs"
+    ],
+    "mod26/lab/passo-4-injecao-falhas-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-4-injecao-falhas-inicial.rs"
+    ],
+    "mod26/lab/passo-4-injecao-falhas-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-4-injecao-falhas-solucao.rs"
+    ],
+    "mod26/projeto/Cargo.lock": [
+      "avancado/mod26/Cargo.lock"
+    ],
+    "mod26/projeto/Cargo.toml": [
+      "avancado/mod26/Cargo.toml"
+    ],
+    "mod26/projeto/README.md": [
+      "avancado/mod26/README.md"
+    ],
+    "mod26/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod26/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod26/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod26/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod26/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-dist/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-dist/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-dist/src/lease.rs": [
+      "avancado/mod26/armazem/crates/armazem-dist/src/lease.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-dist/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-dist/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-dist/src/quorum.rs": [
+      "avancado/mod26/armazem/crates/armazem-dist/src/quorum.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-dist/src/rede.rs": [
+      "avancado/mod26/armazem/crates/armazem-dist/src/rede.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-dist/src/relogio.rs": [
+      "avancado/mod26/armazem/crates/armazem-dist/src/relogio.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-fast/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-fast/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-fast/src/bin/armazem-bench.rs": [
+      "avancado/mod26/armazem/crates/armazem-fast/src/bin/armazem-bench.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-fast/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-fast/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-ffi/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-ffi/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-ffi/build.rs": [
+      "avancado/mod26/armazem/crates/armazem-ffi/build.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-ffi/native/armazem_nativo.c": [
+      "avancado/mod26/armazem/crates/armazem-ffi/native/armazem_nativo.c"
+    ],
+    "mod26/projeto/armazem/crates/armazem-ffi/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-ffi/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-mmap/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-mmap/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-mmap/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-mmap/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-mmap/tests/robustez.rs": [
+      "avancado/mod26/armazem/crates/armazem-mmap/tests/robustez.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-persist/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-persist/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-persist/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-persist/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-persist/tests/mmap_ffi.rs": [
+      "avancado/mod26/armazem/crates/armazem-persist/tests/mmap_ffi.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod26/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod26/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
+      "avancado/mod26/armazem/crates/armazem-server/tests/persistencia.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod26/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod26/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod26/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod26/projeto/armazem/crates/armazem-wal/Cargo.toml": [
+      "avancado/mod26/armazem/crates/armazem-wal/Cargo.toml"
+    ],
+    "mod26/projeto/armazem/crates/armazem-wal/src/lib.rs": [
+      "avancado/mod26/armazem/crates/armazem-wal/src/lib.rs"
+    ],
+    "mod26/projeto/aulas/Cargo.toml": [
+      "avancado/mod26/aulas/Cargo.toml"
+    ],
+    "mod26/projeto/aulas/exemplos/consistencia.rs": [
+      "avancado/mod26/aulas/exemplos/consistencia.rs"
+    ],
+    "mod26/projeto/aulas/exemplos/falhas_retry.rs": [
+      "avancado/mod26/aulas/exemplos/falhas_retry.rs"
+    ],
+    "mod26/projeto/aulas/exemplos/injecao_falhas.rs": [
+      "avancado/mod26/aulas/exemplos/injecao_falhas.rs"
+    ],
+    "mod26/projeto/aulas/exemplos/quorum_lease.rs": [
+      "avancado/mod26/aulas/exemplos/quorum_lease.rs"
+    ],
+    "mod26/projeto/aulas/exemplos/relogios.rs": [
+      "avancado/mod26/aulas/exemplos/relogios.rs"
+    ],
+    "mod26/projeto/aulas/src/lib.rs": [
+      "avancado/mod26/aulas/src/lib.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-1-transporte-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-1-transporte-inicial.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-1-transporte-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-1-transporte-solucao.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-2-quorum-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-2-quorum-inicial.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-2-quorum-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-2-quorum-solucao.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-3-leases-fencing-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-3-leases-fencing-inicial.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-3-leases-fencing-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-3-leases-fencing-solucao.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-4-injecao-falhas-inicial.rs": [
+      "avancado/mod26/lab/intermediarios/passo-4-injecao-falhas-inicial.rs"
+    ],
+    "mod26/projeto/lab/intermediarios/passo-4-injecao-falhas-solucao.rs": [
+      "avancado/mod26/lab/intermediarios/passo-4-injecao-falhas-solucao.rs"
+    ],
+    "mod26/quorum_lease.rs": [
+      "avancado/mod26/aulas/exemplos/quorum_lease.rs"
+    ],
+    "mod26/relogios.rs": [
+      "avancado/mod26/aulas/exemplos/relogios.rs"
+    ],
+    "mod27/cluster_localhost.rs": [
+      "avancado/mod27/aulas/exemplos/cluster_localhost.rs"
+    ],
+    "mod27/consistent_hashing.rs": [
+      "avancado/mod27/aulas/exemplos/consistent_hashing.rs"
+    ],
+    "mod27/lab/passo-1-log-replicado-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-1-log-replicado-inicial.rs"
+    ],
+    "mod27/lab/passo-1-log-replicado-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-1-log-replicado-solucao.rs"
+    ],
+    "mod27/lab/passo-2-eleicao-termos-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-2-eleicao-termos-inicial.rs"
+    ],
+    "mod27/lab/passo-2-eleicao-termos-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-2-eleicao-termos-solucao.rs"
+    ],
+    "mod27/lab/passo-3-snapshot-recuperacao-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-3-snapshot-recuperacao-inicial.rs"
+    ],
+    "mod27/lab/passo-3-snapshot-recuperacao-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-3-snapshot-recuperacao-solucao.rs"
+    ],
+    "mod27/lab/passo-4-rebalanceamento-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-4-rebalanceamento-inicial.rs"
+    ],
+    "mod27/lab/passo-4-rebalanceamento-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-4-rebalanceamento-solucao.rs"
+    ],
+    "mod27/projeto/Cargo.lock": [
+      "avancado/mod27/Cargo.lock"
+    ],
+    "mod27/projeto/Cargo.toml": [
+      "avancado/mod27/Cargo.toml"
+    ],
+    "mod27/projeto/README.md": [
+      "avancado/mod27/README.md"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod27/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod27/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod27/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod27/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-cluster/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/src/anel.rs": [
+      "avancado/mod27/armazem/crates/armazem-cluster/src/anel.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/src/distribuido.rs": [
+      "avancado/mod27/armazem/crates/armazem-cluster/src/distribuido.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-cluster/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/src/log.rs": [
+      "avancado/mod27/armazem/crates/armazem-cluster/src/log.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/src/raft.rs": [
+      "avancado/mod27/armazem/crates/armazem-cluster/src/raft.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-cluster/src/snapshot.rs": [
+      "avancado/mod27/armazem/crates/armazem-cluster/src/snapshot.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-dist/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-dist/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-dist/src/lease.rs": [
+      "avancado/mod27/armazem/crates/armazem-dist/src/lease.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-dist/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-dist/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-dist/src/quorum.rs": [
+      "avancado/mod27/armazem/crates/armazem-dist/src/quorum.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-dist/src/rede.rs": [
+      "avancado/mod27/armazem/crates/armazem-dist/src/rede.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-dist/src/relogio.rs": [
+      "avancado/mod27/armazem/crates/armazem-dist/src/relogio.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-fast/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-fast/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-fast/src/bin/armazem-bench.rs": [
+      "avancado/mod27/armazem/crates/armazem-fast/src/bin/armazem-bench.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-fast/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-fast/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-ffi/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-ffi/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-ffi/build.rs": [
+      "avancado/mod27/armazem/crates/armazem-ffi/build.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-ffi/native/armazem_nativo.c": [
+      "avancado/mod27/armazem/crates/armazem-ffi/native/armazem_nativo.c"
+    ],
+    "mod27/projeto/armazem/crates/armazem-ffi/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-ffi/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-mmap/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-mmap/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-mmap/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-mmap/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-mmap/tests/robustez.rs": [
+      "avancado/mod27/armazem/crates/armazem-mmap/tests/robustez.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-persist/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-persist/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-persist/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-persist/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-persist/tests/mmap_ffi.rs": [
+      "avancado/mod27/armazem/crates/armazem-persist/tests/mmap_ffi.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod27/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod27/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-server/tests/cluster.rs": [
+      "avancado/mod27/armazem/crates/armazem-server/tests/cluster.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
+      "avancado/mod27/armazem/crates/armazem-server/tests/persistencia.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod27/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-service/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-service/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-service/src/cluster.rs": [
+      "avancado/mod27/armazem/crates/armazem-service/src/cluster.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-service/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-service/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-service/tests/cluster_tcp.rs": [
+      "avancado/mod27/armazem/crates/armazem-service/tests/cluster_tcp.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod27/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod27/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod27/projeto/armazem/crates/armazem-wal/Cargo.toml": [
+      "avancado/mod27/armazem/crates/armazem-wal/Cargo.toml"
+    ],
+    "mod27/projeto/armazem/crates/armazem-wal/src/lib.rs": [
+      "avancado/mod27/armazem/crates/armazem-wal/src/lib.rs"
+    ],
+    "mod27/projeto/aulas/Cargo.toml": [
+      "avancado/mod27/aulas/Cargo.toml"
+    ],
+    "mod27/projeto/aulas/exemplos/cluster_localhost.rs": [
+      "avancado/mod27/aulas/exemplos/cluster_localhost.rs"
+    ],
+    "mod27/projeto/aulas/exemplos/consistent_hashing.rs": [
+      "avancado/mod27/aulas/exemplos/consistent_hashing.rs"
+    ],
+    "mod27/projeto/aulas/exemplos/raft_eleicao.rs": [
+      "avancado/mod27/aulas/exemplos/raft_eleicao.rs"
+    ],
+    "mod27/projeto/aulas/exemplos/replicacao_log.rs": [
+      "avancado/mod27/aulas/exemplos/replicacao_log.rs"
+    ],
+    "mod27/projeto/aulas/exemplos/seguranca_consenso.rs": [
+      "avancado/mod27/aulas/exemplos/seguranca_consenso.rs"
+    ],
+    "mod27/projeto/aulas/exemplos/snapshot_recovery.rs": [
+      "avancado/mod27/aulas/exemplos/snapshot_recovery.rs"
+    ],
+    "mod27/projeto/aulas/src/lib.rs": [
+      "avancado/mod27/aulas/src/lib.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-1-log-replicado-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-1-log-replicado-inicial.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-1-log-replicado-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-1-log-replicado-solucao.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-2-eleicao-termos-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-2-eleicao-termos-inicial.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-2-eleicao-termos-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-2-eleicao-termos-solucao.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-3-snapshot-recuperacao-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-3-snapshot-recuperacao-inicial.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-3-snapshot-recuperacao-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-3-snapshot-recuperacao-solucao.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-4-rebalanceamento-inicial.rs": [
+      "avancado/mod27/lab/intermediarios/passo-4-rebalanceamento-inicial.rs"
+    ],
+    "mod27/projeto/lab/intermediarios/passo-4-rebalanceamento-solucao.rs": [
+      "avancado/mod27/lab/intermediarios/passo-4-rebalanceamento-solucao.rs"
+    ],
+    "mod27/raft_eleicao.rs": [
+      "avancado/mod27/aulas/exemplos/raft_eleicao.rs"
+    ],
+    "mod27/replicacao_log.rs": [
+      "avancado/mod27/aulas/exemplos/replicacao_log.rs"
+    ],
+    "mod27/seguranca_consenso.rs": [
+      "avancado/mod27/aulas/exemplos/seguranca_consenso.rs"
+    ],
+    "mod27/snapshot_recovery.rs": [
+      "avancado/mod27/aulas/exemplos/snapshot_recovery.rs"
+    ],
+    "mod28/caos_carga.rs": [
+      "avancado/mod28/aulas/exemplos/caos_carga.rs"
+    ],
+    "mod28/lab/passo-1-tracing-w3c-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-1-tracing-w3c-inicial.rs"
+    ],
+    "mod28/lab/passo-1-tracing-w3c-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-1-tracing-w3c-solucao.rs"
+    ],
+    "mod28/lab/passo-2-metricas-histogramas-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-2-metricas-histogramas-inicial.rs"
+    ],
+    "mod28/lab/passo-2-metricas-histogramas-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-2-metricas-histogramas-solucao.rs"
+    ],
+    "mod28/lab/passo-3-logs-auditoria-flags-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-3-logs-auditoria-flags-inicial.rs"
+    ],
+    "mod28/lab/passo-3-logs-auditoria-flags-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-3-logs-auditoria-flags-solucao.rs"
+    ],
+    "mod28/lab/passo-4-operacao-caos-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-4-operacao-caos-inicial.rs"
+    ],
+    "mod28/lab/passo-4-operacao-caos-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-4-operacao-caos-solucao.rs"
+    ],
+    "mod28/logs_auditoria.rs": [
+      "avancado/mod28/aulas/exemplos/logs_auditoria.rs"
+    ],
+    "mod28/metricas_slo.rs": [
+      "avancado/mod28/aulas/exemplos/metricas_slo.rs"
+    ],
+    "mod28/operacao_estado.rs": [
+      "avancado/mod28/aulas/exemplos/operacao_estado.rs"
+    ],
+    "mod28/projeto/Cargo.lock": [
+      "avancado/mod28/Cargo.lock"
+    ],
+    "mod28/projeto/Cargo.toml": [
+      "avancado/mod28/Cargo.toml"
+    ],
+    "mod28/projeto/README.md": [
+      "avancado/mod28/README.md"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod28/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod28/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod28/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod28/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-cluster/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/src/anel.rs": [
+      "avancado/mod28/armazem/crates/armazem-cluster/src/anel.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/src/distribuido.rs": [
+      "avancado/mod28/armazem/crates/armazem-cluster/src/distribuido.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-cluster/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/src/log.rs": [
+      "avancado/mod28/armazem/crates/armazem-cluster/src/log.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/src/raft.rs": [
+      "avancado/mod28/armazem/crates/armazem-cluster/src/raft.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-cluster/src/snapshot.rs": [
+      "avancado/mod28/armazem/crates/armazem-cluster/src/snapshot.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-dist/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-dist/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-dist/src/lease.rs": [
+      "avancado/mod28/armazem/crates/armazem-dist/src/lease.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-dist/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-dist/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-dist/src/quorum.rs": [
+      "avancado/mod28/armazem/crates/armazem-dist/src/quorum.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-dist/src/rede.rs": [
+      "avancado/mod28/armazem/crates/armazem-dist/src/rede.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-dist/src/relogio.rs": [
+      "avancado/mod28/armazem/crates/armazem-dist/src/relogio.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-fast/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-fast/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-fast/src/bin/armazem-bench.rs": [
+      "avancado/mod28/armazem/crates/armazem-fast/src/bin/armazem-bench.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-fast/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-fast/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-ffi/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-ffi/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-ffi/build.rs": [
+      "avancado/mod28/armazem/crates/armazem-ffi/build.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-ffi/native/armazem_nativo.c": [
+      "avancado/mod28/armazem/crates/armazem-ffi/native/armazem_nativo.c"
+    ],
+    "mod28/projeto/armazem/crates/armazem-ffi/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-ffi/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-mmap/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-mmap/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-mmap/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-mmap/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-mmap/tests/robustez.rs": [
+      "avancado/mod28/armazem/crates/armazem-mmap/tests/robustez.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-obs/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/src/caos.rs": [
+      "avancado/mod28/armazem/crates/armazem-obs/src/caos.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-obs/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/src/logs.rs": [
+      "avancado/mod28/armazem/crates/armazem-obs/src/logs.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/src/metrics.rs": [
+      "avancado/mod28/armazem/crates/armazem-obs/src/metrics.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/src/operacao.rs": [
+      "avancado/mod28/armazem/crates/armazem-obs/src/operacao.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-obs/src/trace.rs": [
+      "avancado/mod28/armazem/crates/armazem-obs/src/trace.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-persist/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-persist/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-persist/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-persist/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-persist/tests/mmap_ffi.rs": [
+      "avancado/mod28/armazem/crates/armazem-persist/tests/mmap_ffi.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod28/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod28/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-server/tests/cluster.rs": [
+      "avancado/mod28/armazem/crates/armazem-server/tests/cluster.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
+      "avancado/mod28/armazem/crates/armazem-server/tests/persistencia.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod28/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-service/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-service/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-service/src/cluster.rs": [
+      "avancado/mod28/armazem/crates/armazem-service/src/cluster.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-service/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-service/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-service/tests/cluster_tcp.rs": [
+      "avancado/mod28/armazem/crates/armazem-service/tests/cluster_tcp.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod28/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod28/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod28/projeto/armazem/crates/armazem-wal/Cargo.toml": [
+      "avancado/mod28/armazem/crates/armazem-wal/Cargo.toml"
+    ],
+    "mod28/projeto/armazem/crates/armazem-wal/src/lib.rs": [
+      "avancado/mod28/armazem/crates/armazem-wal/src/lib.rs"
+    ],
+    "mod28/projeto/aulas/Cargo.toml": [
+      "avancado/mod28/aulas/Cargo.toml"
+    ],
+    "mod28/projeto/aulas/exemplos/caos_carga.rs": [
+      "avancado/mod28/aulas/exemplos/caos_carga.rs"
+    ],
+    "mod28/projeto/aulas/exemplos/logs_auditoria.rs": [
+      "avancado/mod28/aulas/exemplos/logs_auditoria.rs"
+    ],
+    "mod28/projeto/aulas/exemplos/metricas_slo.rs": [
+      "avancado/mod28/aulas/exemplos/metricas_slo.rs"
+    ],
+    "mod28/projeto/aulas/exemplos/operacao_estado.rs": [
+      "avancado/mod28/aulas/exemplos/operacao_estado.rs"
+    ],
+    "mod28/projeto/aulas/exemplos/tracing_w3c.rs": [
+      "avancado/mod28/aulas/exemplos/tracing_w3c.rs"
+    ],
+    "mod28/projeto/aulas/src/lib.rs": [
+      "avancado/mod28/aulas/src/lib.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-1-tracing-w3c-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-1-tracing-w3c-inicial.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-1-tracing-w3c-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-1-tracing-w3c-solucao.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-2-metricas-histogramas-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-2-metricas-histogramas-inicial.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-2-metricas-histogramas-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-2-metricas-histogramas-solucao.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-3-logs-auditoria-flags-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-3-logs-auditoria-flags-inicial.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-3-logs-auditoria-flags-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-3-logs-auditoria-flags-solucao.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-4-operacao-caos-inicial.rs": [
+      "avancado/mod28/lab/intermediarios/passo-4-operacao-caos-inicial.rs"
+    ],
+    "mod28/projeto/lab/intermediarios/passo-4-operacao-caos-solucao.rs": [
+      "avancado/mod28/lab/intermediarios/passo-4-operacao-caos-solucao.rs"
+    ],
+    "mod28/tracing_w3c.rs": [
+      "avancado/mod28/aulas/exemplos/tracing_w3c.rs"
     ],
     "mod29/cache-aside.rs": [
       "intermediario/mod29/exemplos/cache-aside.rs"
@@ -1479,180 +3012,6 @@
     ],
     "mod9/testes-unitarios.rs": [
       "basico/mod09/exemplos/desconto/src/lib.rs"
-    ],
-    "mod23/crash_testes.rs": [
-      "avancado/mod23/aulas/exemplos/crash_testes.rs"
-    ],
-    "mod23/durabilidade.rs": [
-      "avancado/mod23/aulas/exemplos/durabilidade.rs"
-    ],
-    "mod23/lab/passo-1-wal-formato-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-1-wal-formato-solucao.rs"
-    ],
-    "mod23/lab/passo-2-store-persistente-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-2-store-persistente-solucao.rs"
-    ],
-    "mod23/lab/passo-3-snapshot-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-3-snapshot-solucao.rs"
-    ],
-    "mod23/lab/passo-4-crash-corrupcao-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-4-crash-corrupcao-solucao.rs"
-    ],
-    "mod23/lsm.rs": [
-      "avancado/mod23/aulas/exemplos/lsm.rs"
-    ],
-    "mod23/projeto/Cargo.lock": [
-      "avancado/mod23/Cargo.lock"
-    ],
-    "mod23/projeto/Cargo.toml": [
-      "avancado/mod23/Cargo.toml"
-    ],
-    "mod23/projeto/README.md": [
-      "avancado/mod23/README.md"
-    ],
-    "mod23/projeto/armazem/crates/armazem-cli/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-cli/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-cli/src/config.rs": [
-      "avancado/mod23/armazem/crates/armazem-cli/src/config.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-cli/src/main.rs": [
-      "avancado/mod23/armazem/crates/armazem-cli/src/main.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-client/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-client/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
-      "avancado/mod23/armazem/crates/armazem-client/src/bin/armazem-client.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-client/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-client/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
-      "avancado/mod23/armazem/crates/armazem-client/tests/cliente.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-core/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-core/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-core/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-core/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-import/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-import/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-import/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-import/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-persist/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-persist/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-persist/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-persist/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-proto/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-proto/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-proto/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-proto/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-runtime/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/src/clock.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/src/executor.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/src/net.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/src/net.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/src/reactor.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/src/sinal.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/tests/executor.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
-      "avancado/mod23/armazem/crates/armazem-runtime/tests/tempo.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-server/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-server/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-server/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-server/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-server/src/main.rs": [
-      "avancado/mod23/armazem/crates/armazem-server/src/main.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-server/tests/persistencia.rs": [
-      "avancado/mod23/armazem/crates/armazem-server/tests/persistencia.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
-      "avancado/mod23/armazem/crates/armazem-server/tests/servidor.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-store/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-store/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-store/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-store/src/lib.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
-      "avancado/mod23/armazem/crates/armazem-store/tests/concorrencia.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
-      "avancado/mod23/armazem/crates/armazem-store/tests/loom_modelo.rs"
-    ],
-    "mod23/projeto/armazem/crates/armazem-wal/Cargo.toml": [
-      "avancado/mod23/armazem/crates/armazem-wal/Cargo.toml"
-    ],
-    "mod23/projeto/armazem/crates/armazem-wal/src/lib.rs": [
-      "avancado/mod23/armazem/crates/armazem-wal/src/lib.rs"
-    ],
-    "mod23/projeto/aulas/Cargo.toml": [
-      "avancado/mod23/aulas/Cargo.toml"
-    ],
-    "mod23/projeto/aulas/exemplos/crash_testes.rs": [
-      "avancado/mod23/aulas/exemplos/crash_testes.rs"
-    ],
-    "mod23/projeto/aulas/exemplos/durabilidade.rs": [
-      "avancado/mod23/aulas/exemplos/durabilidade.rs"
-    ],
-    "mod23/projeto/aulas/exemplos/lsm.rs": [
-      "avancado/mod23/aulas/exemplos/lsm.rs"
-    ],
-    "mod23/projeto/aulas/exemplos/recuperacao.rs": [
-      "avancado/mod23/aulas/exemplos/recuperacao.rs"
-    ],
-    "mod23/projeto/aulas/exemplos/wal_formato.rs": [
-      "avancado/mod23/aulas/exemplos/wal_formato.rs"
-    ],
-    "mod23/projeto/aulas/src/lib.rs": [
-      "avancado/mod23/aulas/src/lib.rs"
-    ],
-    "mod23/projeto/lab/intermediarios/passo-1-wal-formato-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-1-wal-formato-solucao.rs"
-    ],
-    "mod23/projeto/lab/intermediarios/passo-2-store-persistente-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-2-store-persistente-solucao.rs"
-    ],
-    "mod23/projeto/lab/intermediarios/passo-3-snapshot-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-3-snapshot-solucao.rs"
-    ],
-    "mod23/projeto/lab/intermediarios/passo-4-crash-corrupcao-solucao.rs": [
-      "avancado/mod23/lab/intermediarios/passo-4-crash-corrupcao-solucao.rs"
-    ],
-    "mod23/recuperacao.rs": [
-      "avancado/mod23/aulas/exemplos/recuperacao.rs"
-    ],
-    "mod23/wal_formato.rs": [
-      "avancado/mod23/aulas/exemplos/wal_formato.rs"
     ]
   },
   "adaptados": {
