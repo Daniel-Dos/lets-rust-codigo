@@ -778,6 +778,171 @@
     "mod21/tokio-testes.rs": [
       "avancado/mod21/aulas/tests/tokio_testes.rs"
     ],
+    "mod22/cliente.rs": [
+      "avancado/mod22/aulas/exemplos/cliente.rs"
+    ],
+    "mod22/codec.rs": [
+      "avancado/mod22/aulas/exemplos/codec.rs"
+    ],
+    "mod22/fluxo.rs": [
+      "avancado/mod22/aulas/exemplos/fluxo.rs"
+    ],
+    "mod22/framing.rs": [
+      "avancado/mod22/aulas/exemplos/framing.rs"
+    ],
+    "mod22/handshake.rs": [
+      "avancado/mod22/aulas/exemplos/handshake.rs"
+    ],
+    "mod22/lab/passo-1-protocolo-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-1-protocolo-solucao.rs"
+    ],
+    "mod22/lab/passo-2-handshake-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-2-handshake-solucao.rs"
+    ],
+    "mod22/lab/passo-3-servidor-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-3-servidor-solucao.rs"
+    ],
+    "mod22/lab/passo-4-robustez-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-4-robustez-solucao.rs"
+    ],
+    "mod22/projeto/Cargo.lock": [
+      "avancado/mod22/Cargo.lock"
+    ],
+    "mod22/projeto/Cargo.toml": [
+      "avancado/mod22/Cargo.toml"
+    ],
+    "mod22/projeto/README.md": [
+      "avancado/mod22/README.md"
+    ],
+    "mod22/projeto/armazem/crates/armazem-cli/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-cli/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-cli/src/config.rs": [
+      "avancado/mod22/armazem/crates/armazem-cli/src/config.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-cli/src/main.rs": [
+      "avancado/mod22/armazem/crates/armazem-cli/src/main.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-client/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-client/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-client/src/bin/armazem-client.rs": [
+      "avancado/mod22/armazem/crates/armazem-client/src/bin/armazem-client.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-client/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-client/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-client/tests/cliente.rs": [
+      "avancado/mod22/armazem/crates/armazem-client/tests/cliente.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-core/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-core/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-core/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-core/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-import/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-import/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-import/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-import/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-proto/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-proto/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-proto/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-proto/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-runtime/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/src/clock.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/src/clock.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/src/executor.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/src/executor.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/src/net.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/src/net.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/src/reactor.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/src/reactor.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/src/sinal.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/src/sinal.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/tests/executor.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/tests/executor.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-runtime/tests/tempo.rs": [
+      "avancado/mod22/armazem/crates/armazem-runtime/tests/tempo.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-server/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-server/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-server/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-server/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-server/src/main.rs": [
+      "avancado/mod22/armazem/crates/armazem-server/src/main.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-server/tests/servidor.rs": [
+      "avancado/mod22/armazem/crates/armazem-server/tests/servidor.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-store/Cargo.toml": [
+      "avancado/mod22/armazem/crates/armazem-store/Cargo.toml"
+    ],
+    "mod22/projeto/armazem/crates/armazem-store/src/lib.rs": [
+      "avancado/mod22/armazem/crates/armazem-store/src/lib.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-store/tests/concorrencia.rs": [
+      "avancado/mod22/armazem/crates/armazem-store/tests/concorrencia.rs"
+    ],
+    "mod22/projeto/armazem/crates/armazem-store/tests/loom_modelo.rs": [
+      "avancado/mod22/armazem/crates/armazem-store/tests/loom_modelo.rs"
+    ],
+    "mod22/projeto/aulas/Cargo.toml": [
+      "avancado/mod22/aulas/Cargo.toml"
+    ],
+    "mod22/projeto/aulas/exemplos/cliente.rs": [
+      "avancado/mod22/aulas/exemplos/cliente.rs"
+    ],
+    "mod22/projeto/aulas/exemplos/codec.rs": [
+      "avancado/mod22/aulas/exemplos/codec.rs"
+    ],
+    "mod22/projeto/aulas/exemplos/fluxo.rs": [
+      "avancado/mod22/aulas/exemplos/fluxo.rs"
+    ],
+    "mod22/projeto/aulas/exemplos/framing.rs": [
+      "avancado/mod22/aulas/exemplos/framing.rs"
+    ],
+    "mod22/projeto/aulas/exemplos/handshake.rs": [
+      "avancado/mod22/aulas/exemplos/handshake.rs"
+    ],
+    "mod22/projeto/aulas/exemplos/teste-fluxo.rs": [
+      "avancado/mod22/aulas/exemplos/teste-fluxo.rs"
+    ],
+    "mod22/projeto/aulas/src/lib.rs": [
+      "avancado/mod22/aulas/src/lib.rs"
+    ],
+    "mod22/projeto/lab/intermediarios/passo-1-protocolo-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-1-protocolo-solucao.rs"
+    ],
+    "mod22/projeto/lab/intermediarios/passo-2-handshake-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-2-handshake-solucao.rs"
+    ],
+    "mod22/projeto/lab/intermediarios/passo-3-servidor-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-3-servidor-solucao.rs"
+    ],
+    "mod22/projeto/lab/intermediarios/passo-4-robustez-solucao.rs": [
+      "avancado/mod22/lab/intermediarios/passo-4-robustez-solucao.rs"
+    ],
+    "mod22/teste-fluxo.rs": [
+      "avancado/mod22/aulas/exemplos/teste-fluxo.rs"
+    ],
     "mod29/cache-aside.rs": [
       "intermediario/mod29/exemplos/cache-aside.rs"
     ],
