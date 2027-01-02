@@ -42,6 +42,9 @@
     "ia/projeto/src/provedor/openai.rs": [
       "extras/ia/estante/src/provedor/openai.rs"
     ],
+    "ia/projeto/src/provedor/gemini.rs": [
+      "extras/ia/estante/src/provedor/gemini.rs"
+    ],
     "mod1/constantes.rs": [
       "basico/mod01/aulas/constantes.rs"
     ],
@@ -3066,6 +3069,9 @@
     ],
     "ia/provedor-openai.rs": [
       "extras/ia/estante/src/provedor/openai.rs"
+    ],
+    "ia/provedor-gemini.rs": [
+      "extras/ia/estante/src/provedor/gemini.rs"
     ],
     "ia/provedor-cliente.rs": [
       "extras/ia/estante/src/provedor/cliente.rs"
