@@ -3,9 +3,10 @@
 [![CI](https://github.com/Daniel-Dos/lets-rust-codigo/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniel-Dos/lets-rust-codigo/actions/workflows/ci.yml)
 
 Projetos Cargo com os exemplos e laboratórios do curso **Let's Rust**, trilhas
-básica, intermediária e avançada (em publicação). Cada módulo é um projeto
-independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
-`README.md`, espelhando os snippets de `static/code/` do repositório do curso.
+básica, intermediária, avançada e módulos extras (em publicação). Cada módulo é
+um projeto independente (pacote ou workspace) com o próprio `Cargo.toml`,
+`Cargo.lock` e `README.md`; os projetos espelham os snippets de `static/code/`
+do repositório do curso quando há origem no site.
 
 - **Site do curso:** <https://daniel-dos.github.io/rust/>
 - **Repositório do site:** <https://github.com/Daniel-Dos/rust>
@@ -58,6 +59,12 @@ independente (pacote ou workspace) com o próprio `Cargo.toml`, `Cargo.lock` e
 | 09 | `mod27` | Sistemas distribuídos II (replicação, consenso e rebalanceamento) | [`avancado/mod27`](avancado/mod27/) | [`mod27`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod27) |
 | 10 | `mod28` | Observabilidade, operação e caos | [`avancado/mod28`](avancado/mod28/) | [`mod28`](https://github.com/Daniel-Dos/rust/tree/main/static/code/mod28) |
 
+### Módulos extras (`extras/`, em publicação)
+
+| Módulo | Tema | Projeto | Código no site |
+| --- | --- | --- | --- |
+| IA em Rust com Rig | Primeiro agente com Rig, Ollama e providers opcionais | [`extras/ia/estante`](extras/ia/estante/) | [`rust-extra/ia`](https://github.com/Daniel-Dos/rust/tree/main/docs/rust-extra/ia) |
+
 A numeração global acompanha as pastas de `static/code/` do site: a trilha
 intermediária usa `mod11` a `mod18`, o Módulo 09 usa `mod29` e o Módulo 10 usa
 `mod30` (o `mod19` em diante pertence à trilha avançada). As soluções dos
@@ -102,6 +109,26 @@ Módulo 09 o `armazem` ganha o cluster real em TCP e a camada
 administrativo v2, o perfil rápido do WAL e o caos no serviço real. O
 workspace do Módulo 10 termina integrado, e o `desafio-final-rust` mantém a
 solução de referência documentada como entregável de portfólio.
+
+#### Módulo extra: `estante`
+
+O projeto condutor do módulo extra de IA é o `estante`, um CLI local que
+começa na aula 02 com uma pergunta e uma resposta. Ele é cumulativo: as aulas
+seguintes evoluem o mesmo crate em [`extras/ia/estante`](extras/ia/estante/).
+Os arquivos atuais de `Cargo.toml` e `src/` são espelhados de
+`static/code/ia/estante` no site.
+
+O Ollama local com `gemma4:e2b` é o provider padrão. DeepSeek e OpenAI ficam
+como exemplos opcionais, escolhidos por `ESTANTE_PROVEDOR`; a chave de cada um
+vem do ambiente e nunca do repositório. Os testes usam `rig::test_utils` e não
+precisam de Ollama, chave ou rede:
+
+```bash
+cd extras/ia/estante
+cargo test --locked
+```
+
+O teste manual com o modelo local é opcional: `cargo run -- "sua pergunta"`.
 
 ## Requisitos
 

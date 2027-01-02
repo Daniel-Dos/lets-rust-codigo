@@ -3,6 +3,45 @@
   "origem": "static/code",
   "descricao": "Mapa de espelhamento dos snippets do site para os projetos Cargo deste repositório. Gerado a partir de static/code em Rust-curso-pt-br.",
   "arquivos": {
+    "ia/estante/Cargo.toml": [
+      "extras/ia/estante/Cargo.toml"
+    ],
+    "ia/estante/src/agente.rs": [
+      "extras/ia/estante/src/agente.rs"
+    ],
+    "ia/estante/src/agente/chamada.rs": [
+      "extras/ia/estante/src/agente/chamada.rs"
+    ],
+    "ia/estante/src/agente/prompt.rs": [
+      "extras/ia/estante/src/agente/prompt.rs"
+    ],
+    "ia/estante/src/erro.rs": [
+      "extras/ia/estante/src/erro.rs"
+    ],
+    "ia/estante/src/lib.rs": [
+      "extras/ia/estante/src/lib.rs"
+    ],
+    "ia/estante/src/main.rs": [
+      "extras/ia/estante/src/main.rs"
+    ],
+    "ia/estante/src/provedor.rs": [
+      "extras/ia/estante/src/provedor.rs"
+    ],
+    "ia/estante/src/provedor/cliente.rs": [
+      "extras/ia/estante/src/provedor/cliente.rs"
+    ],
+    "ia/estante/src/provedor/configuracao.rs": [
+      "extras/ia/estante/src/provedor/configuracao.rs"
+    ],
+    "ia/estante/src/provedor/deepseek.rs": [
+      "extras/ia/estante/src/provedor/deepseek.rs"
+    ],
+    "ia/estante/src/provedor/ollama.rs": [
+      "extras/ia/estante/src/provedor/ollama.rs"
+    ],
+    "ia/estante/src/provedor/openai.rs": [
+      "extras/ia/estante/src/provedor/openai.rs"
+    ],
     "mod1/constantes.rs": [
       "basico/mod01/aulas/constantes.rs"
     ],
