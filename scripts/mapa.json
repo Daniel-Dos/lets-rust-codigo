@@ -3,43 +3,43 @@
   "origem": "static/code",
   "descricao": "Mapa de espelhamento dos snippets do site para os projetos Cargo deste repositório. Gerado a partir de static/code em Rust-curso-pt-br.",
   "arquivos": {
-    "ia/estante/Cargo.toml": [
+    "ia/projeto/Cargo.toml": [
       "extras/ia/estante/Cargo.toml"
     ],
-    "ia/estante/src/agente.rs": [
+    "ia/projeto/src/agente.rs": [
       "extras/ia/estante/src/agente.rs"
     ],
-    "ia/estante/src/agente/chamada.rs": [
+    "ia/projeto/src/agente/chamada.rs": [
       "extras/ia/estante/src/agente/chamada.rs"
     ],
-    "ia/estante/src/agente/prompt.rs": [
+    "ia/projeto/src/agente/prompt.rs": [
       "extras/ia/estante/src/agente/prompt.rs"
     ],
-    "ia/estante/src/erro.rs": [
+    "ia/projeto/src/erro.rs": [
       "extras/ia/estante/src/erro.rs"
     ],
-    "ia/estante/src/lib.rs": [
+    "ia/projeto/src/lib.rs": [
       "extras/ia/estante/src/lib.rs"
     ],
-    "ia/estante/src/main.rs": [
+    "ia/projeto/src/main.rs": [
       "extras/ia/estante/src/main.rs"
     ],
-    "ia/estante/src/provedor.rs": [
+    "ia/projeto/src/provedor.rs": [
       "extras/ia/estante/src/provedor.rs"
     ],
-    "ia/estante/src/provedor/cliente.rs": [
+    "ia/projeto/src/provedor/cliente.rs": [
       "extras/ia/estante/src/provedor/cliente.rs"
     ],
-    "ia/estante/src/provedor/configuracao.rs": [
+    "ia/projeto/src/provedor/configuracao.rs": [
       "extras/ia/estante/src/provedor/configuracao.rs"
     ],
-    "ia/estante/src/provedor/deepseek.rs": [
+    "ia/projeto/src/provedor/deepseek.rs": [
       "extras/ia/estante/src/provedor/deepseek.rs"
     ],
-    "ia/estante/src/provedor/ollama.rs": [
+    "ia/projeto/src/provedor/ollama.rs": [
       "extras/ia/estante/src/provedor/ollama.rs"
     ],
-    "ia/estante/src/provedor/openai.rs": [
+    "ia/projeto/src/provedor/openai.rs": [
       "extras/ia/estante/src/provedor/openai.rs"
     ],
     "mod1/constantes.rs": [
@@ -3051,6 +3051,42 @@
     ],
     "mod9/testes-unitarios.rs": [
       "basico/mod09/exemplos/desconto/src/lib.rs"
+    ],
+    "ia/provedor.rs": [
+      "extras/ia/estante/src/provedor.rs"
+    ],
+    "ia/provedor-configuracao.rs": [
+      "extras/ia/estante/src/provedor/configuracao.rs"
+    ],
+    "ia/provedor-ollama.rs": [
+      "extras/ia/estante/src/provedor/ollama.rs"
+    ],
+    "ia/provedor-deepseek.rs": [
+      "extras/ia/estante/src/provedor/deepseek.rs"
+    ],
+    "ia/provedor-openai.rs": [
+      "extras/ia/estante/src/provedor/openai.rs"
+    ],
+    "ia/provedor-cliente.rs": [
+      "extras/ia/estante/src/provedor/cliente.rs"
+    ],
+    "ia/erro.rs": [
+      "extras/ia/estante/src/erro.rs"
+    ],
+    "ia/agente-prompt.rs": [
+      "extras/ia/estante/src/agente/prompt.rs"
+    ],
+    "ia/agente-chamada.rs": [
+      "extras/ia/estante/src/agente/chamada.rs"
+    ],
+    "ia/agente.rs": [
+      "extras/ia/estante/src/agente.rs"
+    ],
+    "ia/lib.rs": [
+      "extras/ia/estante/src/lib.rs"
+    ],
+    "ia/main.rs": [
+      "extras/ia/estante/src/main.rs"
     ]
   },
   "adaptados": {

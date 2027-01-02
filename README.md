@@ -116,7 +116,7 @@ O projeto condutor do módulo extra de IA é o `estante`, um CLI local que
 começa na aula 02 com uma pergunta e uma resposta. Ele é cumulativo: as aulas
 seguintes evoluem o mesmo crate em [`extras/ia/estante`](extras/ia/estante/).
 Os arquivos atuais de `Cargo.toml` e `src/` são espelhados de
-`static/code/ia/estante` no site.
+`static/code/ia/projeto` no site.
 
 O Ollama local com `gemma4:e2b` é o provider padrão. DeepSeek e OpenAI ficam
 como exemplos opcionais, escolhidos por `ESTANTE_PROVEDOR`; a chave de cada um
